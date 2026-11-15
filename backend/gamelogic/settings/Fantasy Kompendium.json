@@ -5287,13 +5287,13 @@
       "custom": false
     },
     "Skrupellos_schwer": {
-        "name": "Skrupellos",
-        "stufe": "schwer",
-        "punkte": 2,
-        "beschreibung": "Der Charakter tut, was nötig ist, um seinen Willen durchzusetzen.",
-        "ausgewaehlt": false,
-        "aktiv": true,
-        "custom": false
+      "name": "Skrupellos",
+      "stufe": "schwer",
+      "punkte": 2,
+      "beschreibung": "Der Charakter tut, was nötig ist, um seinen Willen durchzusetzen.",
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "custom": false
     },
     "Stumm": {
       "name": "Stumm",
@@ -7530,10 +7530,10 @@
     "Wasserflasche (Wasserschlauch)": {
       "name": "Wasserflasche (Wasserschlauch)",
       "kategorie": "Allgemein",
-      "gewicht": 0.5,
-      "kosten": 5,
+      "gewicht": 0,
+      "kosten": 1,
       "setting": "",
-      "beschreibung": "Behälter für einen Liter Wasser",
+      "beschreibung": "Wasserschlauch (leer), fasst einen Liter Wasser.",
       "aktiv": true
     },
     "Feine Kleidung": {
@@ -7693,9 +7693,9 @@
       "name": "Brandpfeile/-bolzen (20)",
       "kategorie": "Allgemein",
       "gewicht": 1.5,
-      "kosten": 1,
+      "kosten": 20,
       "setting": "fantasy",
-      "beschreibung": "Halbe normale Reichweite, +1W6 Schaden, kann brennbare Gegenstände entzünden. Pro Stück.",
+      "beschreibung": "Halbe normale Reichweite, +1W6 Schaden, kann brennbare Gegenstände entzünden. Enthält 20 Pfeile/Bolzen (1 GM pro Stück).",
       "aktiv": true
     },
     "Pfeile (20)": {
@@ -8097,7 +8097,7 @@
       "gewicht": 6,
       "kosten": 20,
       "setting": "mittelalterlich",
-      "beschreibung": "",
+      "beschreibung": "PB 2, Parade -1, Zweihändig",
       "aktiv": true,
       "typ": "Nahkampf",
       "mindeststaerke": "W10",
@@ -8274,10 +8274,10 @@
     "Schwert, Langschwert": {
       "name": "Schwert, Langschwert",
       "kategorie": "Waffe",
-      "gewicht": 1.5,
-      "kosten": 300,
+      "gewicht": 2,
+      "kosten": 15,
       "setting": "mittelalterlich",
-      "beschreibung": "Standardschwerter und Krummschwerter",
+      "beschreibung": "",
       "aktiv": true,
       "typ": "Nahkampf",
       "mindeststaerke": "W8",
@@ -9176,8 +9176,8 @@
       "kategorie": "Waffe",
       "gewicht": 1.5,
       "kosten": 150,
-      "setting": "mittelalterlich",
-      "beschreibung": "-",
+      "setting": "schwarzpulver",
+      "beschreibung": "Nachladen 2.",
       "aktiv": true,
       "typ": "Fernkampf",
       "mindeststaerke": "W4",
@@ -10051,6 +10051,386 @@
       "kosten": 200,
       "setting": "fantasy",
       "beschreibung": "Schützt den Benutzer für eine Stunde vor extremer Hitze, Kälte und schädlichen Umgebungseinflüssen.",
+      "aktiv": true
+    },
+    "Kurzschwert": {
+      "name": "Kurzschwert",
+      "kategorie": "Waffe",
+      "gewicht": 1,
+      "kosten": 10,
+      "setting": "mittelalterlich",
+      "beschreibung": "",
+      "aktiv": true,
+      "typ": "Nahkampf",
+      "mindeststaerke": "W6",
+      "eigenschaften": {
+        "Schaden": "Stä+W6",
+        "Reichweite": "nah",
+        "FR": "-",
+        "Schuss": "-",
+        "PB": "-"
+      }
+    },
+    "Hellebarde": {
+      "name": "Hellebarde",
+      "kategorie": "Waffe",
+      "gewicht": 6,
+      "kosten": 10,
+      "setting": "mittelalterlich",
+      "beschreibung": "PB 1, Reichweite 1, Zweihändig",
+      "aktiv": true,
+      "typ": "Nahkampf",
+      "mindeststaerke": "W8",
+      "eigenschaften": {
+        "Schaden": "Stä+W8",
+        "Reichweite": "1",
+        "FR": "-",
+        "Schuss": "-",
+        "PB": "1"
+      }
+    },
+    "Stachelhandschuh": {
+      "name": "Stachelhandschuh",
+      "kategorie": "Waffe",
+      "gewicht": 0.5,
+      "kosten": 5,
+      "setting": "mittelalterlich",
+      "beschreibung": "+1 auf Stärkeproben gegen Entwaffnen",
+      "aktiv": true,
+      "typ": "Nahkampf",
+      "mindeststaerke": "W6",
+      "eigenschaften": {
+        "Schaden": "Stä+W4",
+        "Reichweite": "nah",
+        "FR": "-",
+        "Schuss": "-",
+        "PB": "-"
+      }
+    },
+    "Ineinandergreifender Schild": {
+      "name": "Ineinandergreifender Schild",
+      "kategorie": "Allgemein",
+      "gewicht": 0,
+      "kosten": 10,
+      "setting": "mittelalterlich",
+      "beschreibung": "Schildaufwertung: Benachbarte Charaktere mit ineinandergreifenden Schilden können ihren Deckungsbonus gegen Fernangriffe bis maximal −6 kombinieren.",
+      "aktiv": true
+    },
+    "Schildstacheln": {
+      "name": "Schildstacheln",
+      "kategorie": "Allgemein",
+      "gewicht": 2.5,
+      "kosten": 20,
+      "setting": "mittelalterlich",
+      "beschreibung": "Schildaufwertung: +1 Schaden bei Angriffen mit dem Schild.",
+      "aktiv": true
+    },
+    "Lederner Rossharnisch": {
+      "name": "Lederner Rossharnisch",
+      "kategorie": "Rüstung",
+      "gewicht": 25,
+      "kosten": 300,
+      "setting": "mittelalterlich",
+      "beschreibung": "Tierrüstung aus Leder für Reittiere der Größe 2.",
+      "aktiv": true,
+      "torso": 2,
+      "arme": 0,
+      "beine": 0,
+      "kopf": 0,
+      "mindeststaerke": "W8"
+    },
+    "Ketten-/Schuppen-Rossharnisch": {
+      "name": "Ketten-/Schuppen-Rossharnisch",
+      "kategorie": "Rüstung",
+      "gewicht": 55,
+      "kosten": 500,
+      "setting": "mittelalterlich",
+      "beschreibung": "Tierrüstung aus Kette oder Schuppen für Reittiere der Größe 2.",
+      "aktiv": true,
+      "torso": 3,
+      "arme": 0,
+      "beine": 0,
+      "kopf": 0,
+      "mindeststaerke": "W10"
+    },
+    "Bronze-Rossharnisch": {
+      "name": "Bronze-Rossharnisch",
+      "kategorie": "Rüstung",
+      "gewicht": 60,
+      "kosten": 1500,
+      "setting": "mittelalterlich",
+      "beschreibung": "Tierrüstung aus Bronze für Reittiere der Größe 2.",
+      "aktiv": true,
+      "torso": 3,
+      "arme": 0,
+      "beine": 0,
+      "kopf": 0,
+      "mindeststaerke": "W10"
+    },
+    "Platten-Rossharnisch": {
+      "name": "Platten-Rossharnisch",
+      "kategorie": "Rüstung",
+      "gewicht": 65,
+      "kosten": 5000,
+      "setting": "mittelalterlich",
+      "beschreibung": "Tierrüstung aus Platten für Reittiere der Größe 2.",
+      "aktiv": true,
+      "torso": 4,
+      "arme": 0,
+      "beine": 0,
+      "kopf": 0,
+      "mindeststaerke": "W12"
+    },
+    "Korb": {
+      "name": "Korb",
+      "kategorie": "Allgemein",
+      "gewicht": 0.5,
+      "kosten": 0.5,
+      "setting": "mittelalterlich",
+      "beschreibung": "",
+      "aktiv": true
+    },
+    "Kutsche": {
+      "name": "Kutsche",
+      "kategorie": "Allgemein",
+      "gewicht": 1000,
+      "kosten": 100,
+      "setting": "mittelalterlich",
+      "beschreibung": "",
+      "aktiv": true
+    },
+    "Sack, groß": {
+      "name": "Sack, groß",
+      "kategorie": "Allgemein",
+      "gewicht": 0.5,
+      "kosten": 1,
+      "setting": "mittelalterlich",
+      "beschreibung": "",
+      "aktiv": true
+    },
+    "Satteltaschen": {
+      "name": "Satteltaschen",
+      "kategorie": "Allgemein",
+      "gewicht": 4,
+      "kosten": 4,
+      "setting": "mittelalterlich",
+      "beschreibung": "",
+      "aktiv": true
+    },
+    "Topf, Eisen": {
+      "name": "Topf, Eisen",
+      "kategorie": "Allgemein",
+      "gewicht": 2,
+      "kosten": 0.5,
+      "setting": "mittelalterlich",
+      "beschreibung": "",
+      "aktiv": true
+    },
+    "Truhe (klein)": {
+      "name": "Truhe (klein)",
+      "kategorie": "Allgemein",
+      "gewicht": 12.5,
+      "kosten": 2,
+      "setting": "mittelalterlich",
+      "beschreibung": "",
+      "aktiv": true
+    },
+    "Truhe (groß)": {
+      "name": "Truhe (groß)",
+      "kategorie": "Allgemein",
+      "gewicht": 37.5,
+      "kosten": 20,
+      "setting": "mittelalterlich",
+      "beschreibung": "",
+      "aktiv": true
+    },
+    "Vergrößerungsglas": {
+      "name": "Vergrößerungsglas",
+      "kategorie": "Allgemein",
+      "gewicht": 0,
+      "kosten": 100,
+      "setting": "mittelalterlich",
+      "beschreibung": "",
+      "aktiv": true
+    },
+    "Wurfhaken": {
+      "name": "Wurfhaken",
+      "kategorie": "Allgemein",
+      "gewicht": 2,
+      "kosten": 2,
+      "setting": "mittelalterlich",
+      "beschreibung": "Wird mit Reichweite 3/6/12 geworfen; bei einem Treffer sitzt der Haken und trägt bis zu 100 kg.",
+      "aktiv": true
+    },
+    "Zauberbuch (leer)": {
+      "name": "Zauberbuch (leer)",
+      "kategorie": "Allgemein",
+      "gewicht": 1.5,
+      "kosten": 15,
+      "setting": "mittelalterlich",
+      "beschreibung": "",
+      "aktiv": true
+    },
+    "Zelt, Biwak (2 Personen)": {
+      "name": "Zelt, Biwak (2 Personen)",
+      "kategorie": "Allgemein",
+      "gewicht": 10,
+      "kosten": 10,
+      "setting": "mittelalterlich",
+      "beschreibung": "",
+      "aktiv": true
+    },
+    "Zelt (6 Personen)": {
+      "name": "Zelt (6 Personen)",
+      "kategorie": "Allgemein",
+      "gewicht": 20,
+      "kosten": 30,
+      "setting": "mittelalterlich",
+      "beschreibung": "",
+      "aktiv": true
+    },
+    "Zelt, Pavillon (15 Personen)": {
+      "name": "Zelt, Pavillon (15 Personen)",
+      "kategorie": "Allgemein",
+      "gewicht": 25,
+      "kosten": 100,
+      "setting": "mittelalterlich",
+      "beschreibung": "",
+      "aktiv": true
+    },
+    "Bankett (pro Person)": {
+      "name": "Bankett (pro Person)",
+      "kategorie": "Allgemein",
+      "gewicht": 0,
+      "kosten": 10,
+      "setting": "mittelalterlich",
+      "beschreibung": "",
+      "aktiv": true
+    },
+    "Bier, 5 l": {
+      "name": "Bier, 5 l",
+      "kategorie": "Allgemein",
+      "gewicht": 5,
+      "kosten": 2,
+      "setting": "mittelalterlich",
+      "beschreibung": "",
+      "aktiv": true
+    },
+    "Elefant": {
+      "name": "Elefant",
+      "kategorie": "Reittier",
+      "gewicht": 0,
+      "kosten": 1000,
+      "setting": "mittelalterlich",
+      "beschreibung": "Tier.",
+      "aktiv": true
+    },
+    "Kamel": {
+      "name": "Kamel",
+      "kategorie": "Reittier",
+      "gewicht": 0,
+      "kosten": 150,
+      "setting": "mittelalterlich",
+      "beschreibung": "Tier.",
+      "aktiv": true
+    },
+    "Maultier/Esel": {
+      "name": "Maultier/Esel",
+      "kategorie": "Reittier",
+      "gewicht": 0,
+      "kosten": 8,
+      "setting": "mittelalterlich",
+      "beschreibung": "Tier.",
+      "aktiv": true
+    },
+    "Pony": {
+      "name": "Pony",
+      "kategorie": "Reittier",
+      "gewicht": 0,
+      "kosten": 30,
+      "setting": "mittelalterlich",
+      "beschreibung": "Tier.",
+      "aktiv": true
+    },
+    "Reitpferd": {
+      "name": "Reitpferd",
+      "kategorie": "Reittier",
+      "gewicht": 0,
+      "kosten": 75,
+      "setting": "mittelalterlich",
+      "beschreibung": "Tier.",
+      "aktiv": true
+    },
+    "Habicht/Falke": {
+      "name": "Habicht/Falke",
+      "kategorie": "Allgemein",
+      "gewicht": 0,
+      "kosten": 50,
+      "setting": "mittelalterlich",
+      "beschreibung": "Tier.",
+      "aktiv": true
+    },
+    "Wachhund": {
+      "name": "Wachhund",
+      "kategorie": "Allgemein",
+      "gewicht": 0,
+      "kosten": 25,
+      "setting": "mittelalterlich",
+      "beschreibung": "Tier.",
+      "aktiv": true
+    },
+    "Feenwein": {
+      "name": "Feenwein",
+      "kategorie": "Allgemein",
+      "gewicht": 0.5,
+      "kosten": 200,
+      "setting": "mittelalterlich",
+      "beschreibung": "Gift (beeinträchtigend [Verstand], eingenommen).",
+      "aktiv": true
+    },
+    "Goblingift": {
+      "name": "Goblingift",
+      "kategorie": "Allgemein",
+      "gewicht": 0.5,
+      "kosten": 150,
+      "setting": "mittelalterlich",
+      "beschreibung": "Gift (beeinträchtigend [Geschicklichkeit], Verletzung). Goblins sind immun.",
+      "aktiv": true
+    },
+    "Gruftsporen": {
+      "name": "Gruftsporen",
+      "kategorie": "Allgemein",
+      "gewicht": 0.5,
+      "kosten": 75,
+      "setting": "mittelalterlich",
+      "beschreibung": "Gift (leicht, eingeatmet).",
+      "aktiv": true
+    },
+    "Medusenblut": {
+      "name": "Medusenblut",
+      "kategorie": "Allgemein",
+      "gewicht": 0.5,
+      "kosten": 300,
+      "setting": "mittelalterlich",
+      "beschreibung": "Gift (beeinträchtigend [Konstitution], Kontakt).",
+      "aktiv": true
+    },
+    "Mondschluck": {
+      "name": "Mondschluck",
+      "kategorie": "Allgemein",
+      "gewicht": 0.5,
+      "kosten": 75,
+      "setting": "mittelalterlich",
+      "beschreibung": "Gift (beeinträchtigend [Willenskraft], eingenommen).",
+      "aktiv": true
+    },
+    "Wyverngift": {
+      "name": "Wyverngift",
+      "kategorie": "Allgemein",
+      "gewicht": 0.5,
+      "kosten": 100,
+      "setting": "mittelalterlich",
+      "beschreibung": "Gift (lähmend, Verletzung).",
       "aktiv": true
     }
   },

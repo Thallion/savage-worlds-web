@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 # Nächtliches Backup von data/ (SQLite-DB, eigene Settings, Porträts) auf die
 # externe Platte. Läuft per systemd-Timer (scripts/systemd/sw-chargen-backup.*).
+# Die App selbst liegt auf plex2 — das Backup geht deshalb auf plex1, damit
+# es den Ausfall einer Platte übersteht.
 #
 # Die DB wird über die SQLite-Backup-API kopiert — konsistent auch dann, wenn
 # das Backend gerade schreibt (ein einfaches cp könnte eine halbe DB sichern).
@@ -10,12 +12,12 @@
 #
 # Wiederherstellen:
 #   sudo docker-compose stop backend
-#   sudo tar -xzf <archiv> -C ~/savage-worlds-web     # legt data/ neu an
-#   sudo chown -R 1000:1000 ~/savage-worlds-web/data && sudo docker-compose start backend
+#   sudo tar -xzf <archiv> -C /media/plex2/pinas/savage-worlds-web     # legt data/ neu an
+#   sudo chown -R 1000:1000 /media/plex2/pinas/savage-worlds-web/data && sudo docker-compose start backend
 set -euo pipefail
 
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
-MOUNT="${BACKUP_MOUNT:-/media/plex2}"
+MOUNT="${BACKUP_MOUNT:-/media/plex1}"
 ZIEL="${BACKUP_ZIEL:-$MOUNT/backups/sw-chargen}"
 BEHALTEN_TAGE="${BEHALTEN_TAGE:-30}"
 

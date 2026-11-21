@@ -5,10 +5,11 @@
 [Unit]
 Description=Savage-Worlds-Chargen: Docker-Images aktualisieren
 Wants=network-online.target
-After=network-online.target docker.service
+After=network-online.target docker.service media-plex2.mount
+RequiresMountsFor=/media/plex2
 
 [Service]
 Type=oneshot
-WorkingDirectory=/home/exnef/savage-worlds-web
-ExecStart=/home/exnef/savage-worlds-web/scripts/pi-auto-update.sh
+WorkingDirectory=/media/plex2/pinas/savage-worlds-web
+ExecStart=/media/plex2/pinas/savage-worlds-web/scripts/pi-auto-update.sh
 TimeoutStartSec=2h

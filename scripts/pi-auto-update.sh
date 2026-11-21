@@ -24,9 +24,18 @@ pruefe_gesundheit() {
     return 1
 }
 
+# Image-Namen: Compose v2 benennt gebaute Images "<projekt>-<dienst>", v1 "<projekt>_<dienst>"
+image_name() {
+    if docker image inspect "${PROJEKT}-$1:latest" >/dev/null 2>&1; then
+        echo "${PROJEKT}-$1"
+    else
+        echo "${PROJEKT}_$1"
+    fi
+}
+
 echo "==> Sichere aktuelle Images als :vorher"
 for s in "${GEBAUT[@]}"; do
-    docker tag "${PROJEKT}_${s}:latest" "${PROJEKT}_${s}:vorher" 2>/dev/null || true
+    docker tag "$(image_name "$s"):latest" "$(image_name "$s"):vorher" 2>/dev/null || true
 done
 
 echo "==> Hole neue Images und baue neu"
@@ -39,7 +48,7 @@ if pruefe_gesundheit; then
 else
     echo "!!! Health-Check fehlgeschlagen — stelle vorherige Images wieder her" >&2
     for s in "${GEBAUT[@]}"; do
-        docker tag "${PROJEKT}_${s}:vorher" "${PROJEKT}_${s}:latest" 2>/dev/null || true
+        docker tag "$(image_name "$s"):vorher" "$(image_name "$s"):latest" 2>/dev/null || true
     done
     docker-compose up -d
     pruefe_gesundheit && echo "==> Rollback erfolgreich" >&2

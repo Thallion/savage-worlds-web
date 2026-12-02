@@ -262,6 +262,9 @@ def _kopf(bogen: _Bogen, daten: dict, bild: bytes | None = None) -> list:
         kopf = Table([["", text, portraet]], colWidths=[PORTRAET_BREITE, mitte, PORTRAET_BREITE])
         kopf.setStyle(TableStyle([
             ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+            # In Tabellenzellen ignoriert reportlab das hAlign der Icon-Reihe —
+            # ohne CENTER rutscht sie an den linken Rand der Mittelspalte
+            ("ALIGN", (1, 0), (1, 0), "CENTER"),
             ("LEFTPADDING", (0, 0), (-1, -1), 0),
             ("RIGHTPADDING", (0, 0), (-1, -1), 0),
             ("TOPPADDING", (0, 0), (-1, -1), 0),
@@ -328,7 +331,9 @@ def _attribute_fertigkeiten(bogen: _Bogen, daten: dict, setting: dict, werte: di
 
     zwei_spalten = Table(
         [[links, rechts]],
-        colWidths=[spalte_breite, spalte_breite],
+        # Zellbreite = Inhalt + 4 mm Innenabstand zur Spaltenfuge, damit die
+        # Tabelle genau INHALT_BREITE breit ist und nicht eingerückt zentriert wird
+        colWidths=[spalte_breite + 4 * mm, spalte_breite + 4 * mm],
         style=TableStyle([
             ("VALIGN", (0, 0), (-1, -1), "TOP"),
             ("LEFTPADDING", (0, 0), (0, 0), 0),

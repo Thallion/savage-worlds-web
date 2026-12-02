@@ -1565,6 +1565,41 @@ def test_rueckgaengig_blockiert_bei_rangverlust(daten):
     ]
 
 
+def test_vierter_aufstieg_darf_fortgeschrittenen_talent_kaufen(daten):
+    # Der 4. Aufstieg ist der erste des Rangs Fortgeschritten: Rang-Gate
+    # prüft den Rang nach der Bezahlung (wie das Journal)
+    d = mit_aufstiegen(daten, 4)
+    for _ in range(3):
+        d = aktion("attribut/steigern", d, "Stärke")["charakter_daten"]
+    assert "Kampfreflexe" in aktion("talente/verfuegbar", d)["verfuegbar"]
+    r = aktion("talent/waehlen", d, "Kampfreflexe")  # Rang F
+    assert r["success"], r["message"]
+    assert journal(r["charakter_daten"])[-1]["rang"] == "Fortgeschritten"
+    assert aktion("berechne", r["charakter_daten"])["rang"] == "Fortgeschritten"
+
+
+def test_dritter_aufstieg_bleibt_anfaenger(daten):
+    d = mit_aufstiegen(daten, 4)
+    for _ in range(2):
+        d = aktion("attribut/steigern", d, "Stärke")["charakter_daten"]
+    assert "Kampfreflexe" not in aktion("talente/verfuegbar", d)["verfuegbar"]
+    r = aktion("talent/waehlen", d, "Kampfreflexe")
+    assert not r["success"]
+    assert "Anfänger" in r["message"]
+
+
+def test_freier_slot_nutzt_rang_ohne_aufstieg(daten):
+    # Talent aus einem freien Slot kostet keinen Aufstieg — der Rang bleibt
+    # der aus den bisher ausgegebenen Aufstiegen
+    d = mit_aufstiegen(daten, 4)
+    for _ in range(3):
+        d = aktion("attribut/steigern", d, "Stärke")["charakter_daten"]
+    d["verbleibende_talente"] = 1
+    r = aktion("talent/waehlen", d, "Kampfreflexe")
+    assert not r["success"]
+    assert "Anfänger" in r["message"]
+
+
 def test_rueckgaengig_talent_als_voraussetzung(daten):
     d = mit_aufstiegen(daten, 2)
     d = aktion("talent/waehlen", d, "Glück")["charakter_daten"]

@@ -44,9 +44,21 @@ def charakter_rang(daten: dict) -> str:
     return rang_fuer_aufstiege(ausgegebene_aufstiege(daten))
 
 
-def rang_erlaubt(element_rang: str, daten: dict) -> bool:
-    """True, wenn der Rang des Talents/der Macht den Charakterrang nicht übersteigt."""
-    rang_name = charakter_rang(daten)
+def kauf_rang(daten: dict, kosten: float = 0) -> str:
+    """Rang, in dem eine Steigerung für `kosten` Aufstiege gekauft wird.
+
+    Maßgeblich ist der Rang nach der Bezahlung (wie im Steigerungs-Journal):
+    der 4. Aufstieg ist bereits der erste des Rangs Fortgeschritten und darf
+    Fortgeschrittenen-Talente kaufen."""
+    if not daten.get("char_gen_completed"):
+        return "Anfänger"
+    return rang_fuer_aufstiege(ausgegebene_aufstiege(daten) + kosten)
+
+
+def rang_erlaubt(element_rang: str, daten: dict, kosten: float = 0) -> bool:
+    """True, wenn der Rang des Talents/der Macht den Charakterrang nicht
+    übersteigt. kosten: Aufstiege, mit denen das Element gerade bezahlt wird."""
+    rang_name = kauf_rang(daten, kosten)
     char_index = next(
         (i for i, (_, _, name) in enumerate(RANG_MAPPING) if name == rang_name), 0
     )

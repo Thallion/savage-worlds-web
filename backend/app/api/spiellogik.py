@@ -30,6 +30,7 @@ from app.services.aufstiege import (
     AUFSTIEG_KOSTEN_HANDICAP,
     AUFSTIEG_KOSTEN_TALENT,
     charakter_rang,
+    kauf_rang,
     rang_erlaubt,
 )
 from app.services.talent_effekte import (
@@ -938,6 +939,16 @@ def _pathfinder_kostenlos_moeglich(daten: dict, talent_data: dict) -> bool:
     return daten.get("pathfinder_kostenlose_talente_gewaehlt", 0) < maximum
 
 
+def _talent_aufstiegskosten(daten: dict, talent_data: dict) -> float:
+    """Aufstiege, die die Wahl dieses Talents kostet — gleiche Reihenfolge der
+    Zahlungsquellen wie in talent_waehlen (kostenlos, freier Slot, Aufstieg)."""
+    if not daten.get("char_gen_completed") or talent_data.get("kostenlos"):
+        return 0
+    if daten.get("verbleibende_talente", 0) > 0:
+        return 0
+    return AUFSTIEG_KOSTEN_TALENT
+
+
 def _ist_talent_duplizierbar(talent_name: str, talent_data: dict) -> bool:
     """Mehrfachauswahl wie im Original: erlaubt (z. B. "Neue Mächte",
     "Machtpunkte", "Anhänger"), außer das Talent steht in der Sperrliste
@@ -968,9 +979,13 @@ def talent_waehlen(req: SpiellogikRequest):
             success=False, message=f"'{talent_name}' kann nicht mehrfach ausgewählt werden"
         )
 
+    # Rang des Kaufs: wird das Talent mit einem Aufstieg bezahlt, zählt der
+    # Rang nach der Bezahlung (der 4. Aufstieg ist schon Fortgeschritten)
+    aufstieg_kosten = _talent_aufstiegskosten(daten, talent_data)
+    aktueller_rang = kauf_rang(daten, aufstieg_kosten)
+
     # Einmal pro Rang (z. B. "Machtpunkte"), ab Legendär beliebig oft
     if einmal_pro_rang_regel(talent_name) is not None and not req.ignoriere_pruefungen:
-        aktueller_rang = charakter_rang(daten)
         if aktueller_rang != "Legendär" and aktueller_rang in talent_kopie_raenge(daten, talent_name):
             return SpiellogikResponse(
                 success=False,
@@ -979,14 +994,14 @@ def talent_waehlen(req: SpiellogikRequest):
                 bestaetigung_moeglich=True,
             )
 
-    # Rang-Gate gegen den Charakterrang (aus ausgegebenen Aufstiegen; bei der
-    # Erschaffung Anfänger); wie im Original per Bestätigung überspringbar
+    # Rang-Gate gegen den Rang des Kaufs (bei der Erschaffung Anfänger);
+    # wie im Original per Bestätigung überspringbar
     rang = talent_data.get("rang", "A")
-    if not rang_erlaubt(rang, daten) and not req.ignoriere_pruefungen:
+    if not rang_erlaubt(rang, daten, aufstieg_kosten) and not req.ignoriere_pruefungen:
         return SpiellogikResponse(
             success=False,
             message=f"'{talent_name}' erfordert Rang {RANG_NAMEN.get(rang, rang)} — "
-            f"der Charakter ist {charakter_rang(daten)}",
+            f"der Charakter ist {aktueller_rang}",
             bestaetigung_moeglich=True,
         )
 
@@ -2011,7 +2026,7 @@ def talente_verfuegbar(req: SpiellogikRequest):
     verfuegbar = [
         name
         for name, talent in setting_talente.items()
-        if rang_erlaubt(talent.get("rang", "A"), daten)
+        if rang_erlaubt(talent.get("rang", "A"), daten, _talent_aufstiegskosten(daten, talent))
         and not pruefe_voraussetzungen(talent, daten, setting_talente, setting.get("handicaps"))
     ]
     return {"verfuegbar": verfuegbar}

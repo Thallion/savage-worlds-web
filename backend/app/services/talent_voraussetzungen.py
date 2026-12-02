@@ -45,8 +45,8 @@ def einmal_pro_rang_regel(talent_name: str) -> dict | None:
 
 
 def talent_kopie_raenge(daten: dict, talent_name: str) -> list[str]:
-    """Rang je gewählter Kopie des Talents, zum Zeitpunkt der Wahl (vor der
-    Bezahlung, wie das Rang-Gate). Kopien aus dem Steigerungs-Journal tragen
+    """Rang je gewählter Kopie des Talents, zum Zeitpunkt der Wahl (nach der
+    Bezahlung, wie Rang-Gate und Journal). Kopien aus dem Steigerungs-Journal tragen
     den Rang aus der laufenden Aufstiegssumme; ältere (Erschaffung, Importe)
     gelten als Anfänger."""
     anzahl = daten.get("selected_talente", []).count(talent_name)
@@ -65,7 +65,7 @@ def talent_kopie_raenge(daten: dict, talent_name: str) -> list[str]:
     journal_raenge = []
     for eintrag in entries:
         if eintrag.get("type") == "talent_hinzugefuegt" and (eintrag.get("details") or {}).get("name") == talent_name:
-            journal_raenge.append(rang_fuer_aufstiege(summe))
+            journal_raenge.append(rang_fuer_aufstiege(summe + kosten(eintrag)))
         summe += kosten(eintrag)
     journal_raenge = journal_raenge[-anzahl:] if anzahl else []
     return ["Anfänger"] * (anzahl - len(journal_raenge)) + journal_raenge

@@ -452,3 +452,48 @@ def test_migration_laesst_andere_talent_effekte_unangetastet():
     neu, geaendert = ergaenze_fehlende_eigenschaften(alt)
     assert not geaendert
     assert neu["talent_effekte"] == alt["talent_effekte"]
+
+
+def test_migration_handicap_ohne_suffix_wird_leicht_variante():
+    # Savage Aventurien führte "Hässlich" zusätzlich zu "Hässlich_leicht";
+    # Bestandscharaktere mit dem alten Schlüssel werden umgestellt
+    daten = initialisiere_charakter_daten("Testheld", "Savage Aventurien")
+    daten["selected_handicaps"] = ["Hässlich", "Geheimnis", "Geheimnis_leicht", "Feige"]
+    daten["handicap_punkte_gewaehrt"] = {"Hässlich": 1, "Geheimnis": 1, "Geheimnis_leicht": 1, "Feige": 2}
+    daten["gesamt_handicap_punkte"] = 5
+    daten["steigerungs_journal"] = {"entries": [
+        {"id": "a", "type": "handicap_entfernt", "rang": "Anfänger", "details": {"name": "Hässlich"}},
+        {"id": "b", "type": "talent_hinzugefuegt", "rang": "Anfänger", "details": {"name": "Hässlich"}},
+    ]}
+
+    neu, geaendert = ergaenze_fehlende_eigenschaften(daten)
+
+    assert geaendert
+    assert neu["selected_handicaps"] == ["Hässlich_leicht", "Geheimnis_leicht", "Geheimnis_leicht", "Feige"]
+    assert neu["handicap_punkte_gewaehrt"] == {"Hässlich_leicht": 1, "Geheimnis_leicht": 2, "Feige": 2}
+    assert neu["gesamt_handicap_punkte"] == 5
+    eintraege = neu["steigerungs_journal"]["entries"]
+    assert eintraege[0]["details"]["name"] == "Hässlich_leicht"
+    assert eintraege[1]["details"]["name"] == "Hässlich"  # kein Handicap-Eintrag
+    # Ein zweiter Durchlauf ändert nichts mehr
+    assert ergaenze_fehlende_eigenschaften(neu)[1] is False
+
+
+def test_migration_handicap_bleibt_in_settings_mit_altem_schluessel():
+    # In SWAE gibt es "Hässlich" ohne Suffix weiterhin
+    daten = initialisiere_charakter_daten("Testheld", "SWAE")
+    daten["selected_handicaps"] = ["Hässlich"]
+    neu, _ = ergaenze_fehlende_eigenschaften(daten)
+    assert neu["selected_handicaps"] == ["Hässlich"]
+
+
+def test_kein_setting_fuehrt_leichtes_handicap_doppelt():
+    # "X" (leicht) neben "X_schwer" ist ein gültiges Paar; "X" neben
+    # "X_leicht" ist dasselbe Handicap zweimal
+    import json
+    from pathlib import Path
+
+    for datei in sorted((Path(__file__).parent.parent / "gamelogic" / "settings").glob("*.json")):
+        handicaps = json.loads(datei.read_text(encoding="utf-8")).get("handicaps", {})
+        doppelt = [name for name in handicaps if f"{name}_leicht" in handicaps]
+        assert not doppelt, f"{datei.stem}: {doppelt}"

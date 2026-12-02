@@ -8658,15 +8658,6 @@
       "aktiv": true,
       "custom": false
     },
-    "Dünnhäutig": {
-      "name": "Dünnhäutig",
-      "stufe": "leicht",
-      "punkte": 1,
-      "beschreibung": "Abzug von –2 beim Widerstand gegen Provozieren.",
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "custom": false
-    },
     "Amorös_leicht": {
       "name": "Amorös",
       "stufe": "leicht",
@@ -8829,74 +8820,11 @@
       "aktiv": true,
       "custom": false
     },
-    "Beschämt": {
-      "name": "Beschämt",
-      "stufe": "leicht",
-      "punkte": 1,
-      "beschreibung": "Der Charakter wird von einem tragischen Ereignis aus seiner Vergangenheit heimgesucht.",
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "custom": false
-    },
-    "Eifersüchtig": {
-      "name": "Eifersüchtig",
-      "stufe": "leicht",
-      "punkte": 1,
-      "beschreibung": "Der Charakter will das, was andere haben.",
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "custom": false
-    },
-    "Geheimnis": {
-      "name": "Geheimnis",
-      "stufe": "leicht",
-      "punkte": 1,
-      "beschreibung": "Der Held hat ein dunkles Geheimnis.",
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "custom": false
-    },
-    "Hässlich": {
-      "name": "Hässlich",
-      "stufe": "leicht",
-      "punkte": 1,
-      "beschreibung": "Der Charakter ist körperlich unattraktiv und zieht –1 von Überredenproben ab.",
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "custom": false
-    },
     "Heldenhaft": {
       "name": "Heldenhaft",
       "stufe": "schwer",
       "punkte": 2,
       "beschreibung": "Der Charakter hilft immer anderen, die in Not sind.",
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "custom": false
-    },
-    "Jung": {
-      "name": "Jung",
-      "stufe": "leicht",
-      "punkte": 1,
-      "beschreibung": "4 Attributspunkte, 10 Fertigkeitspunkte, ein zusätzlicher Benny pro Sitzung.",
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "custom": false
-    },
-    "Schlechte Augen": {
-      "name": "Schlechte Augen",
-      "stufe": "leicht",
-      "punkte": 1,
-      "beschreibung": "–1 auf alle Eigenschaftsproben, die auf Sicht basieren (Brille negiert Abzug).",
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "custom": false
-    },
-    "Skrupellos": {
-      "name": "Skrupellos",
-      "stufe": "leicht",
-      "punkte": 1,
-      "beschreibung": "Der Charakter tut, was nötig ist, um seinen Willen durchzusetzen.",
       "ausgewaehlt": false,
       "aktiv": true,
       "custom": false

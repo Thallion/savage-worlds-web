@@ -239,6 +239,52 @@ def _rekonstruiere_volk_effekte(daten: dict, volk_name: str, volk_data: dict, se
     return tracking
 
 
+def _ersetze_namen(wert, alt: str, neu: str):
+    """Ersetzt alt durch neu in Strings, Listen und Dict-Werten (rekursiv)."""
+    if wert == alt:
+        return neu
+    if isinstance(wert, list):
+        return [_ersetze_namen(w, alt, neu) for w in wert]
+    if isinstance(wert, dict):
+        return {k: _ersetze_namen(v, alt, neu) for k, v in wert.items()}
+    return wert
+
+
+def migriere_handicap_schluessel(daten: dict, setting: dict) -> bool:
+    """Handicaps ohne Stufen-Suffix, die das Setting nur noch als
+    "<Name>_leicht" führt (z. B. entfernte Dubletten in Savage Aventurien),
+    auf den neuen Schlüssel umstellen — samt Punkte-Buchhaltung, Journal und
+    Talent-/Volks-Effekten."""
+    handicaps = setting.get("handicaps") or {}
+    if not handicaps:
+        return False
+    umbenennen = {
+        name: f"{name}_leicht"
+        for name in dict.fromkeys(daten.get("selected_handicaps") or [])
+        if name not in handicaps and f"{name}_leicht" in handicaps
+    }
+    for alt, neu in umbenennen.items():
+        selected = daten["selected_handicaps"]
+        kopien_neu = selected.count(neu)
+        daten["selected_handicaps"] = [neu if h == alt else h for h in selected]
+
+        # Summe der gutgeschriebenen Punkte über alle Kopien; fehlt ein
+        # Eintrag, hat jede Kopie die vollen Punkte (leicht = 1) erhalten
+        gewaehrt = daten.get("handicap_punkte_gewaehrt")
+        if isinstance(gewaehrt, dict) and alt in gewaehrt:
+            gewaehrt[neu] = gewaehrt.pop(alt) + gewaehrt.get(neu, kopien_neu)
+
+        journal = daten.get("steigerungs_journal")
+        if isinstance(journal, dict):
+            for eintrag in journal.get("entries") or []:
+                if str(eintrag.get("type", "")).startswith("handicap") and eintrag.get("details"):
+                    eintrag["details"] = _ersetze_namen(eintrag["details"], alt, neu)
+        for feld in ("talent_effekte", "volk_effekte"):
+            if daten.get(feld):
+                daten[feld] = _ersetze_namen(daten[feld], alt, neu)
+    return bool(umbenennen)
+
+
 def _migriere_kivy_altformat(daten: dict, setting: dict) -> bool:
     """Migriert Alt-Exporte der Kivy-App aufs Web-Format (in-place).
 
@@ -457,6 +503,7 @@ def ergaenze_fehlende_eigenschaften(daten: dict) -> tuple[dict, bool]:
     # validieren kann
     geaendert = _migriere_kivy_altformat(neu, setting) or geaendert
     geaendert = migriere_temporaere_attribut_effekte(neu) or geaendert
+    geaendert = migriere_handicap_schluessel(neu, setting) or geaendert
 
     start_attr = config.get("start_attributsteigerungen", START_ATTRIBUTSTEIGERUNGEN)
     start_fert = config.get("start_fertigkeitssteigerungen", START_FERTIGKEITSSTEIGERUNGEN)

@@ -22,7 +22,7 @@
               <strong>{{ a.name }}</strong><template v-if="a.beschreibung">: {{ a.beschreibung }}</template>
             </div>
           </div>
-          <v-expansion-panels variant="accordion" class="mt-4">
+          <v-expansion-panels v-if="uebrige.length" variant="accordion" class="mt-4">
             <v-expansion-panel>
               <v-expansion-panel-title class="text-body-2">
                 {{ gewaehlte.length ? 'Weitere' : 'Mögliche' }} Ausprägungen ({{ uebrige.length }})
@@ -59,9 +59,14 @@ const sichtbar = ref(false)
 const element = ref<Record<string, any> | null>(null)
 const fallbackName = ref('')
 const auswahl = ref<string[]>([])
+const eigene = ref<{ name: string; beschreibung?: string }[]>([])
 
 const auspraegungen = computed<{ name: string; beschreibung?: string }[]>(
-  () => element.value?.auspraegungen ?? [],
+  () => {
+    const setting: { name: string; beschreibung?: string }[] = element.value?.auspraegungen ?? []
+    const namen = new Set(setting.map((a) => a.name))
+    return [...setting, ...eigene.value.filter((a) => !namen.has(a.name))]
+  },
 )
 const gewaehlte = computed(() => auspraegungen.value.filter((a) => auswahl.value.includes(a.name)))
 const uebrige = computed(() => auspraegungen.value.filter((a) => !auswahl.value.includes(a.name)))
@@ -81,10 +86,16 @@ const chips = computed(() => {
   return werte
 })
 
-function oeffne(el: Record<string, any>, name = '', gewaehlteAuspraegungen: string[] = []) {
+function oeffne(
+  el: Record<string, any>,
+  name = '',
+  gewaehlteAuspraegungen: string[] = [],
+  eigeneAuspraegungen: { name: string; beschreibung?: string }[] = [],
+) {
   element.value = el
   fallbackName.value = name
   auswahl.value = gewaehlteAuspraegungen
+  eigene.value = eigeneAuspraegungen
   sichtbar.value = true
 }
 

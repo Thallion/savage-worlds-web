@@ -28,6 +28,8 @@ class SpiellogikRequest(BaseModel):
     konfiguration: dict[str, str] | None = None
     # Ausprägungen einer Macht festlegen (Savage Aventurien: DSA-Zauber/Liturgien)
     auswahl: list[str] | None = None
+    # Eigene Ausprägungen der Macht: [{"name", "beschreibung"}]; None = unverändert
+    eigene: list[dict[str, Any]] | None = None
 
 
 class CharakterbogenRequest(SpiellogikRequest):

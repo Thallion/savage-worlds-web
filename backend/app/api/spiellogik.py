@@ -1245,7 +1245,7 @@ def macht_auspraegungen(req: SpiellogikRequest):
     if not macht:
         return SpiellogikResponse(success=False, message=f"Macht '{macht_name}' nicht gefunden")
 
-    setze_auspraegungen(daten, macht, macht_name, req.auswahl or [])
+    setze_auspraegungen(daten, macht, macht_name, req.auswahl or [], req.eigene)
     return SpiellogikResponse(success=True, charakter_daten=daten)
 
 

@@ -41,8 +41,8 @@
           closable
           color="secondary"
           class="mr-2 mb-2 macht-chip"
-          :title="hatAuspraegungen(name) ? 'Ausprägungen wählen' : undefined"
-          @click="hatAuspraegungen(name) && oeffneAuspraegungen(name)"
+          title="Ausprägungen wählen oder eigene ergänzen"
+          @click="oeffneAuspraegungen(name)"
           @click:close="entferneMacht(name)"
         >
           {{ name }}
@@ -111,7 +111,7 @@
             {{ macht.beschreibung?.substring(0, 120) }}{{ macht.beschreibung?.length > 120 ? '...' : '' }}
           </v-list-item-subtitle>
           <div
-            v-if="selectedMaechte.includes(String(name)) && hatAuspraegungen(String(name))"
+            v-if="selectedMaechte.includes(String(name)) && (hatAuspraegungen(String(name)) || gewaehlteAuspraegungen(String(name)).length)"
             class="text-caption mt-1"
           >
             <template v-if="gewaehlteAuspraegungen(String(name)).length">
@@ -122,11 +122,11 @@
           </div>
           <template #append>
             <v-btn
-              v-if="selectedMaechte.includes(String(name)) && hatAuspraegungen(String(name))"
+              v-if="selectedMaechte.includes(String(name))"
               icon="mdi-format-list-checks"
               size="x-small"
               variant="text"
-              :title="`Ausprägungen wählen (${gewaehlteAuspraegungen(String(name)).length}/${macht.auspraegungen.length})`"
+              :title="`Ausprägungen wählen oder eigene ergänzen (${gewaehlteAuspraegungen(String(name)).length} gewählt)`"
               @click.stop="oeffneAuspraegungen(String(name))"
             />
             <v-btn
@@ -134,7 +134,7 @@
               size="x-small"
               variant="text"
               title="Beschreibung"
-              @click.stop="beschreibungDialog?.oeffne(macht, String(name), gewaehlteAuspraegungen(String(name)))"
+              @click.stop="beschreibungDialog?.oeffne(macht, String(name), gewaehlteAuspraegungen(String(name)), daten.eigene_auspraegungen?.[String(name)] ?? [])"
             />
             <v-btn
               icon="mdi-pencil"

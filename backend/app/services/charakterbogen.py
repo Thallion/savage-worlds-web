@@ -25,9 +25,9 @@ from pathlib import Path
 from app.services.ausruestung import malus_fuer
 from app.services.aufstiege import rang_fuer_aufstiege
 from app.services.macht_auspraegungen import (
+    alle_auspraegungen,
     gewaehlte_auspraegungen,
     macht_anzeigename,
-    verfuegbare_auspraegungen,
 )
 from app.services.statblock import ATTRIBUT_REIHENFOLGE
 from app.services.volk_effekte import gewaehltes_volk, volk_handicap_status
@@ -562,7 +562,7 @@ def _gliedere_macht_beschreibung(daten: dict, macht_name: str, macht: dict) -> l
             teile.append(("absatz", "", zeile.strip()))
 
     gewaehlt = set(gewaehlte_auspraegungen(daten, macht_name))
-    auspraegungen = [a for a in verfuegbare_auspraegungen(macht) if a["name"] in gewaehlt]
+    auspraegungen = [a for a in alle_auspraegungen(daten, macht, macht_name) if a["name"] in gewaehlt]
     if auspraegungen:
         teile.append(("titel", "", "Ausprägungen"))
         for a in auspraegungen:

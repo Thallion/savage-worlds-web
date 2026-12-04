@@ -75,6 +75,8 @@ export interface CharakterDaten {
   selected_maechte: string[]
   // gewählte Ausprägungen je Macht (Savage Aventurien: DSA-Zauber/Liturgien)
   macht_auspraegungen?: Record<string, string[]>
+  // vom Charakter selbst angelegte Ausprägungen je Macht (immer gewählt)
+  eigene_auspraegungen?: Record<string, { name: string; beschreibung?: string }[]>
   voelker_selected: Record<string, any>
   // Ausrüstung: {name: {anzahl, angelegt}}; Geld wird in /berechne hergeleitet
   ausruestung_selected?: Record<string, { anzahl: number; angelegt?: boolean }>

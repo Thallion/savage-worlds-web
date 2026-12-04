@@ -975,6 +975,66 @@ def test_charakterbogen_zeigt_nur_gewaehlte_auspraegungen(aventurien):
     assert macht_beschreibung(aventurien, "Strahl", strahl) == strahl["beschreibung"]
 
 
+def test_eigene_auspraegung_ergaenzen_und_entfernen(aventurien):
+    from app.services.charakter_init import load_setting
+    from app.services.macht_auspraegungen import macht_anzeigename, macht_beschreibung
+
+    eigene = [{"name": "Feuerlanze", "beschreibung": "Hausregel"}, {"name": " "}, {"name": "Ignifaxius"}]
+    d = aktion("macht/auspraegungen", aventurien, "Strahl", auswahl=["Ignifaxius"], eigene=eigene)["charakter_daten"]
+    # leere Namen und Dubletten zu Setting-Ausprägungen verworfen, eigene immer gewählt
+    assert d["eigene_auspraegungen"] == {"Strahl": [{"name": "Feuerlanze", "beschreibung": "Hausregel"}]}
+    assert d["macht_auspraegungen"]["Strahl"] == ["Ignifaxius", "Feuerlanze"]
+    assert macht_anzeigename(d, "Strahl") == "Strahl (Ignifaxius, Feuerlanze)"
+    strahl = load_setting("Savage Aventurien")["maechte"]["Strahl"]
+    assert "Feuerlanze: Hausregel" in macht_beschreibung(d, "Strahl", strahl)
+
+    # ohne "eigene" bleiben sie erhalten
+    d = aktion("macht/auspraegungen", d, "Strahl", auswahl=[])["charakter_daten"]
+    assert d["macht_auspraegungen"]["Strahl"] == ["Feuerlanze"]
+    # leere Liste löscht sie
+    d = aktion("macht/auspraegungen", d, "Strahl", auswahl=[], eigene=[])["charakter_daten"]
+    assert "Strahl" not in d["eigene_auspraegungen"]
+    assert "Strahl" not in d["macht_auspraegungen"]
+
+
+def test_eigene_auspraegung_auch_ohne_setting_auspraegungen():
+    d = initialisiere_charakter_daten("Magierin", "SWAE")
+    d["selected_maechte"] = ["Geschoss"]
+    d = aktion("macht/auspraegungen", d, "Geschoss", eigene=[{"name": "Feuerpfeil"}])["charakter_daten"]
+    assert d["macht_auspraegungen"] == {"Geschoss": ["Feuerpfeil"]}
+    d = aktion("macht/entfernen", d, "Geschoss")["charakter_daten"]
+    assert d["eigene_auspraegungen"] == {}
+
+
+def test_aventurien_auspraegungen_zuordnung():
+    from app.services.charakter_init import load_setting
+    m = load_setting("Savage Aventurien")["maechte"]
+    namen = lambda macht: {a["name"] for a in m[macht]["auspraegungen"]}
+    assert "Manifesto" in namen("Elementarmanipulation")
+    assert "Manifesto" not in namen("Gegenstand beschwören")
+    for elementar in ("Elementarer Diener", "Dschinnenruf", "Meister der Elemente", "Diener der Flammen"):
+        assert elementar in namen("Monster Beschwören")
+        assert elementar not in namen("Verbündeten beschwören")
+    assert "Sensattacco (Hinterhältiger Angriff)" in namen("Kriegersegen")
+
+
+def test_verschobene_auspraegung_wird_eigene():
+    from app.services.charakter_init import ergaenze_fehlende_eigenschaften
+    d = initialisiere_charakter_daten("Magierin", "Savage Aventurien")
+    d["selected_maechte"] = ["Gegenstand beschwören"]
+    d["macht_auspraegungen"] = {"Gegenstand beschwören": ["Manifesto", "Feenstaub"]}
+    neu, geaendert = ergaenze_fehlende_eigenschaften(d)
+    assert geaendert
+    assert neu["macht_auspraegungen"]["Gegenstand beschwören"] == ["Manifesto", "Feenstaub"]
+    eigene = neu["eigene_auspraegungen"]["Gegenstand beschwören"]
+    assert [a["name"] for a in eigene] == ["Manifesto"]
+    assert "Element" in eigene[0]["beschreibung"]
+    # zweiter Lauf ändert nichts mehr
+    from app.services.charakter_init import load_setting
+    from app.services.macht_auspraegungen import migriere_verschobene_auspraegungen
+    assert migriere_verschobene_auspraegungen(neu, load_setting("Savage Aventurien")) is False
+
+
 def test_charakterbogen_html_hebt_modifikatoren_und_auspraegungen_hervor(aventurien):
     from app.services.charakter_init import load_setting
     from app.services.charakterbogen import _macht_beschreibung_html

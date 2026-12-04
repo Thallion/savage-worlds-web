@@ -9944,6 +9944,10 @@
         {
           "name": "Belemans Hochzeit",
           "beschreibung": "Mittels dieser Liturgie kann die Geweihte ein Gewitter entstehen oder dunkle Wolken abregnen lassen."
+        },
+        {
+          "name": "Manifesto",
+          "beschreibung": "Es manifestiert sich eine Handvoll eines bestimmten Elements nach Wahl des Zaubernden."
         }
       ]
     },
@@ -10545,10 +10549,6 @@
         {
           "name": "Himmlische Schatzkammer",
           "beschreibung": "Der Phexgeweihte kann einen Gegenstand, der maximal so groß sein darf wie eine durchschnittliche Truhe von einem halb Schritt Länge und einem Drittelschritt Breite, verschwinden lassen."
-        },
-        {
-          "name": "Manifesto",
-          "beschreibung": "Es manifestiert sich eine Handvoll eines bestimmten Elements nach Wahl des Zaubernden."
         },
         {
           "name": "Objectovoco",
@@ -12129,30 +12129,6 @@
       "effekt": "",
       "auspraegungen": [
         {
-          "name": "Diener der Erde",
-          "beschreibung": "Ruft einen elementaren Diener zur Unterstützung."
-        },
-        {
-          "name": "Diener der Flammen",
-          "beschreibung": "Ruft einen elementaren Diener zur Unterstützung."
-        },
-        {
-          "name": "Diener der Kälte",
-          "beschreibung": "Ruft einen elementaren Diener zur Unterstützung."
-        },
-        {
-          "name": "Diener der Wellen",
-          "beschreibung": "Ruft einen elementaren Diener zur Unterstützung."
-        },
-        {
-          "name": "Diener der Wolken",
-          "beschreibung": "Ruft einen elementaren Diener zur Unterstützung."
-        },
-        {
-          "name": "Diener des Erzes",
-          "beschreibung": "Ruft einen elementaren Diener zur Unterstützung."
-        },
-        {
           "name": "Invocatio Maior",
           "beschreibung": "Beschwört einen Dämon entsprechender Machtstufe."
         },
@@ -12165,16 +12141,8 @@
           "beschreibung": "Beschwört einen Dämon entsprechender Machtstufe."
         },
         {
-          "name": "Dschinnenruf",
-          "beschreibung": "Ein Dschinn des gewünschten Elements erscheint."
-        },
-        {
           "name": "Ecliptifactus",
           "beschreibung": "Der Schatten des Zauberers wird durch diesen Zauberspruch belebt und kämpft für ihn."
-        },
-        {
-          "name": "Elementarer Diener",
-          "beschreibung": "Ein Elementargeist des gewünschten Elements erscheint."
         },
         {
           "name": "Erschaffung von Nachtkindern",
@@ -12195,10 +12163,6 @@
         {
           "name": "Hilfreiche Tatze",
           "beschreibung": "Der Zauberer wählt eine Säugetierart aus und konzentriert sich beim Zaubern auf diese."
-        },
-        {
-          "name": "Meister der Elemente",
-          "beschreibung": "Ein Elementarer Meister des gewünschten Elements erscheint."
         },
         {
           "name": "Ogerbindung",
@@ -12595,6 +12559,42 @@
         {
           "name": "Herbeirufung der Diener des Herrn",
           "beschreibung": "Diese Beschwörungs-Liturgie ruft einen Dämon herbei."
+        },
+        {
+          "name": "Diener der Erde",
+          "beschreibung": "Ruft einen elementaren Diener zur Unterstützung."
+        },
+        {
+          "name": "Diener der Flammen",
+          "beschreibung": "Ruft einen elementaren Diener zur Unterstützung."
+        },
+        {
+          "name": "Diener der Kälte",
+          "beschreibung": "Ruft einen elementaren Diener zur Unterstützung."
+        },
+        {
+          "name": "Diener der Wellen",
+          "beschreibung": "Ruft einen elementaren Diener zur Unterstützung."
+        },
+        {
+          "name": "Diener der Wolken",
+          "beschreibung": "Ruft einen elementaren Diener zur Unterstützung."
+        },
+        {
+          "name": "Diener des Erzes",
+          "beschreibung": "Ruft einen elementaren Diener zur Unterstützung."
+        },
+        {
+          "name": "Dschinnenruf",
+          "beschreibung": "Ein Dschinn des gewünschten Elements erscheint."
+        },
+        {
+          "name": "Elementarer Diener",
+          "beschreibung": "Ein Elementargeist des gewünschten Elements erscheint."
+        },
+        {
+          "name": "Meister der Elemente",
+          "beschreibung": "Ein Elementarer Meister des gewünschten Elements erscheint."
         }
       ]
     },

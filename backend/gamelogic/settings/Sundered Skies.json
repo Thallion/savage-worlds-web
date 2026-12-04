@@ -8469,7 +8469,8 @@
             "kosten": 15,
             "setting": "fantasy",
             "beschreibung": "Sattel, Zaumzeug und Zügel. -2 auf Reiten ohne Ausrüstung.",
-            "aktiv": true
+            "aktiv": true,
+            "traglastfrei": true
         },
         "Rucksack (leer)": {
             "name": "Rucksack (leer)",

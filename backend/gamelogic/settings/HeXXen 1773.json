@@ -4627,7 +4627,7 @@
         },
         "Platten-Rossharnisch": {
             "name": "Platten-Rossharnisch",
-            "kategorie": "Rüstung",
+            "kategorie": "Pferderüstung",
             "gewicht": 25,
             "kosten": 1500,
             "setting": "mittelalterlich",
@@ -5500,7 +5500,8 @@
             "kosten": 10,
             "setting": "",
             "beschreibung": "Standard-Reitsattel",
-            "aktiv": true
+            "aktiv": true,
+            "traglastfrei": true
         },
         "Verzierter Sattel": {
             "name": "Verzierter Sattel",
@@ -5509,7 +5510,8 @@
             "kosten": 50,
             "setting": "",
             "beschreibung": "Kunstvoll gearbeiteter und verzierter Sattel",
-            "aktiv": true
+            "aktiv": true,
+            "traglastfrei": true
         },
         "Brechstange": {
             "name": "Brechstange",

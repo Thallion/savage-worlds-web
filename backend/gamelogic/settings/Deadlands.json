@@ -5900,7 +5900,8 @@
       "gewicht": 15,
       "kosten": 25,
       "setting": "Deadlands",
-      "beschreibung": ""
+      "beschreibung": "",
+      "traglastfrei": true
     },
     "Satteltaschen": {
       "name": "Satteltaschen",
@@ -5908,7 +5909,8 @@
       "gewicht": 2.5,
       "kosten": 5,
       "setting": "Deadlands",
-      "beschreibung": ""
+      "beschreibung": "",
+      "traglastfrei": true
     },
     "Munition Gewehr (groß) .45 (50 Stück)": {
       "name": "Munition Gewehr (groß) .45 (50 Stück)",

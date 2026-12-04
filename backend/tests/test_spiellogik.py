@@ -1935,9 +1935,15 @@ def test_fahrzeuge_in_allen_settings_traglastfrei():
     for pfad in glob.glob("gamelogic/settings/*.json"):
         with open(pfad, encoding="utf-8") as f:
             ausruestung = json.load(f).get("ausruestung", {})
-        for name in ("Karren", "Ruderboot", "Kutsche", "Wagen", "Pferd", "Streitross"):
+        for name in ("Karren", "Ruderboot", "Kutsche", "Wagen", "Pferd", "Streitross",
+                     "Reitbedarf", "Sattel", "Verzierter Sattel", "Satteltaschen"):
             if name in ausruestung:
                 assert not zaehlt_zur_traglast(ausruestung[name]), (pfad, name)
+        for name, item in ausruestung.items():
+            if "Rossharnisch" in name:
+                # Pferderüstung: weder Traglast noch vom Charakter anlegbar
+                assert item.get("kategorie") == "Pferderüstung", (pfad, name)
+                assert not zaehlt_zur_traglast(item), (pfad, name)
 
 
 def test_ausruestung_zu_teuer_abgelehnt(daten):

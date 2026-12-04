@@ -8710,7 +8710,8 @@
       "kosten": 300,
       "setting": "",
       "beschreibung": "Normales Reitpferd für Transport und leichte Lasten",
-      "aktiv": true
+      "aktiv": true,
+      "traglastfrei": true
     },
     "Streitross": {
       "name": "Streitross",
@@ -8719,7 +8720,8 @@
       "kosten": 750,
       "setting": "",
       "beschreibung": "Für den Kampf ausgebildetes Pferd mit besseren Kampfeigenschaften",
-      "aktiv": true
+      "aktiv": true,
+      "traglastfrei": true
     },
     "Sattel": {
       "name": "Sattel",

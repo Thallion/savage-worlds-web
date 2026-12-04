@@ -6695,7 +6695,8 @@
       "kosten": 300,
       "setting": "",
       "beschreibung": "Normales Reitpferd für Transport und leichte Lasten",
-      "aktiv": true
+      "aktiv": true,
+      "traglastfrei": true
     },
     "Pistole": {
       "name": "Pistole",

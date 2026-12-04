@@ -15369,7 +15369,8 @@
       "kosten": 50,
       "setting": "savage_pathfinder",
       "beschreibung": "Kleines Ruderboot",
-      "aktiv": true
+      "aktiv": true,
+      "traglastfrei": true
     },
     "Sack, klein": {
       "name": "Sack, klein",

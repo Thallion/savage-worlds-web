@@ -5882,7 +5882,8 @@
       "gewicht": 0,
       "kosten": 50,
       "setting": "Deadlands",
-      "beschreibung": ""
+      "beschreibung": "",
+      "traglastfrei": true
     },
     "Pferd": {
       "name": "Pferd",
@@ -5890,7 +5891,8 @@
       "gewicht": 0,
       "kosten": 150,
       "setting": "Deadlands",
-      "beschreibung": ""
+      "beschreibung": "",
+      "traglastfrei": true
     },
     "Sattel": {
       "name": "Sattel",

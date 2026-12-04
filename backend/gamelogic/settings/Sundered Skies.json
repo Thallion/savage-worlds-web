@@ -8203,7 +8203,8 @@
             "kosten": 15,
             "setting": "fantasy",
             "beschreibung": "150 kg Ladevermögen.",
-            "aktiv": true
+            "aktiv": true,
+            "traglastfrei": true
         },
         "Kerze": {
             "name": "Kerze",
@@ -8284,7 +8285,8 @@
             "kosten": 50,
             "setting": "fantasy",
             "beschreibung": "",
-            "aktiv": true
+            "aktiv": true,
+            "traglastfrei": true
         },
         "Sack, klein": {
             "name": "Sack, klein",

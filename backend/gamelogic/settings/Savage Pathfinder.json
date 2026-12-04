@@ -11024,7 +11024,8 @@
             "kosten": 15,
             "setting": "fantasy",
             "beschreibung": "150 kg Ladevermögen.",
-            "aktiv": true
+            "aktiv": true,
+            "traglastfrei": true
         },
         "Kette (10 Meter)": {
             "name": "Kette (10 Meter)",
@@ -11078,7 +11079,8 @@
             "kosten": 50,
             "setting": "fantasy",
             "beschreibung": "",
-            "aktiv": true
+            "aktiv": true,
+            "traglastfrei": true
         },
         "Sack, klein": {
             "name": "Sack, klein",

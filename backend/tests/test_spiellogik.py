@@ -1856,6 +1856,30 @@ def test_ausruestung_kaufen_und_geld(daten):
     assert w["gesamtgewicht"] == 1.0
 
 
+def test_tiere_und_fahrzeuge_belasten_traglast_nicht():
+    from app.services.ausruestung import gesamtgewicht
+    setting = {"ausruestung": {
+        "Seil": {"kategorie": "Allgemein", "gewicht": 7.5},
+        "Wagen": {"kategorie": "Tiere & Ausrüstung", "gewicht": 80},
+        "Rossharnisch Platte": {"kategorie": "Pferderüstung", "gewicht": 65},
+        "Kutsche, 2-Achser": {"kategorie": "Fahrzeug", "gewicht": 500},
+        "Ruderboot": {"kategorie": "Allgemein", "gewicht": 50, "traglastfrei": True},
+    }}
+    daten = {"ausruestung_selected": {n: {"anzahl": 1} for n in setting["ausruestung"]}}
+    assert gesamtgewicht(daten, setting) == 7.5
+
+
+def test_fahrzeuge_in_allen_settings_traglastfrei():
+    import glob, json
+    from app.services.ausruestung import zaehlt_zur_traglast
+    for pfad in glob.glob("gamelogic/settings/*.json"):
+        with open(pfad, encoding="utf-8") as f:
+            ausruestung = json.load(f).get("ausruestung", {})
+        for name in ("Karren", "Ruderboot", "Kutsche", "Wagen", "Pferd", "Streitross"):
+            if name in ausruestung:
+                assert not zaehlt_zur_traglast(ausruestung[name]), (pfad, name)
+
+
 def test_ausruestung_zu_teuer_abgelehnt(daten):
     daten["ausruestung_ausgegeben"] = 480
     r = aktion("ausruestung/kaufen", daten, "Kleiner Schild")  # kostet 50

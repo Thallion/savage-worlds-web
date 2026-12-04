@@ -259,12 +259,28 @@ def angelegte_waffen_parade(daten: dict, setting: dict) -> int:
     return sum(waffen_parade(item) for item in _angelegte_items(daten, setting, "Waffe"))
 
 
+# Tiere, Fahrzeuge und was das Reittier trägt (Sattel, Rossharnisch) belasten
+# nicht die Traglast des Charakters. Die Gewichte aus den Büchern bleiben im
+# Setting stehen (Anzeige), zählen aber nicht zum Gesamtgewicht.
+TRAGLASTFREIE_KATEGORIEN = frozenset({
+    "Reittier", "Tier", "Tiere & Ausrüstung", "Pferderüstung",
+    "Fahrzeug", "Fahrzeuge", "Belagerungsgerät", "Belagerungswaffe",
+})
+
+
+def zaehlt_zur_traglast(item: dict) -> bool:
+    """False für Tiere/Fahrzeuge (Kategorie oder Flag "traglastfrei")."""
+    return not item.get("traglastfrei") and item.get("kategorie") not in TRAGLASTFREIE_KATEGORIEN
+
+
 def gesamtgewicht(daten: dict, setting: dict) -> float:
     ausruestung = setting.get("ausruestung", {})
-    return sum(
-        (ausruestung.get(name, {}).get("gewicht", 0) or 0) * eintrag.get("anzahl", 0)
-        for name, eintrag in daten.get("ausruestung_selected", {}).items()
-    )
+    summe = 0.0
+    for name, eintrag in daten.get("ausruestung_selected", {}).items():
+        item = ausruestung.get(name, {})
+        if zaehlt_zur_traglast(item):
+            summe += (item.get("gewicht", 0) or 0) * eintrag.get("anzahl", 0)
+    return summe
 
 
 def traglast_kg(daten: dict, traglast_bonus: float = 0) -> float:

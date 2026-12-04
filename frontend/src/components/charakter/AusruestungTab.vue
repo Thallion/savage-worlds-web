@@ -101,7 +101,15 @@
                 </v-chip>
               </td>
               <td class="text-right">{{ eintrag.anzahl }}</td>
-              <td class="text-right">{{ gewichtAnzeige(eintrag.gewicht * eintrag.anzahl) }} kg</td>
+              <td
+                class="text-right"
+                :class="{ 'text-medium-emphasis': eintrag.traglastfrei }"
+                :title="eintrag.traglastfrei ? 'Zählt nicht zur Traglast (Reittier, Fahrzeug oder dessen Ausrüstung)' : undefined"
+              >
+                <span :class="{ 'text-decoration-line-through': eintrag.traglastfrei }">
+                  {{ gewichtAnzeige(eintrag.gewicht * eintrag.anzahl) }} kg
+                </span>
+              </td>
               <td>
                 <v-switch
                   v-if="eintrag.anlegbar"
@@ -335,7 +343,7 @@ import { computed, reactive, ref } from 'vue'
 import { useCharakterStore } from '@/stores/charakter'
 import { useEinstellungenStore } from '@/stores/einstellungen'
 import ElementEditor from '@/components/charakter/ElementEditor.vue'
-import { mergeKatalog } from '@/utils/settingElemente'
+import { mergeKatalog, zaehltZurTraglast } from '@/utils/settingElemente'
 
 // Waffen: angelegt = geführt, ihr Paradebonus (z. B. Kampfstab +1) zählt zur Parade
 const ANLEGBARE_KATEGORIEN = ['Rüstung', 'Schild', 'Waffe']
@@ -431,6 +439,7 @@ const besitz = computed(() =>
         kosten: item.kosten ?? 0,
         anlegbar: ANLEGBARE_KATEGORIEN.includes(item.kategorie),
         natuerlich: natuerlicheWaffen.value.includes(name),
+        traglastfrei: !zaehltZurTraglast(item),
         imKatalog: name in katalog.value,
       }
     })

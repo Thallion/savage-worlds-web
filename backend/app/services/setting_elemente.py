@@ -82,7 +82,8 @@ _DEFAULTS: dict[str, dict] = {
 }
 
 _HANDICAP_STUFEN = ("leicht", "schwer")
-_AUSRUESTUNG_KATEGORIEN = ("Allgemein", "Waffe", "Rüstung", "Schild")
+# Reittier/Fahrzeug zählen nicht zur Traglast (ausruestung.TRAGLASTFREIE_KATEGORIEN)
+_AUSRUESTUNG_KATEGORIEN = ("Allgemein", "Waffe", "Rüstung", "Schild", "Reittier", "Fahrzeug")
 
 
 def _normalisiere_kraft_kosten(wert, standard):

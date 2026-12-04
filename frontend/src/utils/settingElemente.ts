@@ -7,6 +7,23 @@
 // Modifikatoren) statt der generischen FELDER
 export type ElementTyp = 'talente' | 'handicaps' | 'maechte' | 'ausruestung' | 'krafte' | 'voelker'
 
+// Spiegel von backend/app/services/ausruestung.py: Tiere, Fahrzeuge und was das
+// Reittier trägt, belasten die Traglast des Charakters nicht.
+const TRAGLASTFREIE_KATEGORIEN = new Set([
+  'Reittier',
+  'Tier',
+  'Tiere & Ausrüstung',
+  'Pferderüstung',
+  'Fahrzeug',
+  'Fahrzeuge',
+  'Belagerungsgerät',
+  'Belagerungswaffe',
+])
+
+export function zaehltZurTraglast(item: Record<string, any> | undefined | null): boolean {
+  return !item?.traglastfrei && !TRAGLASTFREIE_KATEGORIEN.has(item?.kategorie)
+}
+
 export function mergeKatalog(
   basis: Record<string, any> | undefined | null,
   charakterDaten: any,
@@ -56,7 +73,12 @@ export const FELDER: Record<ElementTyp, Feld[]> = {
     { key: 'voraussetzungen', label: 'Voraussetzungen (durch Komma getrennt)', typ: 'text' },
   ],
   ausruestung: [
-    { key: 'kategorie', label: 'Kategorie', typ: 'select', optionen: ['Allgemein', 'Waffe', 'Rüstung', 'Schild'] },
+    {
+      key: 'kategorie',
+      label: 'Kategorie',
+      typ: 'select',
+      optionen: ['Allgemein', 'Waffe', 'Rüstung', 'Schild', 'Reittier', 'Fahrzeug'],
+    },
     { key: 'kosten', label: 'Kosten', typ: 'float' },
     { key: 'gewicht', label: 'Gewicht (kg)', typ: 'float' },
     { key: 'beschreibung', label: 'Beschreibung', typ: 'textarea' },

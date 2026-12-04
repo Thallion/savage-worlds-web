@@ -3292,3 +3292,12 @@ def test_schild_zu_schwer_gibt_abzug_und_addiert_sich_mit_ruestung():
 
     daten["attribute"]["Stärke"]["wert"] = 10
     assert ruestung_malus(daten, setting) == 0
+
+
+def test_eigenes_reittier_zaehlt_nicht_zur_traglast(daten):
+    r = element_aktion("speichern", daten, "ausruestung", "Pferdegolem Bessie",
+                       {"kategorie": "Reittier", "gewicht": 250, "kosten": 0})
+    assert r["success"], r["message"]
+    d = aktion("ausruestung/kaufen", r["charakter_daten"], "Pferdegolem Bessie")["charakter_daten"]
+    d = aktion("ausruestung/kaufen", d, "Fackel")["charakter_daten"]
+    assert berechne(d)["gesamtgewicht"] == 0.5

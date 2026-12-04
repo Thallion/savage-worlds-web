@@ -75,11 +75,17 @@ def macht_kapazitaet(daten: dict, setting_talente: dict) -> tuple[int, int]:
     """(Mächte-Slots, Machtpunkte) aus den gewählten Talenten (AH, Neue Mächte, ...).
     Einmal-pro-Rang-Talente ("Machtpunkte") geben ab Legendär weniger Punkte."""
     slots = punkte = 0
-    for name in daten.get("selected_talente", []):
+    gewaehlt = daten.get("selected_talente", [])
+    for name in gewaehlt:
         talent = setting_talente.get(name, {})
         slots += talent.get("neue_maechte", 0)
         if einmal_pro_rang_regel(name) is None:
             punkte += talent.get("machtpunkte", 0)
+    # Zusätzliche Mächte je Kopie eines anderen Talents, z. B. Zauberbücher:
+    # {"Neue Mächte": 1} -> jedes "Neue Mächte" bringt drei statt zwei Mächte.
+    for name in dict.fromkeys(gewaehlt):
+        for anderes, bonus in (setting_talente.get(name, {}).get("maechte_bonus_pro_talent") or {}).items():
+            slots += bonus * gewaehlt.count(anderes)
     for name in dict.fromkeys(daten.get("selected_talente", [])):
         regel = einmal_pro_rang_regel(name)
         if regel is None:

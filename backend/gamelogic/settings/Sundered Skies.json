@@ -1649,11 +1649,14 @@
             "voraussetzungen": [
                 "AH (Magie)"
             ],
-            "beschreibung": "Erhält drei neue Mächte bei Wahl des Talents Neue Mächte und sofort eine Macht des eigenen Ranges.",
-            "neue_maechte": 0,
+            "beschreibung": "Wenn der Magier das Talent Neue Mächte wählt, erhält er drei neue Mächte statt zwei. Außerdem erhält er sofort eine Macht seines Ranges oder niedriger, wenn er dieses Talent nimmt (Fantasy-Kompendium S. 100).",
+            "neue_maechte": 1,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": true,
+            "maechte_bonus_pro_talent": {
+                "Neue Mächte": 1
+            }
         },
         "Seelengefäß": {
             "name": "Seelengefäß",

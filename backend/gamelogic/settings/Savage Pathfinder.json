@@ -2961,7 +2961,7 @@
                 "AH (Barde)",
                 "Darbietung W8"
             ],
-            "beschreibung": "Erlaubt es, fünf Inspirations-Marker zu generieren, die Kameraden Boni auf Proben oder Schadenswürfe geben.",
+            "beschreibung": "Erlaubt es, fünf Inspirations-Marker zu generieren. Kameraden können einen Marker ausgeben, um eine Eigenschaftsprobe oder einen Schadenswurf zu wiederholen (keine Boni).",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -8572,7 +8572,7 @@
         "Eigenschaft erhöhen/senken": {
             "name": "Eigenschaft erhöhen/senken",
             "rang": "A",
-            "machtpunkte": 2,
+            "machtpunkte": 3,
             "reichweite": "Ver 5",
             "dauer": "5/Sofort",
             "beschreibung": "Erhöht oder senkt Fertigkeit oder Attribut",
@@ -8767,7 +8767,7 @@
             "machtpunkte": 2,
             "reichweite": "Berührung",
             "dauer": "5",
-            "beschreibung": "Feinde müssen Willenskraftprobe machen, um angreifen zu können",
+            "beschreibung": "Böse Kreaturen müssen eine Willenskraftprobe ablegen, um den Geschützten angreifen zu können.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,

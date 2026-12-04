@@ -2961,7 +2961,7 @@
                 "AH (Barde)",
                 "Darbietung W8"
             ],
-            "beschreibung": "Erlaubt es, fünf Inspirations-Marker zu generieren. Kameraden können einen Marker ausgeben, um eine Eigenschaftsprobe oder einen Schadenswurf zu wiederholen (keine Boni).",
+            "beschreibung": "Einmal pro Kampfbegegnung kann der Barde als begrenzte freie Aktion einen Benny ausgeben, um fünf Inspirations-Marker zu erhalten. Für den Rest der Begegnung gibt er sie jederzeit an andere (nicht an sich selbst) in Reichweite seines Verstandswürfels. Der Empfänger muss den Marker sofort nutzen, um eine Eigenschaftsprobe oder einen Schadenswurf zu wiederholen; höchstens ein Marker pro Wurf (Fantasy-Kompendium S. 92).",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -5998,7 +5998,7 @@
             "voraussetzungen": [
                 "Schurke"
             ],
-            "beschreibung": "Der Schurke addiert +W6 auf den Schaden, wenn er einen Überraschungsangriff gegen ein Ziel durchführen kann und das Opfer verwundbar ist. Dies gilt für Angriffe mit Athletik (Werfen), Kämpfen oder Schießen.",
+            "beschreibung": "Der Schurke addiert +W6 auf den Schaden, wenn er einen Überraschungsangriff gegen ein Ziel durchführt oder das Opfer Verwundbar ist. Dies gilt für Angriffe mit Athletik (Werfen), Kämpfen oder Schießen (Savage Pathfinder S. 63).",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -8767,7 +8767,7 @@
             "machtpunkte": 2,
             "reichweite": "Berührung",
             "dauer": "5",
-            "beschreibung": "Böse Kreaturen müssen eine Willenskraftprobe ablegen, um den Geschützten angreifen zu können.",
+            "beschreibung": "Alle bösen Kreaturen, die einen schädigenden Angriff gegen den Empfänger versuchen, müssen eine Willenskraftprobe ablegen (mit –2 bei einer Steigerung); misslingt sie, verlieren sie die Aktion. Versucht der Geschützte selbst, ein lebendes Wesen zu verletzen, endet Heiligtum sofort.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,

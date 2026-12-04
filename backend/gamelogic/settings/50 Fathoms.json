@@ -1253,7 +1253,7 @@
                 "AH (Barde)",
                 "Darbietung W8"
             ],
-            "beschreibung": "Erlaubt es, fünf Inspirations-Marker zu generieren. Kameraden können einen Marker ausgeben, um eine Eigenschaftsprobe oder einen Schadenswurf zu wiederholen (keine Boni).",
+            "beschreibung": "Einmal pro Kampfbegegnung kann der Barde als begrenzte freie Aktion einen Benny ausgeben, um fünf Inspirations-Marker zu erhalten. Für den Rest der Begegnung gibt er sie jederzeit an andere (nicht an sich selbst) in Reichweite seines Verstandswürfels. Der Empfänger muss den Marker sofort nutzen, um eine Eigenschaftsprobe oder einen Schadenswurf zu wiederholen; höchstens ein Marker pro Wurf (Fantasy-Kompendium S. 92).",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,

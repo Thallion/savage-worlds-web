@@ -6,7 +6,7 @@ import re
 
 from app.config import settings
 from app.services.macht_auspraegungen import migriere_verschobene_auspraegungen
-from app.services.talent_effekte import migriere_temporaere_attribut_effekte
+from app.services.talent_effekte import ersetze_handicaps, migriere_temporaere_attribut_effekte
 from app.services.talent_wahlen import (
     migriere_bevorzugte_maechte,
     migriere_ringzauber,
@@ -292,6 +292,27 @@ def migriere_handicap_schluessel(daten: dict, setting: dict) -> bool:
     return bool(umbenennen)
 
 
+# Im Setting umbenannte Gegenstände: alter Name -> neuer Name
+UMBENANNTE_AUSRUESTUNG = {"Klerikerpaket": "Geweihtenpaket"}
+
+
+def _benenne_ausruestung_um(daten: dict, setting: dict) -> bool:
+    """Gekauftes unter dem neuen Namen weiterführen, wo das Setting nur noch
+    diesen kennt (Savage Aventurien; andere Settings behalten den alten)."""
+    katalog = setting.get("ausruestung") or {}
+    gekauft = daten.get("ausruestung_selected") or {}
+    geaendert = False
+    for alt, neu in UMBENANNTE_AUSRUESTUNG.items():
+        if alt in gekauft and alt not in katalog and neu in katalog:
+            eintrag = gekauft.pop(alt)
+            if neu in gekauft:
+                gekauft[neu]["anzahl"] = gekauft[neu].get("anzahl", 1) + eintrag.get("anzahl", 1)
+            else:
+                gekauft[neu] = eintrag
+            geaendert = True
+    return geaendert
+
+
 def _migriere_kivy_altformat(daten: dict, setting: dict) -> bool:
     """Migriert Alt-Exporte der Kivy-App aufs Web-Format (in-place).
 
@@ -516,6 +537,8 @@ def ergaenze_fehlende_eigenschaften(daten: dict) -> tuple[dict, bool]:
     geaendert = migriere_ringzauber(neu, setting) or geaendert
     geaendert = migriere_traditionen(neu, setting) or geaendert
     geaendert = migriere_zusammenlegungen(neu, setting) or geaendert
+    geaendert = ersetze_handicaps(neu) or geaendert
+    geaendert = _benenne_ausruestung_um(neu, setting) or geaendert
 
     start_attr = config.get("start_attributsteigerungen", START_ATTRIBUTSTEIGERUNGEN)
     start_fert = config.get("start_fertigkeitssteigerungen", START_FERTIGKEITSSTEIGERUNGEN)

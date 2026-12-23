@@ -24,6 +24,13 @@ TALENT_FERTIGKEITS_LINKS = {
     "Naturgespür": [("Überleben", "Willenskraft")],
 }
 
+# Handicaps, die ein Talent durch eine mildere Stufe ersetzt (Schwertmagier:
+# Behindernde Rüstung leicht statt schwer). Nur automatisch gewährte entfallen;
+# die Snapshots behalten sie, damit das Abwählen den alten Stand herstellt
+TALENT_ERSETZT_HANDICAPS = {
+    "Schwertmagier": ("Behindernde_Rüstung_schwer",),
+}
+
 # Talente, deren Attribut-Erhöhung früher dauerhaft gebucht wurde, inzwischen
 # aber als temporär erkannt ist — bei Bestandscharakteren nimmt
 # migriere_temporaere_attribut_effekte() sie beim Laden zurück
@@ -35,6 +42,25 @@ def _snapshots(eintrag) -> list[dict]:
     if isinstance(eintrag, list):
         return eintrag
     return [eintrag] if eintrag else []
+
+
+def ersetze_handicaps(daten: dict) -> bool:
+    """Entfernt Auto-Handicaps, die ein gewähltes Talent mildert."""
+    geaendert = False
+    for talent, handicaps in TALENT_ERSETZT_HANDICAPS.items():
+        if talent not in (daten.get("selected_talente") or []):
+            continue
+        for h in handicaps:
+            if h in (daten.get("selected_handicaps") or []) and ist_auto_element(daten, "handicaps", h):
+                daten["selected_handicaps"].remove(h)
+                geaendert = True
+    return geaendert
+
+
+def _stelle_handicaps_wieder_her(daten: dict, talent_name: str) -> None:
+    for h in TALENT_ERSETZT_HANDICAPS.get(talent_name, ()):
+        if ist_auto_element(daten, "handicaps", h) and h not in daten.setdefault("selected_handicaps", []):
+            daten["selected_handicaps"].append(h)
 
 
 def _attribut_stufe_erhoehen(attr: dict) -> str:
@@ -114,6 +140,7 @@ def wende_talent_effekte_an(daten: dict, talent_name: str, talent_data: dict) ->
     vorhanden = _snapshots(daten.get("talent_effekte", {}).get(talent_name))
     if angewendet or vorhanden:
         daten.setdefault("talent_effekte", {})[talent_name] = vorhanden + [angewendet]
+    ersetze_handicaps(daten)
 
 
 def entferne_talent_effekte(daten: dict, talent_name: str) -> None:
@@ -143,6 +170,8 @@ def entferne_talent_effekte(daten: dict, talent_name: str) -> None:
         fert = daten.get("fertigkeiten", {}).get(fert_name)
         if fert:
             fert["attribut"] = altes_attr
+
+    _stelle_handicaps_wieder_her(daten, talent_name)
 
     if not daten.get("talent_effekte"):
         daten.pop("talent_effekte", None)

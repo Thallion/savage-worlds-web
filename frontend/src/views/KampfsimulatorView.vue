@@ -364,15 +364,15 @@
                   >
                     Schläft
                   </v-chip>
-                  <template v-if="k.hatTalent(TALENT.BERSERKER)">
+                  <template v-if="k.hatRausch">
                     <v-chip
                       size="small"
                       :color="k.berserker ? 'error' : undefined"
                       :variant="k.berserker ? 'flat' : 'outlined'"
-                      title="Berserkerrausch manuell an- oder abschalten"
+                      :title="`${k.rauschName} manuell an- oder abschalten`"
                       @click="kampf.schalteBerserker(k.id)"
                     >
-                      Berserkerrausch{{ k.berserker ? ` (${k.berserkerRunden})` : '' }}
+                      {{ k.rauschName }}{{ k.berserker ? ` (${k.berserkerRunden})` : '' }}
                     </v-chip>
                     <v-chip
                       v-if="k.berserker"
@@ -535,7 +535,7 @@
                             <v-checkbox
                               v-model="angriff.ruecksichtslos"
                               :disabled="aktueller.berserker"
-                              :label="aktueller.berserker ? 'Rücksichtslos (Berserkerrausch: Pflicht)' : 'Rücksichtslos (+2 Angriff und Schaden, danach Verwundbar)'"
+                              :label="aktueller.berserker ? 'Rücksichtslos (im Rausch Pflicht)' : 'Rücksichtslos (+2 Angriff und Schaden, danach Verwundbar)'"
                               density="compact"
                               hide-details
                             />
@@ -1192,7 +1192,7 @@ const angriffsHinweise = computed(() => {
     else if (z.hatTalent(TALENT.BLOCK)) hinweise.push('Block: Überzahl –1')
   }
   if (a.hatTalent(TALENT.RIESENTOETER) && z.groesse - a.groesse >= 3) hinweise.push('Riesentöter +W6 Schaden')
-  if (a.berserker) hinweise.push('Berserkerrausch: Stärke +1 Würfeltyp')
+  if (a.berserker) hinweise.push(`${a.rauschName}: Stärke +1 Würfeltyp`)
   if (w.istNahkampf && kampf.anfuehrerBonus(a, TALENT.ANHEIZEN)) hinweise.push('Anheizen +1 Schaden')
   if (z.arkaneAbwehr && a.schadensbonus) hinweise.push('Arkane Resistenz mindert Waffe verbessern')
   if (a.hatHandicap(HANDICAP.BLIND)) hinweise.push('Blind –6')

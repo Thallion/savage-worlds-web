@@ -1,6 +1,6 @@
 # Konzept: Talente in Savage Aventurien entschlacken
 
-Stand: 2026-12-23 · Status: **umgesetzt**, 477 → 429 Talente. Offen sind nur die unten genannten Kleinigkeiten
+Stand: 2026-12-23 · Status: **umgesetzt**, 477 → 429 Talente. Keine offenen Fehler
 
 Grundlage: Kodex der Magie, Kodex des Götterwirkens, Fantasy-Kompendium (FK), Savage Pathfinder (SWPF)
 und die ursprünglich 477 Talente in `backend/gamelogic/settings/Savage Aventurien.json`.
@@ -35,7 +35,7 @@ und die ursprünglich 477 Talente in `backend/gamelogic/settings/Savage Aventuri
 | `AH (Hexe)` verspricht Vertrauten und Hex, vergibt aber nichts davon | Hexe ist schwächer als beschrieben | Vertrauter automatisch: **behoben**. Text verspricht keinen Hex mehr: **behoben** |
 | `Mindestens zwei …-Talente`, `Volk: …`, `Elf oder Halbelf` werden nicht geprüft | z. B. Heiliger Champion ohne Vorstufen wählbar | **Behoben.** Nur Kultur, Gesinnung und einzelne Volksmerkmale (Tiefblick, Flinker Angreifer) kennt die App nicht |
 | Machtpunkte aus Mystischen Mächten landen im allgemeinen Vorrat | laut FK sind es **getrennte** 10 MP | **behoben:** eigener Vorrat |
-| Texte mit `$150.000`, „Auftreten“, „Aufmerksamkeit W8“ als Fertigkeit | passt nicht zum Setting | Darbietung und Wahrnehmung **behoben**; Dukaten offen |
+| Texte mit `$150.000`, „Auftreten“, „Aufmerksamkeit W8“ als Fertigkeit | passt nicht zum Setting | **behoben**; Einkommen als Lebensstil statt Betrag, Preise in Silbertalern |
 | `Mirakel` verweist auf einen Gottheitsbonus, `Prophezeien` auf die Macht Weissagung; beides gibt es nicht | Talente laufen leer | **behoben** |
 | Elf Waffen trugen DSA-Trefferpunkte statt Savage-Worlds-Werten, 18 weitere Einträge nannten im Text andere Werte als in der Tabelle | falscher oder gar kein Schaden | **behoben** |
 
@@ -266,7 +266,7 @@ Goblin und Achaz etwa 1, Holberker 0. Holberker haben jetzt zusätzlich Stärke 
 | Etappe | Inhalt | Nutzen |
 |---|---|---|
 | **0** | Ausrüstung, Bevorzugte Mächte mit Talentwahl, Voraussetzungen, Zauberspeicher, Flugsalbe, Exorzist, Predigt, Aura verbergen, Ringzauber | **erledigt** |
-| **A** | Übrige Fehler aus Abschnitt 2 mit Tests | Fast alles **erledigt** (6a). Barbar mit 4.8 erledigt. Offen: Dukaten |
+| **A** | Übrige Fehler aus Abschnitt 2 mit Tests | Fast alles **erledigt** (6a). Barbar mit 4.8, Währung ebenfalls erledigt |
 | **C** | Übrige Zusammenlegungen aus Abschnitt 4 mit Migration | **erledigt** |
 | **D** | Magische Handlungen | **erledigt** |
 

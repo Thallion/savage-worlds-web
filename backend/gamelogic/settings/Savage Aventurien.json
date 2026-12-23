@@ -2361,7 +2361,7 @@
         "Artefakterschaffer",
         "Magie & Sphärenkunde W10"
       ],
-      "beschreibung": "Erhöht die Belohnung für Magie & Sphärenkundeproben bei der Herstellung magischer Gegenstände auf 1000 G pro Erfolg oder Steigerung.",
+      "beschreibung": "Erhöht die Belohnung für Magie & Sphärenkundeproben bei der Herstellung magischer Gegenstände auf 1000 S pro Erfolg oder Steigerung.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -2958,7 +2958,7 @@
       "kategorie": "Hintergrund",
       "rang": "A",
       "voraussetzungen": [],
-      "beschreibung": "Charakter beginnt mit dreifachem Startkapital und einem Jahreseinkommen von $150.000.",
+      "beschreibung": "Charakter beginnt mit dreifachem Startkapital und einem Jahreseinkommen, das einen wohlhabenden Lebensstil deckt.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -2972,7 +2972,7 @@
       "voraussetzungen": [
         "Reich"
       ],
-      "beschreibung": "Fünffaches Startkapital und $500.000 Jahreseinkommen.",
+      "beschreibung": "Fünffaches Startkapital und ein Jahreseinkommen, das einen fürstlichen Lebensstil deckt.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -4693,7 +4693,7 @@
       "voraussetzungen": [
         "AH (Wunder: beliebig)"
       ],
-      "beschreibung": "Der Kleriker kann die Macht Heilung auf eine Entfernung gleich seiner Willenskraft wirken. Er erhält außerdem den Machtmodifikator Zusätzlicher Empfänger, sodass er für jeweils 1 Machtpunkt nahe Verbündete heilen kann.",
+      "beschreibung": "Der Geweihte kann die Macht Heilung auf eine Entfernung gleich seiner Willenskraft wirken. Er erhält außerdem den Machtmodifikator Zusätzlicher Empfänger, sodass er für jeweils 1 Machtpunkt nahe Verbündete heilen kann.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -5124,7 +5124,7 @@
         "AH (Wunder: beliebig)",
         "Mindestens zwei Geweihter-Talente"
       ],
-      "beschreibung": "+2 Robustheit; verbanne Dämonen und Externare bei Angriffen mit Niederstrecken des Unheiligen.",
+      "beschreibung": "+2 Robustheit; verbanne Dämonen und andere Wesen fremder Sphären bei Angriffen mit Niederstrecken des Unheiligen.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -14414,7 +14414,7 @@
       "gewicht": 1,
       "kosten": 3,
       "setting": "savage_pathfinder",
-      "beschreibung": "Kette, 12 GM pro Schritt.",
+      "beschreibung": "Kette, Preis pro Schritt.",
       "aktiv": true
     },
     "Krähenfüße": {
@@ -15589,8 +15589,8 @@
       "beschreibung": "Seil, Wurfhaken, Rucksack, Feuerstein und Stahl, Hammer, Schlafsack, Brechstange, Laterne, Öl, Steigeisen, Schaufel, Wasserschläuche, Verpflegung für 1 Woche.",
       "aktiv": true
     },
-    "Klerikerpaket": {
-      "name": "Klerikerpaket",
+    "Geweihtenpaket": {
+      "name": "Geweihtenpaket",
       "kategorie": "Allgemein",
       "gewicht": 6,
       "kosten": 100,
@@ -18139,7 +18139,7 @@
       "gewicht": 0,
       "kosten": 50,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Geschoss (Rang A, 1 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 GM = 50 GM.",
+      "beschreibung": "Enthält die Macht Geschoss (Rang A, 1 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 S = 50 S.",
       "aktiv": true
     },
     "Schriftrolle: Eigenschaft senken": {
@@ -18157,7 +18157,7 @@
       "gewicht": 0,
       "kosten": 300,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Flächenschlag (Rang F, 3 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×3×50 GM = 300 GM.",
+      "beschreibung": "Enthält die Macht Flächenschlag (Rang F, 3 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×3×50 S = 300 S.",
       "aktiv": true
     },
     "Schriftrolle: Waffe verbessern": {
@@ -18166,7 +18166,7 @@
       "gewicht": 0,
       "kosten": 100,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Waffe verbessern (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 GM = 100 GM.",
+      "beschreibung": "Enthält die Macht Waffe verbessern (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 S = 100 S.",
       "aktiv": true
     },
     "Schriftrolle: Trägheit": {
@@ -18184,7 +18184,7 @@
       "gewicht": 0,
       "kosten": 150,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Abwehren (Rang A, 3 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×3×50 GM = 150 GM.",
+      "beschreibung": "Enthält die Macht Abwehren (Rang A, 3 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×3×50 S = 150 S.",
       "aktiv": true
     },
     "Schriftrolle: Unsichtbarkeit": {
@@ -18193,7 +18193,7 @@
       "gewicht": 0,
       "kosten": 500,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Unsichtbarkeit (Rang F, 5 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×5×50 GM = 500 GM.",
+      "beschreibung": "Enthält die Macht Unsichtbarkeit (Rang F, 5 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×5×50 S = 500 S.",
       "aktiv": true
     },
     "Schriftrolle: Furcht": {
@@ -18202,7 +18202,7 @@
       "gewicht": 0,
       "kosten": 100,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Furcht (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 GM = 100 GM.",
+      "beschreibung": "Enthält die Macht Furcht (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 S = 100 S.",
       "aktiv": true
     },
     "Schriftrolle: Wachstum Größe+2": {
@@ -18229,7 +18229,7 @@
       "gewicht": 0,
       "kosten": 100,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Aufheben (Rang F, 1 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×1×50 GM = 100 GM.",
+      "beschreibung": "Enthält die Macht Aufheben (Rang F, 1 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×1×50 S = 100 S.",
       "aktiv": true
     },
     "Schriftrolle: Teleportation": {
@@ -18238,7 +18238,7 @@
       "gewicht": 0,
       "kosten": 200,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Teleportation (Rang F, 2 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 GM = 200 GM.",
+      "beschreibung": "Enthält die Macht Teleportation (Rang F, 2 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 S = 200 S.",
       "aktiv": true
     },
     "Schriftrolle: Geschoss PB2": {
@@ -18265,7 +18265,7 @@
       "gewicht": 0,
       "kosten": 150,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Heilung (Rang A, 3 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×3×50 GM = 150 GM.",
+      "beschreibung": "Enthält die Macht Heilung (Rang A, 3 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×3×50 S = 150 S.",
       "aktiv": true
     },
     "Schriftrolle: Blenden": {
@@ -18283,7 +18283,7 @@
       "gewicht": 0,
       "kosten": 200,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Betäuben (Rang F, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 GM = 200 GM.",
+      "beschreibung": "Enthält die Macht Betäuben (Rang F, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 S = 200 S.",
       "aktiv": true
     },
     "Schriftrolle: Zombie": {
@@ -18292,7 +18292,7 @@
       "gewicht": 0,
       "kosten": 450,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Zombie (Rang V, 3 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: V×3×50 GM = 450 GM.",
+      "beschreibung": "Enthält die Macht Zombie (Rang V, 3 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: V×3×50 S = 450 S.",
       "aktiv": true
     },
     "Schriftrolle: Trägheit stark": {
@@ -18310,7 +18310,7 @@
       "gewicht": 0,
       "kosten": 200,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Schlummer (Rang F, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 GM = 200 GM.",
+      "beschreibung": "Enthält die Macht Schlummer (Rang F, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 S = 200 S.",
       "aktiv": true
     },
     "Wurfaxt": {
@@ -18337,7 +18337,7 @@
       "gewicht": 0,
       "kosten": 100,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Eigenschaft erhöhen/senken (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 GM = 100 GM.",
+      "beschreibung": "Enthält die Macht Eigenschaft erhöhen/senken (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 S = 100 S.",
       "aktiv": true
     },
     "Schriftrolle: Arkanes entdecken/verbergen": {
@@ -18346,7 +18346,7 @@
       "gewicht": 0,
       "kosten": 100,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Arkanes entdecken/verbergen (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 GM = 100 GM.",
+      "beschreibung": "Enthält die Macht Arkanes entdecken/verbergen (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 S = 100 S.",
       "aktiv": true
     },
     "Schriftrolle: Verwirrung": {
@@ -18355,7 +18355,7 @@
       "gewicht": 0,
       "kosten": 50,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Verwirrung (Rang A, 1 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 GM = 50 GM.",
+      "beschreibung": "Enthält die Macht Verwirrung (Rang A, 1 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 S = 50 S.",
       "aktiv": true
     },
     "Schriftrolle: Dunkelsicht": {
@@ -18364,7 +18364,7 @@
       "gewicht": 0,
       "kosten": 50,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Dunkelsicht (Rang A, 1 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 GM = 50 GM.",
+      "beschreibung": "Enthält die Macht Dunkelsicht (Rang A, 1 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 S = 50 S.",
       "aktiv": true
     },
     "Schriftrolle: Verstricken": {
@@ -18373,7 +18373,7 @@
       "gewicht": 0,
       "kosten": 100,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Verstricken (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 GM = 100 GM.",
+      "beschreibung": "Enthält die Macht Verstricken (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 S = 100 S.",
       "aktiv": true
     },
     "Schriftrolle: Fernsicht": {
@@ -18382,7 +18382,7 @@
       "gewicht": 0,
       "kosten": 200,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Fernsicht (Rang F, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 GM = 200 GM.",
+      "beschreibung": "Enthält die Macht Fernsicht (Rang F, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 S = 200 S.",
       "aktiv": true
     },
     "Schriftrolle: Licht/Dunkelheit": {
@@ -18391,7 +18391,7 @@
       "gewicht": 0,
       "kosten": 100,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Licht/Dunkelheit (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 GM = 100 GM.",
+      "beschreibung": "Enthält die Macht Licht/Dunkelheit (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 S = 100 S.",
       "aktiv": true
     },
     "Schriftrolle: Schutz": {
@@ -18400,7 +18400,7 @@
       "gewicht": 0,
       "kosten": 50,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Schutz (Rang A, 1 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 GM = 50 GM.",
+      "beschreibung": "Enthält die Macht Schutz (Rang A, 1 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 S = 50 S.",
       "aktiv": true
     },
     "Schriftrolle: Linderung": {
@@ -18409,7 +18409,7 @@
       "gewicht": 0,
       "kosten": 50,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Linderung (Rang A, 1 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 GM = 50 GM.",
+      "beschreibung": "Enthält die Macht Linderung (Rang A, 1 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 S = 50 S.",
       "aktiv": true
     },
     "Schriftrolle: Gestaltwandeln": {
@@ -18418,7 +18418,7 @@
       "gewicht": 0,
       "kosten": 150,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Gestaltwandeln (Rang A, 3 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×3×50 GM = 150 GM.",
+      "beschreibung": "Enthält die Macht Gestaltwandeln (Rang A, 3 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×3×50 S = 150 S.",
       "aktiv": true
     },
     "Schriftrolle: Trägheit/Beschleunigung": {
@@ -18427,7 +18427,7 @@
       "gewicht": 0,
       "kosten": 200,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Trägheit/Beschleunigung (Rang F, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 GM = 200 GM.",
+      "beschreibung": "Enthält die Macht Trägheit/Beschleunigung (Rang F, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 S = 200 S.",
       "aktiv": true
     },
     "Schriftrolle: Geräusch/Stille": {
@@ -18436,7 +18436,7 @@
       "gewicht": 0,
       "kosten": 50,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Geräusch/Stille (Rang A, 1 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 GM = 50 GM.",
+      "beschreibung": "Enthält die Macht Geräusch/Stille (Rang A, 1 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 S = 50 S.",
       "aktiv": true
     },
     "Schriftrolle: Kriegersegen": {
@@ -18445,7 +18445,7 @@
       "gewicht": 0,
       "kosten": 400,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Kriegersegen (Rang F, 4 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: F×4×50 GM = 400 GM.",
+      "beschreibung": "Enthält die Macht Kriegersegen (Rang F, 4 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: F×4×50 S = 400 S.",
       "aktiv": true
     },
     "Schriftrolle: Arkaner Schutz": {
@@ -18454,7 +18454,7 @@
       "gewicht": 0,
       "kosten": 50,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Arkaner Schutz (Rang A, 1 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 GM = 50 GM.",
+      "beschreibung": "Enthält die Macht Arkaner Schutz (Rang A, 1 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 S = 50 S.",
       "aktiv": true
     },
     "Schriftrolle: Verbannen": {
@@ -18463,7 +18463,7 @@
       "gewicht": 0,
       "kosten": 450,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Verbannen (Rang V, 3 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: V×3×50 GM = 450 GM.",
+      "beschreibung": "Enthält die Macht Verbannen (Rang V, 3 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: V×3×50 S = 450 S.",
       "aktiv": true
     },
     "Schriftrolle: Tierfreund": {
@@ -18472,7 +18472,7 @@
       "gewicht": 0,
       "kosten": 50,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Tierfreund (Rang A, 1 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 GM = 50 GM.",
+      "beschreibung": "Enthält die Macht Tierfreund (Rang A, 1 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 S = 50 S.",
       "aktiv": true
     },
     "Schriftrolle: Strahl": {
@@ -18481,7 +18481,7 @@
       "gewicht": 0,
       "kosten": 100,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Strahl (Rang A, 2 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 GM = 100 GM.",
+      "beschreibung": "Enthält die Macht Strahl (Rang A, 2 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 S = 100 S.",
       "aktiv": true
     },
     "Schriftrolle: Schadensfeld": {
@@ -18490,7 +18490,7 @@
       "gewicht": 0,
       "kosten": 400,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Schadensfeld (Rang F, 4 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×4×50 GM = 400 GM.",
+      "beschreibung": "Enthält die Macht Schadensfeld (Rang F, 4 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×4×50 S = 400 S.",
       "aktiv": true
     },
     "Schriftrolle: Verkleiden": {
@@ -18499,7 +18499,7 @@
       "gewicht": 0,
       "kosten": 200,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Verkleiden (Rang F, 2 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 GM = 200 GM.",
+      "beschreibung": "Enthält die Macht Verkleiden (Rang F, 2 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 S = 200 S.",
       "aktiv": true
     },
     "Schriftrolle: Elementarmanipulation": {
@@ -18508,7 +18508,7 @@
       "gewicht": 0,
       "kosten": 50,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Elementarmanipulation (Rang A, 1 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 GM = 50 GM.",
+      "beschreibung": "Enthält die Macht Elementarmanipulation (Rang A, 1 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 S = 50 S.",
       "aktiv": true
     },
     "Schriftrolle: Wachsen/Schrumpfen": {
@@ -18517,7 +18517,7 @@
       "gewicht": 0,
       "kosten": 200,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Wachsen/Schrumpfen (Rang F, 2 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 GM = 200 GM.",
+      "beschreibung": "Enthält die Macht Wachsen/Schrumpfen (Rang F, 2 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 S = 200 S.",
       "aktiv": true
     },
     "Schriftrolle: Illusion": {
@@ -18526,7 +18526,7 @@
       "gewicht": 0,
       "kosten": 150,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Illusion (Rang A, 3 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×3×50 GM = 150 GM.",
+      "beschreibung": "Enthält die Macht Illusion (Rang A, 3 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×3×50 S = 150 S.",
       "aktiv": true
     },
     "Schriftrolle: Gedankenverbindung": {
@@ -18535,7 +18535,7 @@
       "gewicht": 0,
       "kosten": 50,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Gedankenverbindung (Rang A, 1 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 GM = 50 GM.",
+      "beschreibung": "Enthält die Macht Gedankenverbindung (Rang A, 1 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 S = 50 S.",
       "aktiv": true
     },
     "Schriftrolle: Objekt auslesen": {
@@ -18544,7 +18544,7 @@
       "gewicht": 0,
       "kosten": 200,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Objekt auslesen (Rang F, 2 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 GM = 200 GM.",
+      "beschreibung": "Enthält die Macht Objekt auslesen (Rang F, 2 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 S = 200 S.",
       "aktiv": true
     },
     "Schriftrolle: Marionette": {
@@ -18553,7 +18553,7 @@
       "gewicht": 0,
       "kosten": 450,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Marionette (Rang V, 3 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: V×3×50 GM = 450 GM.",
+      "beschreibung": "Enthält die Macht Marionette (Rang V, 3 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: V×3×50 S = 450 S.",
       "aktiv": true
     },
     "Schriftrolle: Sprachen sprechen": {
@@ -18562,7 +18562,7 @@
       "gewicht": 0,
       "kosten": 50,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Sprachen sprechen (Rang A, 1 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 GM = 50 GM.",
+      "beschreibung": "Enthält die Macht Sprachen sprechen (Rang A, 1 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 S = 50 S.",
       "aktiv": true
     },
     "Schriftrolle: Verbündeten beschwören": {
@@ -18571,7 +18571,7 @@
       "gewicht": 0,
       "kosten": 100,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Verbündeten beschwören (Rang A, 2 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 GM = 100 GM.",
+      "beschreibung": "Enthält die Macht Verbündeten beschwören (Rang A, 2 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 S = 100 S.",
       "aktiv": true
     },
     "Schriftrolle: Telekinese": {
@@ -18580,7 +18580,7 @@
       "gewicht": 0,
       "kosten": 500,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Telekinese (Rang F, 5 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×5×50 GM = 500 GM.",
+      "beschreibung": "Enthält die Macht Telekinese (Rang F, 5 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×5×50 S = 500 S.",
       "aktiv": true
     },
     "Schriftrolle: Wandkrabbler": {
@@ -18589,7 +18589,7 @@
       "gewicht": 0,
       "kosten": 100,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Wandkrabbler (Rang A, 2 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 GM = 100 GM.",
+      "beschreibung": "Enthält die Macht Wandkrabbler (Rang A, 2 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 S = 100 S.",
       "aktiv": true
     },
     "Schriftrolle: Segen": {
@@ -18598,7 +18598,7 @@
       "gewicht": 0,
       "kosten": 1000,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Segen (Rang F, 10 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: F×10×50 GM = 1000 GM.",
+      "beschreibung": "Enthält die Macht Segen (Rang F, 10 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: F×10×50 S = 1000 S.",
       "aktiv": true
     },
     "Schriftrolle: Zwiesprache": {
@@ -18607,7 +18607,7 @@
       "gewicht": 0,
       "kosten": 1000,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Zwiesprache (Rang H, 5 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: H×5×50 GM = 1000 GM.",
+      "beschreibung": "Enthält die Macht Zwiesprache (Rang H, 5 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: H×5×50 S = 1000 S.",
       "aktiv": true
     },
     "Schriftrolle: Unberührbarkeit": {
@@ -18616,7 +18616,7 @@
       "gewicht": 0,
       "kosten": 1000,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Unberührbarkeit (Rang H, 5 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: H×5×50 GM = 1000 GM.",
+      "beschreibung": "Enthält die Macht Unberührbarkeit (Rang H, 5 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: H×5×50 S = 1000 S.",
       "aktiv": true
     },
     "Schriftrolle: Gedankenleere": {
@@ -18625,7 +18625,7 @@
       "gewicht": 0,
       "kosten": 450,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Gedankenleere (Rang V, 3 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: V×3×50 GM = 450 GM.",
+      "beschreibung": "Enthält die Macht Gedankenleere (Rang V, 3 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: V×3×50 S = 450 S.",
       "aktiv": true
     },
     "Schriftrolle: Wiederauferstehung": {
@@ -18634,7 +18634,7 @@
       "gewicht": 0,
       "kosten": 6000,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Wiederauferstehung (Rang H, 30 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: H×30×50 GM = 6000 GM.",
+      "beschreibung": "Enthält die Macht Wiederauferstehung (Rang H, 30 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: H×30×50 S = 6000 S.",
       "aktiv": true
     },
     "Schriftrolle: Tier Beschwören": {
@@ -18643,7 +18643,7 @@
       "gewicht": 0,
       "kosten": 50,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Tier Beschwören (Rang A, 1 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: A×1×50 GM = 50 GM.",
+      "beschreibung": "Enthält die Macht Tier Beschwören (Rang A, 1 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: A×1×50 S = 50 S.",
       "aktiv": true
     },
     "Schriftrolle: Monster Beschwören": {
@@ -18652,7 +18652,7 @@
       "gewicht": 0,
       "kosten": 50,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Monster Beschwören (Rang A, 1 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: A×1×50 GM = 50 GM.",
+      "beschreibung": "Enthält die Macht Monster Beschwören (Rang A, 1 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: A×1×50 S = 50 S.",
       "aktiv": true
     },
     "Schriftrolle: Untoten Beschwören": {
@@ -18661,7 +18661,7 @@
       "gewicht": 0,
       "kosten": 50,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Untoten Beschwören (Rang A, 1 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: A×1×50 GM = 50 GM.",
+      "beschreibung": "Enthält die Macht Untoten Beschwören (Rang A, 1 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: A×1×50 S = 50 S.",
       "aktiv": true
     },
     "Schriftrolle: Zeitstopp": {
@@ -18670,7 +18670,7 @@
       "gewicht": 0,
       "kosten": 2000,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Zeitstopp (Rang H, 10 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: H×10×50 GM = 2000 GM.",
+      "beschreibung": "Enthält die Macht Zeitstopp (Rang H, 10 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: H×10×50 S = 2000 S.",
       "aktiv": true
     },
     "Trank: Attributsteigerung": {

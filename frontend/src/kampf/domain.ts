@@ -1018,6 +1018,15 @@ export class Kaempfer {
     this.bildId = d.bildId ?? null
   }
 
+  /** Berserker und Kampfrausch wirken gleich, enden aber verschieden. */
+  get hatRausch(): boolean {
+    return this.hatTalent(TALENT.BERSERKER) || this.hatTalent(TALENT.KAMPFRAUSCH)
+  }
+
+  get rauschName(): string {
+    return this.hatTalent(TALENT.KAMPFRAUSCH) ? 'Kampfrausch' : 'Berserkerrausch'
+  }
+
   /** Kann überhaupt Mächte wirken (arkane Fertigkeit und Mächte bekannt). */
   get istWirker(): boolean {
     return Boolean(this.arkaneFertigkeit) && this.maechte.length > 0

@@ -101,6 +101,22 @@ def _gruppe_offen(daten: dict, gruppe: dict) -> bool:
     )
 
 
+def auswahl_erschoepft(daten: dict, talent_name: str, talent: dict) -> bool:
+    """True, wenn die gewählten Kopien schon alle Optionen abdecken, die dem
+    Charakter offenstehen (Geode: nur zwei Handlungen) — auch solche, deren
+    Rang noch fehlt."""
+    regel = talent.get("wahl") or {}
+    kopien = (daten.get("selected_talente") or []).count(talent_name)
+    if regel.get("typ") != "liste" or not kopien:
+        return False
+    gruppen = regel.get("gruppen") or {}
+    offen = [
+        o for o in (regel.get("optionen") or {}).values()
+        if o.get("gruppe") not in gruppen or _gruppe_offen(daten, gruppen[o["gruppe"]])
+    ]
+    return kopien * regel.get("anzahl", 1) >= len(offen)
+
+
 def _pruefe_optionen(daten: dict, talent: dict, namen: list[str], setting: dict) -> str:
     from app.services.talent_voraussetzungen import pruefe_voraussetzungen  # Importzyklus
 

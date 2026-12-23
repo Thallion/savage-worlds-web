@@ -39,6 +39,7 @@ from app.services.talent_effekte import (
     wende_talent_effekte_an,
 )
 from app.services.talent_wahlen import (
+    auswahl_erschoepft,
     entferne_letzte_talent_wahl,
     entferne_macht_aus_wahlen,
     setze_talent_wahl,
@@ -986,6 +987,10 @@ def talent_waehlen(req: SpiellogikRequest):
     if talent_name in selected and not _ist_talent_duplizierbar(talent_name, talent_data):
         return SpiellogikResponse(
             success=False, message=f"'{talent_name}' kann nicht mehrfach ausgewählt werden"
+        )
+    if auswahl_erschoepft(daten, talent_name, talent_data):
+        return SpiellogikResponse(
+            success=False, message=f"'{talent_name}': Es gibt für dich keine weitere Auswahl mehr"
         )
 
     # Rang des Kaufs: wird das Talent mit einem Aufstieg bezahlt, zählt der

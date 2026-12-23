@@ -1,10 +1,12 @@
 """Magische Handlung in Savage Aventurien: Auswahl je Tradition, Rang,
 kostenlose erste Wahl und Migration der alten Talente."""
 
+import re
+
 import pytest
 from fastapi.testclient import TestClient
 
-from app.services.charakter_init import initialisiere_charakter_daten, load_setting
+from app.services.charakter_init import ergaenze_fehlende_eigenschaften, initialisiere_charakter_daten, load_setting
 from app.services.charakterbogen import generiere_charakterbogen
 from app.services.talent_wahlen import (
     DUBLETTEN,
@@ -183,3 +185,57 @@ def test_barbar_verliert_berserker_ohne_erstattung(effekte):
     assert d["selected_talente"] == ["Barbar", "Behände", "Kampfrausch"]
     assert "verbleibende_talente" not in d
     assert figur("Barbar")["selected_talente"] == ["Barbar", "Behände", "Kampfrausch"]
+
+
+LEICHT, SCHWER = "Behindernde_Rüstung_leicht", "Behindernde_Rüstung_schwer"
+
+
+def test_schwertmagier_hat_nur_die_leichte_stufe():
+    for reihenfolge in (("AH (Magier)", "Schwertmagier"), ("Schwertmagier", "AH (Magier)")):
+        d = figur(*reihenfolge)
+        assert LEICHT in d["selected_handicaps"] and SCHWER not in d["selected_handicaps"]
+    # Abwählen stellt die schwere Stufe wieder her ...
+    ohne = aktion("talent/entfernen", d, "Schwertmagier")["charakter_daten"]
+    assert SCHWER in ohne["selected_handicaps"] and LEICHT not in ohne["selected_handicaps"]
+    # ... aber nur, solange AH (Magier) sie mitbringt
+    d = figur("AH (Magier)", "Schwertmagier")
+    for t in ("AH (Magier)", "Schwertmagier"):
+        d = aktion("talent/entfernen", d, t, ignoriere_pruefungen=True)["charakter_daten"]
+    assert not {LEICHT, SCHWER} & set(d["selected_handicaps"])
+
+
+def test_schwertmagier_altbestand_verliert_schwere_stufe():
+    d = figur("AH (Magier)", "Schwertmagier")
+    d["selected_handicaps"].append(SCHWER)
+    neu, geaendert = ergaenze_fehlende_eigenschaften(d)
+    assert geaendert and SCHWER not in neu["selected_handicaps"]
+
+
+def test_selbst_gewaehltes_handicap_bleibt():
+    d = figur()
+    d["selected_handicaps"].append(SCHWER)
+    d = aktion("talent/waehlen", d, "Schwertmagier", ignoriere_pruefungen=True)["charakter_daten"]
+    assert SCHWER in d["selected_handicaps"]
+
+
+def test_geode_kauft_magische_handlung_nur_einmal():
+    d = figur("AH (Geode)", MH)
+    r = aktion("talent/waehlen", d, MH, ignoriere_pruefungen=True)
+    assert not r["success"] and "keine weitere Auswahl" in r["message"]
+    # eine zweite Tradition öffnet neue Handlungen
+    d = figur("AH (Geode)", "AH (Druide)", MH)
+    assert aktion("talent/waehlen", d, MH, ignoriere_pruefungen=True)["success"]
+
+
+def test_klerikerpaket_heisst_geweihtenpaket():
+    d = figur()
+    d["ausruestung_selected"] = {"Klerikerpaket": {"anzahl": 2}}
+    neu, geaendert = ergaenze_fehlende_eigenschaften(d)
+    assert geaendert and neu["ausruestung_selected"] == {"Geweihtenpaket": {"anzahl": 2}}
+
+
+def test_keine_fremden_waehrungen():
+    setting = load_setting(SETTING)
+    for art in ("talente", "ausruestung"):
+        for name, e in setting[art].items():
+            assert not re.search(r"\d ?(GM|G)\b|\$", e.get("beschreibung") or ""), name

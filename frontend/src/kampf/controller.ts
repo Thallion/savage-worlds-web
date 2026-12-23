@@ -78,6 +78,8 @@ const BEFREIEN_STAERKE_MALUS = 2
 const BERSERKER_ENDE_MALUS = 2
 const BERSERKER_ERSCHOEPFUNG_RUNDEN = 5
 const BERSERKER_MAX_RUNDEN = 10
+/** Kampfrausch (Barbar): endet schon nach fünf Runden mit einer Stufe Erschöpfung */
+const KAMPFRAUSCH_MAX_RUNDEN = 5
 const BLIND_MALUS = 6
 const EINAEUGIG_MALUS = 2
 const TOLLPATSCHIG_MALUS = 2
@@ -916,11 +918,11 @@ export class KampfController {
         this.protokolliere(`${ziel.name} schläft weiter: ${Eigenschaftsprobe.beschreibe(probe)}.`, 'fehlschlag')
       }
     }
-    if ((ziel.hatTalent(TALENT.BERSERKER) || ziel.hatTalent(TALENT.KAMPFRAUSCH)) && !ziel.berserker) {
+    if (ziel.hatRausch && !ziel.berserker) {
       const probe = this.wuerfleProbe(ziel, ATTRIBUT.VERSTAND, [])
       if (probe.erfolg) {
         this.protokolliere(
-          `${ziel.name} beherrscht den roten Zorn (Berserker): ${Eigenschaftsprobe.beschreibe(probe)}.`,
+          `${ziel.name} beherrscht den roten Zorn (${ziel.rauschName}): ${Eigenschaftsprobe.beschreibe(probe)}.`,
           'erfolg',
         )
         return
@@ -937,7 +939,7 @@ export class KampfController {
     k.berserker = true
     k.berserkerRunden = 0
     this.protokolliere(
-      `${k.name} verfällt in den Berserkerrausch (${grund}): Stärke +1 Würfeltyp, Robustheit +2, ` +
+      `${k.name} verfällt in den ${k.rauschName} (${grund}): Stärke +1 Würfeltyp, Robustheit +2, ` +
         'eine Stufe Wundabzüge ignoriert, alle Nahkampfangriffe Rücksichtslos.',
       'warnung',
     )
@@ -945,12 +947,13 @@ export class KampfController {
 
   private zaehleBerserkerRunde(k: Kaempfer): void {
     k.berserkerRunden += 1
-    if (k.berserkerRunden === BERSERKER_ERSCHOEPFUNG_RUNDEN) {
-      this.protokolliere(`${k.name} wütet seit ${BERSERKER_ERSCHOEPFUNG_RUNDEN} Runden und ist erschöpft.`, 'warnung')
-      this.erschoepfe(k)
-    } else if (k.berserkerRunden >= BERSERKER_MAX_RUNDEN) {
+    const maxRunden = k.hatTalent(TALENT.KAMPFRAUSCH) ? KAMPFRAUSCH_MAX_RUNDEN : BERSERKER_MAX_RUNDEN
+    if (k.berserkerRunden >= maxRunden) {
       k.berserker = false
-      this.protokolliere(`Nach ${BERSERKER_MAX_RUNDEN} Runden endet der Berserkerrausch von ${k.name}.`, 'warnung')
+      this.protokolliere(`Nach ${maxRunden} Runden endet der ${k.rauschName} von ${k.name}.`, 'warnung')
+      this.erschoepfe(k)
+    } else if (k.berserkerRunden === BERSERKER_ERSCHOEPFUNG_RUNDEN) {
+      this.protokolliere(`${k.name} wütet seit ${BERSERKER_ERSCHOEPFUNG_RUNDEN} Runden und ist erschöpft.`, 'warnung')
       this.erschoepfe(k)
     }
   }
@@ -962,9 +965,9 @@ export class KampfController {
     const probe = this.wuerfleProbe(k, ATTRIBUT.VERSTAND, [{ name: 'Rausch beenden', wert: -BERSERKER_ENDE_MALUS }])
     if (probe.erfolg) {
       k.berserker = false
-      this.protokolliere(`${k.name} beendet den Berserkerrausch: ${Eigenschaftsprobe.beschreibe(probe)}.`, 'erfolg')
+      this.protokolliere(`${k.name} beendet den ${k.rauschName}: ${Eigenschaftsprobe.beschreibe(probe)}.`, 'erfolg')
     } else {
-      this.protokolliere(`${k.name} bleibt im Berserkerrausch: ${Eigenschaftsprobe.beschreibe(probe)}.`, 'fehlschlag')
+      this.protokolliere(`${k.name} bleibt im ${k.rauschName}: ${Eigenschaftsprobe.beschreibe(probe)}.`, 'fehlschlag')
     }
   }
 
@@ -973,7 +976,7 @@ export class KampfController {
     if (!k) return
     if (k.berserker) {
       k.berserker = false
-      this.protokolliere(`${k.name}: Berserkerrausch beendet (manuell).`)
+      this.protokolliere(`${k.name}: ${k.rauschName} beendet (manuell).`)
     } else {
       this.starteBerserker(k, 'manuell')
     }

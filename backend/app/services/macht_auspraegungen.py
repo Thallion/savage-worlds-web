@@ -88,24 +88,38 @@ def entferne_auspraegungen(daten: dict, macht_name: str) -> None:
 
 
 def migriere_verschobene_auspraegungen(daten: dict, setting: dict) -> bool:
-    """Gewählte Ausprägungen, die das Setting bei der Macht nicht (mehr) führt –
-    etwa weil sie einer anderen Macht zugeordnet wurden –, werden zu eigenen
-    Ausprägungen. So verliert ein Bestandscharakter nichts."""
+    """Zieht gewählte Ausprägungen um, die das Setting inzwischen einer anderen
+    Macht zuordnet. Beherrscht der Charakter die neue Macht, wandert die Wahl
+    dorthin; sonst bleibt sie als eigene Ausprägung bei der alten Macht. So
+    verliert ein Bestandscharakter nichts."""
     maechte = setting.get("maechte") or {}
     if not maechte:
         return False
     texte = {a["name"]: a.get("beschreibung", "") for m in maechte.values() for a in verfuegbare_auspraegungen(m)}
+    beherrscht = daten.get("selected_maechte") or []
     geaendert = False
-    for macht_name, gewaehlt in list((daten.get("macht_auspraegungen") or {}).items()):
+    auswahl = daten.get("macht_auspraegungen") or {}
+    for macht_name, gewaehlt in list(auswahl.items()):
         macht = maechte.get(macht_name)
         if macht is None:
             continue
         bekannt = {a["name"] for a in alle_auspraegungen(daten, macht, macht_name)}
-        fehlend = [n for n in gewaehlt or [] if n not in bekannt]
-        if fehlend:
-            eigene = daten.setdefault("eigene_auspraegungen", {}).setdefault(macht_name, [])
-            eigene += [{"name": n, "beschreibung": texte.get(n, "")} for n in fehlend]
+        for name in [n for n in gewaehlt or [] if n not in bekannt]:
             geaendert = True
+            ziel = next(
+                (m for m in beherrscht
+                 if any(a["name"] == name for a in verfuegbare_auspraegungen(maechte.get(m) or {}))),
+                None,
+            )
+            if ziel is None:
+                daten.setdefault("eigene_auspraegungen", {}).setdefault(macht_name, []).append(
+                    {"name": name, "beschreibung": texte.get(name, "")})
+                continue
+            auswahl[macht_name] = [n for n in auswahl[macht_name] if n != name]
+            if not auswahl[macht_name]:
+                del auswahl[macht_name]
+            if name not in auswahl.setdefault(ziel, []):
+                auswahl[ziel].append(name)
     return geaendert
 
 

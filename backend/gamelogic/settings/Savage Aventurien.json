@@ -8645,6 +8645,22 @@
         {
           "name": "Wirbelnder Luftschild",
           "beschreibung": "Wirbelnde Luft lenkt Geschosse ab. Wirkt nur gegen Fernkampf. Mit Zusätzlichen Empfängern schützt sie auch Gefährten (DSA: Machtvoller Luftschild)."
+        },
+        {
+          "name": "Friedvolle Aura",
+          "beschreibung": "Um den Geweihten anzugreifen, ist eine Probe auf Willenskraft (Bedrohungen standhalten) des Gegners notwendig, bei der er mehr erzielen muss als die der Friedvollen Aura."
+        },
+        {
+          "name": "Duplicatus",
+          "beschreibung": "Illusionäre Doppelgänger verschmelzen ständig mit dem Ziel und lösen sich wieder, sodass Angreifer oft das Trugbild treffen."
+        },
+        {
+          "name": "Favilludo",
+          "beschreibung": "Ein Schwarm tanzender Funken in beliebiger Farbe umgibt den Zauberer und irritiert Angreifer."
+        },
+        {
+          "name": "Schimmernder Schild",
+          "beschreibung": "Am Arm des Magiers entsteht ein schimmernder Schild, der sich nicht ablegen lässt und Angriffe erschwert."
         }
       ]
     },
@@ -8699,7 +8715,19 @@
         },
         {
           "name": "Argelions Spiegel",
-          "beschreibung": "Der Magiespiegel wirft jeden gegen die Geweihte direkt gewirkten Zauber auf den Anwender zurück, so dass dieser von seinem eigenen Wirken getroffen wird – unabhängig von …"
+          "beschreibung": "Der Magiespiegel wirft einen direkt gegen die Geweihte gewirkten Zauber auf den Anwender zurück."
+        },
+        {
+          "name": "Ablativum",
+          "beschreibung": "Eine unsichtbare Kuppel von 3 Schritt Radius bewegt sich mit dem Magier und schwächt Zauber ab, die auf Ziele in ihr gerichtet sind."
+        },
+        {
+          "name": "Disruptivo",
+          "beschreibung": "Störende Schwingungen erschweren alle Zauber rund um den Wirker, auch seine eigenen."
+        },
+        {
+          "name": "Liturgieschild",
+          "beschreibung": "Eine flimmernde Kuppel von 3 Schritt Radius fängt karmale Angriffe von außen ab."
         }
       ]
     },
@@ -8725,16 +8753,8 @@
           "beschreibung": "Dem Zauberer werden die Werte des Ziels offenbart."
         },
         {
-          "name": "Blick des Heilers",
-          "beschreibung": "Vor den Augen der Perainegeweihten leuchten alle Ziele innerhalb eines Umkreis auf, die verwundet, vergiftet oder krank sind."
-        },
-        {
           "name": "Cryptographo",
           "beschreibung": "Mit diesem Zauberspruch kann eine Zauberin eine Pergament-, Papier- oder Papyrusseite verschlüsseln, eine Kristallomantin wahlweise auch eine Passage in einem Thesiskristall."
-        },
-        {
-          "name": "Entzifferung",
-          "beschreibung": "Der Geweihte kann eine Inschrift oder ein Schriftstück in einer unbekannten oder unleserlichen Sprache oder Schrift entziffern."
         },
         {
           "name": "Magieanalyse",
@@ -8749,10 +8769,6 @@
           "beschreibung": "Mit diesem Zauberspruch lässt sich aktives magisches Wirken auf Gegenständen und Personen erkennen."
         },
         {
-          "name": "Auge des Händlers",
-          "beschreibung": "Mittels dieser Liturgie kann der Geweihte in Erfahrung bringen, welche Gegenstände sich in einem Raum befinden und in welchen Mengen sie lagern."
-        },
-        {
           "name": "Blick der Weberin",
           "beschreibung": "Der Geweihten werden die feinen Verästelungen der gewirkten Magie offenbar, also die Art und Zugehörigkeit der wirkenden Zauber."
         },
@@ -8765,20 +8781,12 @@
           "beschreibung": "Der Geweihten erscheint ein magischer Gegenstand oder eine magische Person von silbernem Funkeln eingehüllt, gleich dem Mondlicht auf einer Wasseroberfläche."
         },
         {
-          "name": "Unverstellter Blick",
-          "beschreibung": "Der Geweihte erkennt eine Ordnung in einer vor ihm liegenden Unordnung, z.B."
-        },
-        {
           "name": "Seelenschatten",
           "beschreibung": "Durch diese Liturgie kann der Geweihte verbergen, dass er ein Diener des namenlosen Gottes ist."
         },
         {
           "name": "Graues Siegel",
           "beschreibung": "Auf dem Siegelwachs erscheint nach der Segnung ein Fuchskopf als Symbol der Geheimhaltung."
-        },
-        {
-          "name": "Phexens Elsterflug",
-          "beschreibung": "Das gewählte Objekt wird entrückt und befindet sich fortan am Sternenhimmel in Phexens Schatzhort."
         },
         {
           "name": "Sprechende Symbole",
@@ -8791,6 +8799,14 @@
         {
           "name": "Aura verbergen",
           "beschreibung": "Der Zauberer verschleiert seine eigene magische Aura, sodass er bei einer Untersuchung wie ein Unbegabter wirkt."
+        },
+        {
+          "name": "Geisterblick",
+          "beschreibung": "Der Borongeweihte ist in der Lage, alle Geister zu sehen, die sich im Umkreis befinden, selbst wenn sie mit bloßem Auge nicht sichtbar wären."
+        },
+        {
+          "name": "Oculus Astralis",
+          "beschreibung": "Die normale Sicht des Zauberers wird um eine astrale Wahrnehmung ergänzt."
         }
       ]
     },
@@ -8824,20 +8840,12 @@
           "beschreibung": "Der Geweihte kann mit dieser Zeremonie versuchen, den Dämonenpakt eines Paktierers zu brechen."
         },
         {
-          "name": "Giftbann",
-          "beschreibung": "Der Giftbann neutralisiert ein Gift."
-        },
-        {
           "name": "Invercano (umgekehrt)",
           "beschreibung": "Wird der Zauberer Ziel eines Angriffszaubers, der weniger als sein INVERCANO hat, kann er diesen auf seinen Gegner zurückwerfen."
         },
         {
-          "name": "Klarum Purum",
-          "beschreibung": "Der Zauberspruch hebt die Wirkung eines Giftes auf."
-        },
-        {
           "name": "Argelions bannende Hand",
-          "beschreibung": "Die Liturgie schwächt oder beendet die Wirkung von Zaubern oder Ritualen der Merkmale Eigenschaften, Einfluss, Form, Herrschaft, Illusion, Objekt oder Umwelt, die auf …"
+          "beschreibung": "Schwächt oder beendet Zauber und Rituale, etwa solche, die Eigenschaften, Einfluss, Illusionen oder Gegenstände betreffen."
         },
         {
           "name": "Gott der Götter",
@@ -8849,7 +8857,19 @@
         },
         {
           "name": "Illusionsbann",
-          "beschreibung": ""
+          "beschreibung": "Hebt einen Illusionszauber auf."
+        },
+        {
+          "name": "Vertreibung des Dunkelsinns",
+          "beschreibung": "Hebt Beherrschungszauber und nicht dauerhafte Flüche auf und stellt gesenkte geistige Eigenschaften wieder her."
+        },
+        {
+          "name": "Destructibo",
+          "beschreibung": "Entzaubert ein magisches Artefakt dauerhaft; bei mächtigen Stücken braucht es mehrere Sitzungen. (SW-Modifikator: Entzaubern.)"
+        },
+        {
+          "name": "Magiebann",
+          "beschreibung": "Hebt einen Zauber auf, auch wenn er aus einem Artefakt stammt. Gegen Liturgien und dauerhafte Magie wirkungslos."
         }
       ]
     },
@@ -8868,10 +8888,6 @@
         {
           "name": "Auge des Jägers",
           "beschreibung": "Der Firungeweihte spürt die Anwesenheit und das Verhalten von Lebewesen innerhalb einer Zone im Umkreis um sich."
-        },
-        {
-          "name": "Blick in die Vergangenheit",
-          "beschreibung": "Die Sicht des Zauberers wird in die Vergangenheit seines derzeitigen Aufenthaltsorts versetzt."
         },
         {
           "name": "Büchersuche",
@@ -8943,11 +8959,11 @@
         },
         {
           "name": "Ucuris Geleit",
-          "beschreibung": "Die Augen des Geweihten werden von Licht umspielt, ein Funkeln darin zeigt ihm die Richtung zum nächsten zwölfgöttlichen Tempel oder Geweihten, je nachdem, worum der …"
+          "beschreibung": "Ein Funkeln in den Augen zeigt dem Geweihten die Richtung zum nächsten zwölfgöttlichen Tempel oder Geweihten."
         },
         {
           "name": "Weisung des Himmels",
-          "beschreibung": "Durch diese Liturgie ist die Geweihte in der Lage, eine bestimmte Himmelsrichtung genau zu bestimmen, auch wenn sie über keine weiteren Hilfsmittel (Südweiser …"
+          "beschreibung": "Die Geweihte kann eine Himmelsrichtung genau bestimmen, auch ohne jedes Hilfsmittel."
         },
         {
           "name": "Runjensweisung",
@@ -8963,7 +8979,35 @@
         },
         {
           "name": "Urischars ordnender Blick",
-          "beschreibung": "Der Geweihte erkennt eine Ordnung in einer vor ihm liegenden Unordnung, z.B."
+          "beschreibung": "Der Geweihte erkennt die Ordnung in einer Unordnung vor ihm."
+        },
+        {
+          "name": "Freundliche Aufnahme",
+          "beschreibung": "Die Steinchen fallen so, dass sie den Weg zu einem bewohnten Heim zeigen."
+        },
+        {
+          "name": "Blick des Heilers",
+          "beschreibung": "Vor den Augen der Perainegeweihten leuchten alle Ziele innerhalb eines Umkreis auf, die verwundet, vergiftet oder krank sind."
+        },
+        {
+          "name": "Auge des Händlers",
+          "beschreibung": "Mittels dieser Liturgie kann der Geweihte in Erfahrung bringen, welche Gegenstände sich in einem Raum befinden und in welchen Mengen sie lagern."
+        },
+        {
+          "name": "Ruf der Heimat",
+          "beschreibung": "Der Geweihte vermag zu spüren, in welcher Richtung sich sein Heimattempel befindet."
+        },
+        {
+          "name": "Licht des verborgenen Pfades",
+          "beschreibung": "Die Liturgie hilft dem Ingerimmgeweihten, bei einer Abzweigung in einem Höhlensystem, einer Mine oder Stollen, den richtigen Weg zu wählen."
+        },
+        {
+          "name": "Unverstellter Blick",
+          "beschreibung": "Der Geweihte erkennt die Ordnung in einer Unordnung vor ihm."
+        },
+        {
+          "name": "Exposami",
+          "beschreibung": "Der Zauberer nimmt Lebewesen ab Rattengröße als grünlich leuchtende Auren wahr, auch wenn sie verborgen sind."
         }
       ]
     },
@@ -8982,10 +9026,6 @@
         {
           "name": "Blick durch fremde Augen",
           "beschreibung": "Der Zauberer ersetzt seine eigene Sicht durch jene des Ziels und sieht dadurch alles, was sich in dessen Blickfeld befindet."
-        },
-        {
-          "name": "Blick in die Flammen",
-          "beschreibung": "Der Geweihte sieht Szenen, die sich während des Brandes abgespielt haben, scheinbar ohne Zusammenhang (+) bis hin zu zusammenhängend mit erkennbarem Verlauf und Ursache …"
         }
       ]
     },
@@ -9036,11 +9076,15 @@
         },
         {
           "name": "Dornenwand",
-          "beschreibung": ""
+          "beschreibung": "Eine gerade Wand aus dichtem Dornengestrüpp."
         },
         {
           "name": "Dämonenwall",
-          "beschreibung": ""
+          "beschreibung": "Eine Kugel von 3 Schritt Radius um den Geweihten schwächt Angriffe von Dämonen ab. Betreten können sie sie."
+        },
+        {
+          "name": "Hexenknoten",
+          "beschreibung": "Eine eingebildete Barriere, die jedes Opfer anders sieht, etwa als Abgrund oder Feuerwand. Wirkt nur auf Kulturschaffende."
         }
       ]
     },
@@ -9074,10 +9118,6 @@
           "beschreibung": "Das Ziel wird Betäubt und fühlt sich dabei in einem befriedigenden Rausch gefangen."
         },
         {
-          "name": "Invinculo",
-          "beschreibung": "Der Invinculo erschafft Dornenranken, die sich um das Ziel winden, ihm Schaden zufügen und es Festhalten."
-        },
-        {
           "name": "Paralysis",
           "beschreibung": "Der Körper des Verzauberten versteift und verhärtet sich."
         },
@@ -9094,10 +9134,6 @@
           "beschreibung": "Mit diesem Zauberspruch kann die Hexe ein Opfer, solange sie ihren Blick nicht von ihm abwendet, hypnotisieren und somit lähmen."
         },
         {
-          "name": "Warmes gefriere",
-          "beschreibung": "Gegenstände bis maximal zur Größe einer Tasse/Truhe/Tür/Burgtor werden mit einer Eisschicht überzogen."
-        },
-        {
           "name": "Winterschlaf",
           "beschreibung": "Die Zielperson fällt in einen tiefen Winterschlaf, dessen Dauer vor Beginn der Liturgie durch den Geweihten festgelegt werden muss."
         },
@@ -9107,7 +9143,19 @@
         },
         {
           "name": "Ascandears Hingabe",
-          "beschreibung": "Die Zielperson dieser Liturgie wird in einen friedlichen, glücksseligen Rauschzustand versetzt, so als würde sie unter dem Einfluss von Alkohol oder einem Rauschmittel …"
+          "beschreibung": "Versetzt das Ziel in einen friedlichen, glückseligen Rausch, als stünde es unter Alkohol."
+        },
+        {
+          "name": "Pestodem",
+          "beschreibung": "Die Zauberin stößt eine Übelkeit erregende Wolke stinkenden Gases aus."
+        },
+        {
+          "name": "Aura der Erschöpfung",
+          "beschreibung": "Eine Welle aus Kopfschmerz und Erschöpfung trifft Kulturschaffende rund um den Zauberer. (SW-Modifikator: Flächeneffekt.)"
+        },
+        {
+          "name": "Bärenruhe",
+          "beschreibung": "Versetzt ein freiwilliges Ziel für Tage in tiefen Schlaf; Gifte, Krankheiten und Zustände ruhen so lange."
         }
       ]
     },
@@ -9177,6 +9225,14 @@
         {
           "name": "Salander",
           "beschreibung": "Mit diesem Zauberspruch wird ein Lebewesen in ein anderes, kleineres und leichteres Lebewesen verwandelt."
+        },
+        {
+          "name": "Wolfsfluch",
+          "beschreibung": "Der Schamane kann sein Opfer in einen Wolf verwandeln."
+        },
+        {
+          "name": "Schlangenfluch",
+          "beschreibung": "Verwandelt ein zuvor berührtes Opfer in eine Würgeschlange mit dem Verstand eines Tieres."
         }
       ]
     },
@@ -9195,6 +9251,10 @@
         {
           "name": "Pandaemonium",
           "beschreibung": "Um einen Punkt innerhalb der Reichweite breitet sich eine Zone mit einem Umkreis aus."
+        },
+        {
+          "name": "Sturmruf",
+          "beschreibung": "Um den Geweihten tobt ein Sturm, der Wesen bis Menschengröße umwirft und das Kämpfen erschwert."
         }
       ]
     },
@@ -9274,12 +9334,12 @@
           "beschreibung": "Der Zauberer tauscht seine Seele mit der des Ziels."
         },
         {
-          "name": "Traumgestalt",
-          "beschreibung": "Der Zauberer dringt in die Träume des Ziels ein und kann diese manipulieren."
-        },
-        {
           "name": "Marbos Geleit",
           "beschreibung": "Der Geweihte verlässt seinen Körper und begleitet die Seele des Sterbenden über das Nirgendmeer, um sie sicher bis an Uthars Pforte zu geleiten."
+        },
+        {
+          "name": "Chronoklassis",
+          "beschreibung": "Holt Wesen und Gegenstände, die sich vor langer Zeit an diesem Ort befanden, für einige Stunden in die Gegenwart."
         }
       ]
     },
@@ -9438,7 +9498,7 @@
         },
         {
           "name": "Handwerkssegen",
-          "beschreibung": "Der Geweihte segnet die Fähigkeit einer anderen Person, dadurch steigt bei dieser für eine Probe das gesegnete Talent um +5, so als hätte der Geweihte für sich selbst …"
+          "beschreibung": "Der Gesegnete ist bei einer Probe auf ein Handwerk deutlich besser."
         },
         {
           "name": "Kräftigung der Schwachen und Versehrten",
@@ -9478,27 +9538,75 @@
         },
         {
           "name": "Eigene Dummheit",
-          "beschreibung": ""
+          "beschreibung": "Erschwert alles, was Klugheit verlangt. (Nur senken.)"
         },
         {
           "name": "Eigene Ängste",
-          "beschreibung": ""
+          "beschreibung": "Erschwert alles, was Mut verlangt. (Nur senken.)"
         },
         {
           "name": "Schlechte Ausstrahlung",
-          "beschreibung": ""
+          "beschreibung": "Erschwert alles, was Charisma verlangt. (Nur senken.)"
         },
         {
           "name": "Ungeschickt (senken)",
-          "beschreibung": ""
+          "beschreibung": "Erschwert alles, was Gewandtheit verlangt. (Nur senken.)"
         },
         {
           "name": "Verunsicherung",
-          "beschreibung": ""
+          "beschreibung": "Erschwert alles, was Intuition verlangt. (Nur senken.)"
         },
         {
           "name": "Zitterfinger (senken)",
-          "beschreibung": ""
+          "beschreibung": "Erschwert alles, was Fingerfertigkeit verlangt. (Nur senken.)"
+        },
+        {
+          "name": "Göttliche Erkenntnis",
+          "beschreibung": "Der Nandusgeweihte bekommt eine Begabung für die nächste Probe auf ein Wissenstalent, das er innerhalb der Wirkungsdauer benutzt."
+        },
+        {
+          "name": "Helfende Hand",
+          "beschreibung": "Die Liturgie erleichtert Sammelproben für mindestens 2 und maximal 3 beteiligte Personen."
+        },
+        {
+          "name": "Mit Dummheit schlagen",
+          "beschreibung": "Senkt die Klugheit des Ziels. (Nur senken.)"
+        },
+        {
+          "name": "Corpofesso",
+          "beschreibung": "Schmerzhafte Muskelschwäche plagt das Ziel. (Nur senken.)"
+        },
+        {
+          "name": "Bann der göttlichen Gaben",
+          "beschreibung": "Schwächt das Ziel bei Fertigkeiten, die der Gottheit des Geweihten gefällig sind. (Nur senken.)"
+        },
+        {
+          "name": "Begnadeter Reiter",
+          "beschreibung": "Verbessert Reiten auf Pferden."
+        },
+        {
+          "name": "Ehrlicher Vertrag",
+          "beschreibung": "Der Korgeweihte durchschaut sein Gegenüber bei Vertragsverhandlungen besser."
+        },
+        {
+          "name": "Vampirische Kräfte",
+          "beschreibung": "Die Marbopriesterin gewinnt Mut, Gewandtheit und Körperkraft, und ihre Wunden schließen sich schneller."
+        },
+        {
+          "name": "Guter Fang",
+          "beschreibung": "Hilft beim nächsten Fischzug, wenn es um Nahrung geht."
+        },
+        {
+          "name": "Inspiration",
+          "beschreibung": "Hilft beim Erschaffen rein künstlerischer Werke, nicht bei Waffen oder Gebrauchsgegenständen."
+        },
+        {
+          "name": "Stärkung der Wildnis",
+          "beschreibung": "Der Firungeweihte wird in den Fertigkeiten besser, die seinem Gott gefällig sind."
+        },
+        {
+          "name": "Stärkungssegen",
+          "beschreibung": "Vertreibt Mattigkeit und hilft dem Gesegneten einmal, sich zu beherrschen und durchzuhalten."
         }
       ]
     },
@@ -9568,10 +9676,6 @@
           "beschreibung": "Innerhalb eines Umkreis vermag der Zauberer, alle Materie des Elements Wasser zu verformen, solange sie nicht Teil eines Wesens ist (etwa eines Wasserdschinns)."
         },
         {
-          "name": "Anrufung der Erdkraft",
-          "beschreibung": "Der Erkrankte fällt in heilsamen Schlaf und erwacht Stunden später ausgeruht und erholt."
-        },
-        {
           "name": "Anrufung der Winde",
           "beschreibung": "Mit dieser Liturgie kann der Geweihte die Strömung des Windes leiten."
         },
@@ -9630,6 +9734,66 @@
         {
           "name": "Macht über Regen",
           "beschreibung": "Vorhandene Wolken regnen ab, neue entstehen nicht. Nutzt den Modifikator Wetter."
+        },
+        {
+          "name": "Warmes gefriere",
+          "beschreibung": "Gegenstände bis maximal zur Größe einer Tasse/Truhe/Tür/Burgtor werden mit einer Eisschicht überzogen."
+        },
+        {
+          "name": "Allmacht der Lohe",
+          "beschreibung": "Das ausgewählte Metall wird glühend heiß und lässt sich sofort schmieden."
+        },
+        {
+          "name": "Abvenenum",
+          "beschreibung": "Befreit Speisen und Getränke von Gift und Krankheitskeimen, bevor sie jemand zu sich nimmt."
+        },
+        {
+          "name": "Haselbusch",
+          "beschreibung": "Lässt eine Pflanze in wenigen Augenblicken mehrere Schritt hoch wachsen, sodass sie als Kletterhilfe dient."
+        },
+        {
+          "name": "Windstille",
+          "beschreibung": "Rund um den Zauberer legt sich jeder Wind; auch magischer Wind muss dagegen ankommen."
+        },
+        {
+          "name": "Hagelschlag und Sturmgebrüll",
+          "beschreibung": "Verändert Bewölkung, Niederschlag und Wind im weiten Umkreis. (SW-Modifikator: Wetter.)"
+        },
+        {
+          "name": "Hartes schmelze",
+          "beschreibung": "Macht einen harten Gegenstand bis Truhengröße weich und formbar wie Knetmasse."
+        },
+        {
+          "name": "Weiches erstarre",
+          "beschreibung": "Lässt Flüssigkeit erstarren, sodass man etwa ein Gewässer überqueren kann."
+        },
+        {
+          "name": "Gebieter der Flammen",
+          "beschreibung": "Lässt Flammen bis Lagerfeuergröße auflodern, schrumpfen oder erlöschen. Kein Einfluss auf übernatürliches Feuer."
+        },
+        {
+          "name": "Geldwechsel",
+          "beschreibung": "Verwandelt einige Münzen in gleichwertige Münzen einer anderen Währung."
+        },
+        {
+          "name": "Pflanzenwuchs",
+          "beschreibung": "Eine Pflanze bis Buschgröße wächst deutlich schneller als üblich."
+        },
+        {
+          "name": "Windruf",
+          "beschreibung": "Füllt die Segel eines Schiffes mit Wind und macht es schneller."
+        },
+        {
+          "name": "Herr der Meere",
+          "beschreibung": "Verdoppelt für eine Tagesreise das Tempo eines Schiffes von höchstens 20 Schritt Länge."
+        },
+        {
+          "name": "Leitende Strömung",
+          "beschreibung": "Die Meeresströmung trägt ein Schiff in die gewünschte Richtung, auch gegen den Wind."
+        },
+        {
+          "name": "Regenkontrolle",
+          "beschreibung": "Ruft Regenwolken herbei; der Geweihte kann den trinkbaren Regen jederzeit unterbrechen. (SW-Modifikator: Wetter.)"
         }
       ]
     },
@@ -9651,10 +9815,6 @@
           "beschreibung": "Dieses ursprünglich elfische Freundschaftsritual (eine lange Version des BANNBALADIN für Gäste des Elfendorfes) weckt in seinem Ziel Sympathien und Freundschaft für den Zaubernden."
         },
         {
-          "name": "Bann der Furcht",
-          "beschreibung": "Mit dieser Liturgie wird Furcht (auch Angeschlagen durch Furcht) sofort genommen, unabhängig von der Ursache."
-        },
-        {
           "name": "Bannbaladin",
           "beschreibung": "Dieser ursprünglich elfische Freundschaftszauber weckt in seinem Ziel Sympathien und Freundschaft für den Zaubernden."
         },
@@ -9671,16 +9831,8 @@
           "beschreibung": "Die Geweihte kann gegenüber einem Kulturschaffenden ein Grundvertrauen aufbauen."
         },
         {
-          "name": "Göttliche Erkenntnis",
-          "beschreibung": "Der Nandusgeweihte bekommt eine Begabung für die nächste Probe auf ein Wissenstalent, das er innerhalb der Wirkungsdauer benutzt."
-        },
-        {
           "name": "Heiliges Liebesspiel",
           "beschreibung": "Das Paar wird im Liebesspiel rahjagefällige Wonnen empfinden und dank Rahjas Segen höchste Erfüllung finden."
-        },
-        {
-          "name": "Helfende Hand",
-          "beschreibung": "Die Liturgie erleichtert Sammelproben für mindestens 2 und maximal 3 beteiligte Personen."
         },
         {
           "name": "Levthanischer Liebhaber",
@@ -9692,7 +9844,7 @@
         },
         {
           "name": "Mondsilberzunge",
-          "beschreibung": "Die Liturgie bewirkt, dass eine andere Person (z.B."
+          "beschreibung": "Der Geweihte wirkt vertrauenerweckend und kann besser überreden und feilschen."
         },
         {
           "name": "Seidenzunge",
@@ -9707,16 +9859,8 @@
           "beschreibung": "Der Geweihte vermag zu erkennen, welche Wünsche und Gelüste das Leben eines Wesens bestimmen."
         },
         {
-          "name": "Ängste Lindern",
-          "beschreibung": "Mit diesem Zauberspruch wird Furcht (auch Angeschlagen durch Furcht) sofort genommen, unabhängig von der Ursache."
-        },
-        {
           "name": "Aller Welt Freund",
           "beschreibung": "Solange der Geweihte spielt, wird ihn niemand angreifen."
-        },
-        {
-          "name": "Freundliche Aufnahme",
-          "beschreibung": "Die Steinchen fallen so, dass sie den Weg zu einem bewohnten Heim zeigen."
         },
         {
           "name": "Frieden der Melodie",
@@ -9725,10 +9869,6 @@
         {
           "name": "Rahjas Begehren",
           "beschreibung": "Die Liturgie lässt die Rahjageweihte als das in jeder Hinsicht begehrenswerteste und zugleich ehrfurchtgebietendste Wesen erscheinen."
-        },
-        {
-          "name": "Rahjas Sinnlichkeit",
-          "beschreibung": "Die Gesegnete wird für die Wirkungsdauer unverwundbar."
         },
         {
           "name": "Ruf zur Ruhe",
@@ -9741,6 +9881,10 @@
         {
           "name": "Dorlens Verbrüderung",
           "beschreibung": "Die Liturgie lässt das Joborner Liebeslicht erscheinen, eine unauffällige Duftlampe, die einen angenehmen Rosenduft verströmt."
+        },
+        {
+          "name": "Gleichklang des Geistes",
+          "beschreibung": "Durch diese Liturgie ist es möglich, die Gefühle eines anderen Menschen zu lesen und zu ergründen."
         }
       ]
     },
@@ -9766,20 +9910,8 @@
           "beschreibung": "Der Priester kann Wasser als Sichtmodifikator ignorieren, so als wäre es nicht vorhanden."
         },
         {
-          "name": "Geisterblick",
-          "beschreibung": "Der Borongeweihte ist in der Lage, alle Geister zu sehen, die sich im Umkreis befinden, selbst wenn sie mit bloßem Auge nicht sichtbar wären."
-        },
-        {
           "name": "Madas Spiegel",
           "beschreibung": "Blickt die Hexe auf eine Wasserfläche, vermag sie darin eine mit ihr befreundete Person ihrer Wahl zu erkennen."
-        },
-        {
-          "name": "Oculus Astralis",
-          "beschreibung": "Die normale Sicht des Zauberers wird um eine astrale Wahrnehmung ergänzt."
-        },
-        {
-          "name": "Ruf der Heimat",
-          "beschreibung": "Der Geweihte vermag zu spüren, in welcher Richtung sich sein Heimattempel befindet."
         },
         {
           "name": "Gebet des kristallklaren Blicks",
@@ -9846,20 +9978,12 @@
           "beschreibung": "Aus den Händen des Zaubernden schießt eine Kugel aus Blitzen, die in gerader Linie ihr Ziel trifft. (SW-Modifikator: Panzerbrechend +1.)"
         },
         {
-          "name": "Blitzschlag",
-          "beschreibung": "Aus dem Himmel fährt ein greller Blitz zur Erde nieder und trifft das vom Geweihten ausgewählte Ziel. (SW-Modifikator: Panzerbrechend +1.)"
-        },
-        {
           "name": "Erdbeben",
           "beschreibung": "Innerhalb eines Umkreises um einen vom Geweihten bestimmten Punkt beginnt die Erde zu beben. (SW-Modifikator: Schwere Waffe – die Wucht der berstenden Erde.)"
         },
         {
           "name": "Froststurm",
           "beschreibung": "Um den Firungeweihten herum entsteht ein frostig kalter Wirbel, der sich mit ihm bewegt. (SW-Modifikator: Bremsen +1 – Kälte verlangsamt.)"
-        },
-        {
-          "name": "Kälteexplosion",
-          "beschreibung": "Ein ausgewähltes Ziel erleidet Schaden durch eine Explosion von Eis. (SW-Modifikator: Bremsen +1 – Kälte verlangsamt.)"
         },
         {
           "name": "Lawinenfall und Trümmerfeld",
@@ -9874,16 +9998,8 @@
           "beschreibung": "Der Zauber tötet kleine Schwarmtiere in Reichweite des Zauberers. (Einschränkung: nur gegen Schwarm-/Kleintiere.)"
         },
         {
-          "name": "Allmacht der Lohe",
-          "beschreibung": "Das ausgewählte Metall wird glühend heiß und lässt sich sofort schmieden."
-        },
-        {
-          "name": "Firuns Zorn",
-          "beschreibung": "Das Ziel der Liturgie wird mit einem Reifpanzer überzogen, der seine Bewegungen behindert und Kälteschaden verursacht."
-        },
-        {
           "name": "Namenlose Kälte",
-          "beschreibung": "Das Opfer der Liturgie wird von eisiger Kälte umhüllt und erleidet 2W6 TP(A) pro Spielrunde."
+          "beschreibung": "Rund um den Geweihten sinkt die Temperatur bis zu klirrender Kälte. Die Zone bewegt sich mit ihm."
         },
         {
           "name": "Schneesturm",
@@ -9892,6 +10008,10 @@
         {
           "name": "Frostwelle",
           "beschreibung": "Eine Welle eisiger Kälte trifft alle Lebewesen im Bereich. Bei Dienern Sumus verpönt."
+        },
+        {
+          "name": "Windhose",
+          "beschreibung": "Eine Windhose von 3 Schritt Radius reißt alle in ihr zu Boden, schleift sie mit und verletzt sie."
         }
       ]
     },
@@ -9919,10 +10039,6 @@
         {
           "name": "Nihilogravo (Schwerelosigkeit)",
           "beschreibung": "Das Ritual sorgt für eine zylinderförmige Zone, in der die Schwerkraft aufgehoben ist."
-        },
-        {
-          "name": "Garafans gleissende Schwingen",
-          "beschreibung": "Diese Liturgie ermöglicht es dem Geweihten, einen Greifen herbeizurufen."
         },
         {
           "name": "Über die Wolken",
@@ -9967,10 +10083,6 @@
           "beschreibung": "Der Herzschlag des Ziels wird ausgesetzt, wodurch es jede Kampfrunde Schaden erleidet."
         },
         {
-          "name": "Pestodem",
-          "beschreibung": "Die Zauberin stößt eine Übelkeit erregende Wolke stinkenden Gases aus."
-        },
-        {
           "name": "Schwarz und Rot",
           "beschreibung": "Das Ziel verliert jede Stunde Lebensenergie."
         },
@@ -9979,16 +10091,8 @@
           "beschreibung": "Durch diese Liturgie kann eine Flüssigkeit vergiftet werden."
         },
         {
-          "name": "Waffenfluch",
-          "beschreibung": "Der Waffenfluch bewirkt, dass die gesegnete Waffe schreckliche Wunden verursacht."
-        },
-        {
           "name": "Anathema",
           "beschreibung": "Durch diese Liturgie wird eine Person von den Göttern selbst verdammt."
-        },
-        {
-          "name": "Bannfluch des Heiligen Khalid",
-          "beschreibung": "Der Geweihte bettet mehrere Untote oder verirrte Seelen zur ewigen Ruhe."
         },
         {
           "name": "Fluch wider die Ungläubigen",
@@ -9996,7 +10100,7 @@
         },
         {
           "name": "Erzieherische Massnahme der Heiligen Yalsicena",
-          "beschreibung": "Jedes Mal während der Wirkungsdauer, wenn der Gestrafte das benannte Verhalten an den Tag legt (z.B."
+          "beschreibung": "Der Gestrafte wird jedes Mal bestraft, wenn er das benannte Verhalten an den Tag legt."
         },
         {
           "name": "Etilias Gnade",
@@ -10004,11 +10108,19 @@
         },
         {
           "name": "Schleichende Fäulnis (Pflanzen)",
-          "beschreibung": "Das Opfer der Liturgie fängt an, sich langsam zu zersetzen und erleidet pro Tag 2W6 Schadenspunkte."
+          "beschreibung": "Eine Pflanze jeder Größe welkt und stirbt binnen Stunden; Pflanzenwesen erleiden Schaden."
         },
         {
           "name": "Sippenbann",
-          "beschreibung": ""
+          "beschreibung": "Schließt eine Person als Frevler aus der Glaubensgemeinschaft aus."
+        },
+        {
+          "name": "Ächtung (Exkommunikation)",
+          "beschreibung": "Die betroffene Person wird aus dem Kreis der Initiaten des Pantheons ausgestoßen und erhält den Makel des Frevlers (siehe Aventurisches Götterwirken bzw."
+        },
+        {
+          "name": "Exkommunikation",
+          "beschreibung": "Durch diese Liturgie wird eine Person aus der Zwölfgöttlichen Gemeinschaft ausgeschlossen."
         }
       ]
     },
@@ -10067,7 +10179,7 @@
         },
         {
           "name": "Bishdariels Warnung",
-          "beschreibung": "Um jemanden für sein frevlerisches Verhalten zu strafen oder zur Umkehr zu bewegen, kann der Borongeweihte ihm mittels dieser Liturgie eine deutliche Warnung zukommen …"
+          "beschreibung": "Schreckliche Träume warnen einen Frevler und mahnen ihn zur Umkehr."
         }
       ]
     },
@@ -10123,6 +10235,10 @@
         {
           "name": "Phexens Augenzwinkern",
           "beschreibung": "Die Zielperson der Liturgie kann sich so gut wie gar nicht mehr an das konkrete Aussehen des Geweihten erinnern."
+        },
+        {
+          "name": "Borons süsse Gnade",
+          "beschreibung": "Mittels dieser Liturgie kann der Priester einer Person die Erinnerung an bestimmte Ereignisse, erlernte Fähigkeiten und ganze Wissensbereiche nehmen."
         }
       ]
     },
@@ -10170,6 +10286,10 @@
         {
           "name": "Gift der Erkenntnis",
           "beschreibung": "Durch die Liturgie wird der Priester in die Lage versetzt, Gedanken zu lesen."
+        },
+        {
+          "name": "Traumgestalt",
+          "beschreibung": "Der Zauberer dringt in die Träume des Ziels ein und kann diese manipulieren."
         }
       ]
     },
@@ -10196,15 +10316,15 @@
         },
         {
           "name": "Göttliche Verständigung",
-          "beschreibung": "Mit dieser Liturgie kann die Geweihte eine Botschaft mit einer Länge von bis zu +5 Worten an den Geweihten, der sie geweiht hat, oder den Tempelvorsteher ihres …"
+          "beschreibung": "Sendet eine kurze Gedankenbotschaft an den nächsten Geweihten der eigenen Tradition im Umkreis einiger Meilen."
         },
         {
           "name": "Sprache des Tapams",
           "beschreibung": "Der Schamane und bis zu zusätzliche freiwillige Ziele, die sich währenddessen an den Händen halten müssen, können während der Wirkungsdauer über Bilder kommunizieren, die im Geist aller Teilnehmer erscheinen."
         },
         {
-          "name": "Gleichklang des Geistes",
-          "beschreibung": "Durch diese Liturgie ist es möglich, die Gefühle eines anderen Menschen zu lesen und zu ergründen."
+          "name": "Elfenstimme",
+          "beschreibung": "Das Ziel vernimmt in seinem Geist vom Zauberer gewählte akustische Signale, beispielsweise gesprochene Worte oder eine Melodie."
         }
       ]
     },
@@ -10222,7 +10342,7 @@
       "auspraegungen": [
         {
           "name": "Invocatio Minima",
-          "beschreibung": "Beschwört einen Dämon entsprechender Machtstufe."
+          "beschreibung": "Eine Handvoll niederhöllischer Substanz erscheint, etwa Schleim, Säure oder flüssiges Feuer. Was es wird, ist nicht steuerbar."
         },
         {
           "name": "Arcanovi",
@@ -10283,6 +10403,22 @@
         {
           "name": "Sicherer Weg durch Fels",
           "beschreibung": "Die Liturgie ruft die Heilige Laterne von Angbar herbei, einen Talisman der Kirche des Ingerimm."
+        },
+        {
+          "name": "Zaubernahrung",
+          "beschreibung": "Der Elf erschafft ein sättigendes Elfenbrot aus dem Nichts, das seinen Hunger zu stillen vermag."
+        },
+        {
+          "name": "Phexens Elsterflug",
+          "beschreibung": "Das gewählte Objekt wird entrückt und befindet sich fortan am Sternenhimmel in Phexens Schatzhort."
+        },
+        {
+          "name": "Infinitum Immerdar",
+          "beschreibung": "Mithilfe des INFINITUM IMMERDAR kann ein Zauberer sich darauf vorbereiten, ein dauerhaft wirkendes Artefakt herzustellen."
+        },
+        {
+          "name": "Applicatus",
+          "beschreibung": "Bindet einen Zauberspruch an einen Gegenstand; ein festgelegtes Wort löst ihn einmalig aus."
         }
       ]
     },
@@ -10314,6 +10450,18 @@
         {
           "name": "Vogelzwitschern",
           "beschreibung": "Innerhalb von Schritt um sich herum kann der Scharlatan jedes beliebige Geräusch durch ein anderes ersetzen."
+        },
+        {
+          "name": "Altisonus",
+          "beschreibung": "Die Stimme des Zauberers wird laut und eindrucksvoll und trägt doppelt so weit."
+        },
+        {
+          "name": "Spurlos",
+          "beschreibung": "Der Elf hinterlässt weder Fußabdrücke noch Geruch und ist kaum zu verfolgen."
+        },
+        {
+          "name": "Zunge betäuben",
+          "beschreibung": "Lähmt Zunge und Lippen des Opfers, sodass es nicht verständlich sprechen kann."
         }
       ]
     },
@@ -10377,6 +10525,46 @@
         {
           "name": "Eiskristalle",
           "beschreibung": "Scharfe Eiskristalle schießen auf das Ziel zu. Bei Dienern Sumus verpönt."
+        },
+        {
+          "name": "Kälteexplosion",
+          "beschreibung": "Ein ausgewähltes Ziel erleidet Schaden durch eine Explosion von Eis. (SW-Modifikator: Bremsen +1 – Kälte verlangsamt.)"
+        },
+        {
+          "name": "Blitzschlag",
+          "beschreibung": "Aus dem Himmel fährt ein greller Blitz zur Erde nieder und trifft das vom Geweihten ausgewählte Ziel. (SW-Modifikator: Panzerbrechend +1.)"
+        },
+        {
+          "name": "Aeolito",
+          "beschreibung": "Ein Windstoß verletzt das Ziel, wirft es um und schleudert es zurück."
+        },
+        {
+          "name": "Aquaqueris",
+          "beschreibung": "Wasser füllt die Lunge des Opfers und raubt ihm den Atem."
+        },
+        {
+          "name": "Incendio",
+          "beschreibung": "Setzt das Ziel aus dem Nichts in Brand. (SW-Modifikator: Anhaltender Schaden.)"
+        },
+        {
+          "name": "Zorn der Elemente",
+          "beschreibung": "Der Zauberer schleudert eine Handvoll eines Elements auf seinen Gegner, etwa Stein, Schnee oder Feuer."
+        },
+        {
+          "name": "Ertrinken",
+          "beschreibung": "Wasser füllt die Lunge des Opfers und betäubt es für kurze Zeit."
+        },
+        {
+          "name": "Hauch des Elements",
+          "beschreibung": "Der Schamane schleudert eine Handvoll eines Elements auf seinen Gegner, etwa Stein, Schnee oder Feuer."
+        },
+        {
+          "name": "Kleine Windhose",
+          "beschreibung": "Weht kleine Steine und Äste auf einen Feind und bremst ihn. (SW-Modifikator: Bremsen.)"
+        },
+        {
+          "name": "Windhose",
+          "beschreibung": "Weht Steine und Äste mit großer Wucht auf einen Feind und bremst ihn. (SW-Modifikatoren: Schaden, Bremsen.)"
         }
       ]
     },
@@ -10422,10 +10610,6 @@
           "beschreibung": "Die Haut der Geweihten fällt von ihrem Körper ab und offenbart ein gänzlich neues Antlitz."
         },
         {
-          "name": "Mungo (Kampfgeist)",
-          "beschreibung": "Stärkt den Kampfgeist des Ziels."
-        },
-        {
           "name": "Nebelform",
           "beschreibung": "Der Körper des Zauberers löst sich in Nebel auf."
         },
@@ -10446,10 +10630,6 @@
           "beschreibung": "Während der Wirkungsdauer verwandelt sich der Zauberer in einen beliebigen Baum und verwurzelt mit dem Untergrund, solange die Bodenbeschaffenheit dies erlaubt."
         },
         {
-          "name": "Wolfsfluch",
-          "beschreibung": "Der Schamane kann sein Opfer in einen Wolf verwandeln."
-        },
-        {
           "name": "Alte Schuppen",
           "beschreibung": "Die Liturgie bewirkt eine Erneuerung der Haut, während man die alte Schicht vom Körper zieht."
         },
@@ -10462,120 +10642,144 @@
           "beschreibung": "Der Geweihte sowie seine gesamte Ausrüstung verwandeln sich in unverletzlichen Nebel."
         },
         {
-          "name": "Weg des Fuchses",
-          "beschreibung": "Mit Hilfe dieser Liturgie kann sich der Geweihte auf jedem Pfad wie auf einer hervorragend ausgebauten Reichsstraße bewegen."
-        },
-        {
           "name": "Delphingestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Efferd.)"
         },
         {
           "name": "Eidechsengestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Tsa, Zsahh.)"
         },
         {
           "name": "Einhorngestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Geweihten in ein Einhorn; der Verstand bleibt erhalten. (Tradition: Nandus.)"
         },
         {
           "name": "Eisbärengestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Firun, Fjarningerschamanen.)"
         },
         {
           "name": "Elsterngestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Phex.)"
         },
         {
           "name": "Falkengestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Praios.)"
         },
         {
           "name": "Flugechsengestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Chr’Ssir’Ssr.)"
         },
         {
           "name": "Fuchsgestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Phex.)"
         },
         {
           "name": "Geiergestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Marbo.)"
         },
         {
           "name": "Gänsegestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Travia.)"
         },
         {
           "name": "Hundegestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Angrosch, Ingerimm.)"
         },
         {
           "name": "Jaguargestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Tahayaschamanen.)"
         },
         {
           "name": "Luchsgestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Praios.)"
         },
         {
           "name": "Löwengestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Rondra.)"
         },
         {
           "name": "Mungogestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Phex.)"
         },
         {
           "name": "Panthergestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Kor.)"
         },
         {
           "name": "Paradiesvogelgestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Aves.)"
         },
         {
           "name": "Pferdegestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Rahja.)"
         },
         {
           "name": "Rabengestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Boron, Marbo.)"
         },
         {
           "name": "Schattenrochengestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Numinoru.)"
         },
         {
           "name": "Schlangengestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Hesinde, H’Szint.)"
         },
         {
           "name": "Schmetterlingsgestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Rahja.)"
         },
         {
           "name": "Schwanengestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Ifirn.)"
         },
         {
           "name": "Storchengestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Peraine.)"
         },
         {
           "name": "Taubengestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Marbo.)"
         },
         {
           "name": "Widdergestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Levthan.)"
         },
         {
           "name": "Wolfsgestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Nivesenschamanen.)"
         },
         {
           "name": "Zwergwalgestalt",
-          "beschreibung": ""
+          "beschreibung": "Verwandelt den Wirker in das heilige Tier seiner Gottheit; der Verstand bleibt erhalten. (Tradition: Swafnir.)"
+        },
+        {
+          "name": "Rattenschwarm",
+          "beschreibung": "Der Geweihte des Namenlosen verwandelt sich auf der Stelle in einen Schwarm Ratten."
+        },
+        {
+          "name": "Nebelkrähenschwarm",
+          "beschreibung": "Der Schamane verwandelt sich auf der Stelle in einen Schwarm Nebelkrähen."
+        },
+        {
+          "name": "Fischflosse",
+          "beschreibung": "Verwandelt den Zauberer in ein kleines Wassertier seiner Wahl; der Verstand bleibt erhalten."
+        },
+        {
+          "name": "Wolfstatze",
+          "beschreibung": "Verwandelt den Zauberer in ein kleines Landtier seiner Wahl; der Verstand bleibt erhalten."
+        },
+        {
+          "name": "Hexenkrallen",
+          "beschreibung": "Der Hexe wachsen scharfe Krallen, die als magische Waffen gelten."
+        },
+        {
+          "name": "Klarheit des Eises",
+          "beschreibung": "Der Elf wird für Wochen zu einer Statue aus Eis. Er altert nicht, kann nichts tun und erinnert sich an nichts."
+        },
+        {
+          "name": "Reinheit der Lohe",
+          "beschreibung": "Der Elf wird für Wochen zu reinem Feuer. Er altert nicht, kann nichts tun und erinnert sich an nichts."
         }
       ]
     },
@@ -10633,7 +10837,7 @@
         },
         {
           "name": "Weihe der letzten Ruhestatt",
-          "beschreibung": "Das derart gesegnete Grab ist fortan gegen unheilige Wesenheiten wie Totengeister, Untote, Dämonen und Kinder der Finsternis (nach Meisterentscheid auch gegen andere …"
+          "beschreibung": "Das gesegnete Grab ist gegen Totengeister, Untote, Dämonen und Kinder der Finsternis geschützt."
         },
         {
           "name": "Conagas Ruf",
@@ -10642,6 +10846,54 @@
         {
           "name": "Schutzzone vor Bösem",
           "beschreibung": "Geister, Untote und Dämonen scheuen davor zurück, den Geschützten anzugreifen."
+        },
+        {
+          "name": "Schutzsegen",
+          "beschreibung": "Hält eine bestimmte Art unheiliger Wesen von einem Gebiet fern, etwa Untote oder niedere Dämonen."
+        },
+        {
+          "name": "Kleiner Schutzsegen",
+          "beschreibung": "Der Schutzsegen kann einige als unheilig geltende Wesen fernhalten."
+        },
+        {
+          "name": "Friedfertigkeit",
+          "beschreibung": "Innerhalb eines Umkreis um einen von der Tsageweihten bestimmten Punkt ist es kaum noch möglich, Handlungen durchzuführen, die anderen Lebewesen zum Schaden gereichen."
+        },
+        {
+          "name": "Segnung des Heims",
+          "beschreibung": "Jedes denkende Wesen, das den Wirkungsbereich betritt, wird sich unbewusst an die Gesetze der Gastfreundschaft und des Anstandes halten."
+        },
+        {
+          "name": "Tabu-Zone",
+          "beschreibung": "Der Schamane kann ein Gebiet zur Tabuzone erklären."
+        },
+        {
+          "name": "Aura des Regenbogens",
+          "beschreibung": "Die Liturgie erschafft um die Tsageweihte eine Zone der Friedfertigkeit."
+        },
+        {
+          "name": "Flagge des Regenbogens",
+          "beschreibung": "Wer im Wirkungsbereich weiter angreifen oder kämpfen will, muss eine Willenskraftprobe bestehen."
+        },
+        {
+          "name": "Travias Gebet der sicheren Zuflucht",
+          "beschreibung": "Im Wirkungsbereich entsteht eine orange leuchtende Schutzkuppel, die vor Umweltbedingungen und dämonischen Einflüssen schützt."
+        },
+        {
+          "name": "Travias Wachgänse",
+          "beschreibung": "Der Geweihte segnet das Herdfeuer eines Gebäudes oder Lagers."
+        },
+        {
+          "name": "Wachsamkeit der Gänse",
+          "beschreibung": "Sollte sich ein Wesen, von dem eine Gefahr für die Geweihte ausgeht, auf +5 Schritt der Zone nähern, wird sie von einem lauten Gänseschnattern geweckt."
+        },
+        {
+          "name": "Weihe des Bodens",
+          "beschreibung": "Der Schamane weiht für einige Minuten den Boden in 4 Schritt Umkreis."
+        },
+        {
+          "name": "Ortsweihe (Sanctum)",
+          "beschreibung": "Weiht einen Tempel oder einen Ort gleicher Größe dauerhaft und besonders stark."
         }
       ]
     },
@@ -10727,10 +10979,6 @@
           "beschreibung": "Durch diese Liturgie werden einem Tier Furcht und Schmerz (Angeschlagen) genommen."
         },
         {
-          "name": "Birkenzweig",
-          "beschreibung": "Die Geweihte erhält +2 Punkte als Bonus auf ihre GS, um einer ihr nahestehenden bedrohten Person zu Hilfe zu eilen."
-        },
-        {
           "name": "Fürbitten des heiligen Therbûn",
           "beschreibung": "Die Segnung kann Krankheiten heilen und den Patienten genesen lassen."
         },
@@ -10769,6 +11017,34 @@
         {
           "name": "Heilkräfte der Natur",
           "beschreibung": "Das Ziel ruht 30 Minuten unter Laub oder auf Humus, während sich seine Wunden schließen. Mit dem Modifikator Neutralisieren heilt der Geode auch Gift und Krankheit (DSA: Machtvolle Heilkräfte)."
+        },
+        {
+          "name": "Klarum Purum",
+          "beschreibung": "Der Zauberspruch hebt die Wirkung eines Giftes auf."
+        },
+        {
+          "name": "Anrufung der Erdkraft",
+          "beschreibung": "Der Erkrankte fällt in heilsamen Schlaf und erwacht Stunden später ausgeruht und erholt."
+        },
+        {
+          "name": "Leidensbund",
+          "beschreibung": "Der Zauberer nimmt die Wunden eines anderen auf sich."
+        },
+        {
+          "name": "Ruhe Körper",
+          "beschreibung": "Das Ziel schläft ruhig und traumlos und erholt sich dabei deutlich besser."
+        },
+        {
+          "name": "Zauberschnurren",
+          "beschreibung": "Die Hexe schnurrt beruhigend; wen sie dabei berührt, der erholt sich besser und bekommt einen klaren Kopf."
+        },
+        {
+          "name": "Lebenstausch",
+          "beschreibung": "Die Marbopriesterin tötet ein Tier und überträgt dessen Lebenskraft durch Berührung auf ein Lebewesen."
+        },
+        {
+          "name": "Marbidenmacht",
+          "beschreibung": "Die Marbopriesterin trinkt freiwillig gespendetes Blut und heilt damit ihre eigenen Wunden."
         }
       ]
     },
@@ -10856,6 +11132,10 @@
         {
           "name": "Kirschblütenregen",
           "beschreibung": "Mit Beginn des Liedes fallen unglaubliche Mengen an Kirschblüten vom Himmel."
+        },
+        {
+          "name": "Aureolus",
+          "beschreibung": "Überzieht einen Gegenstand mit Glanz, sodass er wertvoller wirkt. Käufer können den Betrug später bemerken."
         }
       ]
     },
@@ -10941,12 +11221,8 @@
           "beschreibung": "Der Angroschpriester kann bis zu 6 Zwerge segnen."
         },
         {
-          "name": "Das schwarze Fell durch das rote Blut",
-          "beschreibung": "Die Haut des Geweihten wird fester und widerstandsfähiger und gewährt zusätzliche Panzerung."
-        },
-        {
           "name": "Eherne Kraft, Lodernder Zorn",
-          "beschreibung": "Die Kräfte von Feuer und Erz der Umgebung entladen Angroschs Zorn, z.B."
+          "beschreibung": "Die Kräfte von Feuer und Erz in der Umgebung entladen den Zorn Angroschs."
         },
         {
           "name": "Namenlose Raserei",
@@ -10958,7 +11234,7 @@
         },
         {
           "name": "Ritus der Schlachthilfe",
-          "beschreibung": "Der Geist der Geweihten, im Rondrakult Schwertseele genannt, löst sich von ihrem Körper und eilt dem Ziel entgegen, um es – gleich einer Walkürja mit Flügeln …"
+          "beschreibung": "Der Geist der Rondrageweihten verlässt ihren Körper und eilt dem Ziel in der Schlacht zu Hilfe."
         },
         {
           "name": "Ruf zum Bund wider die Mächte der Finsternis",
@@ -10975,6 +11251,22 @@
         {
           "name": "Segnung der Schlacht",
           "beschreibung": "Alle Beteiligten einer Schlacht verhalten sich rondragefällig."
+        },
+        {
+          "name": "Mungo (Kampfgeist)",
+          "beschreibung": "Stärkt den Kampfgeist des Ziels."
+        },
+        {
+          "name": "Karnifilo",
+          "beschreibung": "Versetzt das Ziel in Blutrausch. (Passend: Berserker.)"
+        },
+        {
+          "name": "Überlegener Krieger",
+          "beschreibung": "Das Ziel trifft im Nah- und Fernkampf besser."
+        },
+        {
+          "name": "Geist des Strategen",
+          "beschreibung": "Gefährten der Priesterin handeln schneller und kommen leichter in eine günstige Position."
         }
       ]
     },
@@ -11024,12 +11316,24 @@
           "beschreibung": "Von der Hand des Geweihten aus erfüllt Licht die Umgebung, egal ob es Nacht ist oder der Geweihte in einem finsteren Keller steht."
         },
         {
-          "name": "Licht des verborgenen Pfades",
-          "beschreibung": "Die Liturgie hilft dem Ingerimmgeweihten, bei einer Abzweigung in einem Höhlensystem, einer Mine oder Stollen, den richtigen Weg zu wählen."
-        },
-        {
           "name": "Weihe der ewigen Flamme",
           "beschreibung": "Die Liturgie entfacht das Feuer in der Laterne der Ingerimmgeweihten."
+        },
+        {
+          "name": "Hauch Borons",
+          "beschreibung": "Es entsteht eine Zone undurchdringlicher Dunkelheit von 10 Schritt Radius."
+        },
+        {
+          "name": "Flim Flam",
+          "beschreibung": "Eine kleine schwebende Lichtkugel in beliebiger Farbe folgt dem Zaubernden oder bleibt an ihrem Platz."
+        },
+        {
+          "name": "Nebelwand",
+          "beschreibung": "Dichter, frei formbarer Nebel verdeckt die Sicht und lässt sich vom Wind nicht vertreiben."
+        },
+        {
+          "name": "Nebelschwaden",
+          "beschreibung": "Weitläufiger Nebel, den kein Licht durchdringt. Die Geweihte selbst sieht ungehindert."
         }
       ]
     },
@@ -11091,18 +11395,6 @@
           "beschreibung": "Durch diese Liturgie werden einem Tier Furcht und Schmerz (Angeschlagen) genommen."
         },
         {
-          "name": "Zaubernahrung",
-          "beschreibung": "Der Elf erschafft ein sättigendes Elfenbrot aus dem Nichts, das seinen Hunger zu stillen vermag."
-        },
-        {
-          "name": "Borons süsse Gnade",
-          "beschreibung": "Mittels dieser Liturgie kann der Priester einer Person die Erinnerung an bestimmte Ereignisse, erlernte Fähigkeiten und ganze Wissensbereiche nehmen."
-        },
-        {
-          "name": "Rahjas Freiheit",
-          "beschreibung": "Die Zielperson kann sich mittels dieser Liturgie von einer Fessel oder Einschränkung lösen."
-        },
-        {
           "name": "Rahjas Rauschsegen",
           "beschreibung": "Die gesegneten Rauschmittel entfalten stärkere Wirkung oder sind für den Anwender weniger riskant zu konsumieren."
         },
@@ -11115,8 +11407,12 @@
           "beschreibung": "Der Geweihte kann mittels dieser Liturgie Geistesstörungen und selbst schwere Abhängigkeiten deutlich schneller und oft auch nachhaltiger behandeln."
         },
         {
-          "name": "Vertreibung des Dunkelsinns",
-          "beschreibung": "Diese Liturgie ermöglicht es dem Geweihten, Beherrschungszauber und (nicht permanente) Flüche aufzuheben, sowie temporär gesenkte geistige Eigenschaften beziehungsweise …"
+          "name": "Bann der Furcht",
+          "beschreibung": "Mit dieser Liturgie wird Furcht (auch Angeschlagen durch Furcht) sofort genommen, unabhängig von der Ursache."
+        },
+        {
+          "name": "Ängste Lindern",
+          "beschreibung": "Mit diesem Zauberspruch wird Furcht (auch Angeschlagen durch Furcht) sofort genommen, unabhängig von der Ursache."
         }
       ]
     },
@@ -11249,6 +11545,14 @@
         {
           "name": "Seelenfeuer",
           "beschreibung": "Flammen, die nur Lebewesen verbrennen und totes Material unversehrt lassen."
+        },
+        {
+          "name": "Quallenhaut",
+          "beschreibung": "Die Haut des Priesters überzieht sich mit Schleim, der an die Nesseln einer Feuerqualle erinnert."
+        },
+        {
+          "name": "Gifthaut",
+          "beschreibung": "Eine ölige Giftschicht auf der Haut der Hexe schadet allen, die sie im Handgemenge berührt."
         }
       ]
     },
@@ -11270,16 +11574,16 @@
           "beschreibung": "Der Zauberspruch betäubt den Bezauberten."
         },
         {
-          "name": "Hauch Borons",
-          "beschreibung": "Es entsteht eine Zone undurchdringlicher Dunkelheit von 10 Schritt Radius."
-        },
-        {
           "name": "Ruf in Borons Arme",
           "beschreibung": "Der Gesegnete sinkt, so er nicht bereits schläft, in einen ruhigen und erholsamen Schlaf."
         },
         {
           "name": "Schlaf des Gesegneten",
           "beschreibung": "Der Gesegnete schläft besonders erholsam und darf Punkte zu seiner nächtlichen Regeneration hinzuzählen."
+        },
+        {
+          "name": "Schlaf",
+          "beschreibung": "Der Borongeweihte lässt das Ziel einschlafen; nur Lärm oder kräftiges Rütteln weckt es."
         }
       ]
     },
@@ -11325,10 +11629,6 @@
           "beschreibung": "Die Haut des Zaubernden verhärtet sich, ohne ihre Flexibilität zu verlieren."
         },
         {
-          "name": "Quallenhaut",
-          "beschreibung": "Die Haut des Priesters überzieht sich mit Schleim, der an die Nesseln einer Feuerqualle erinnert."
-        },
-        {
           "name": "Schuppenhaut",
           "beschreibung": "Die Haut des Zauberers wird komplett mit einer echsischen Schuppenhaut überzogen, die ihm Rüstungsschutz verleiht."
         },
@@ -11346,7 +11646,7 @@
         },
         {
           "name": "Lidaris Herz",
-          "beschreibung": "Um den Körper des Gesegneten bildet sich eine fein aufstäubende und rauglitzernde Reifschicht, die sich auf allen Kleidungsteilen niederlässt und den effektiven …"
+          "beschreibung": "Eine feine Reifschicht legt sich auf Körper und Kleidung und verbessert den Schutz."
         },
         {
           "name": "Phexens Verteidigung",
@@ -11359,6 +11659,26 @@
         {
           "name": "Waliburias Wehr",
           "beschreibung": "Mittels dieser Liturgie kann der Geweihte eine elementare Manifestation zwischen sich und seine Gegner rufen."
+        },
+        {
+          "name": "Rahjas Sinnlichkeit",
+          "beschreibung": "Die Gesegnete wird für die Wirkungsdauer unverwundbar."
+        },
+        {
+          "name": "Das schwarze Fell durch das rote Blut",
+          "beschreibung": "Die Haut des Geweihten wird fester und widerstandsfähiger und gewährt zusätzliche Panzerung."
+        },
+        {
+          "name": "Eiseskälte Kämpferherz",
+          "beschreibung": "Das Ziel erträgt Schmerz und Betäubung besser und ist leicht gepanzert."
+        },
+        {
+          "name": "Bärenhaut",
+          "beschreibung": "Zäh wie ein Bär: Die Haut des Firungeweihten schützt vor Treffern und etwas vor Kälte."
+        },
+        {
+          "name": "Steinhaut",
+          "beschreibung": "Eine Schicht aus Stein überzieht die Haut des Geweihten und wirkt zusätzlich zur Rüstung."
         }
       ]
     },
@@ -11430,6 +11750,34 @@
         {
           "name": "Wasserbann",
           "beschreibung": "Eine Luftblase hält das Wasser fern und spendet Atemluft. Der Geschützte sinkt und kann nicht schwimmen. Mit Zusätzlichen Empfängern umschließt sie mehrere Personen (DSA: Machtvoller Wasserbann)."
+        },
+        {
+          "name": "Vertrauter der Flamme",
+          "beschreibung": "Während der Wirkungsdauer kann kurzer Kontakt mit Feuer dem Geweihten nichts anhaben."
+        },
+        {
+          "name": "Vertrauter des Felsens",
+          "beschreibung": "Die Liturgie bewahrt den Geweihten vor Steinschlägen und anderen Schadensquellen, die von Steinen herrühren."
+        },
+        {
+          "name": "Zuflucht",
+          "beschreibung": "Nach Wirken der Zeremonie tut sich eine sichere Zuflucht auf, sei es in Form einer schützenden Kuhle im Boden oder einer Höhle im Fels."
+        },
+        {
+          "name": "Zuflucht finden",
+          "beschreibung": "Durch diese Liturgie kann der Geweihte ohne weitere Proben eine sichere Zuflucht finden, in der er und seine Gefährten vor Wind und Wetter geschützt sind."
+        },
+        {
+          "name": "Sicherer Tritt",
+          "beschreibung": "Innerhalb eines Umkreis um den Geweihten können sich alle Wesen problemlos über Eis und Schnee bewegen."
+        },
+        {
+          "name": "Herr der Flammen",
+          "beschreibung": "Der Geweihte spürt keine Hitze mehr. Vor Feuerschaden schützt das nicht."
+        },
+        {
+          "name": "Unterwasseratmung",
+          "beschreibung": "Die Geweihte atmet Luft und Wasser gleichermaßen."
         }
       ]
     },
@@ -11461,6 +11809,14 @@
         {
           "name": "Schrifttum ferner Lande",
           "beschreibung": "Die Geweihte kann vorübergehend eine fremde oder alte Schrift lesen."
+        },
+        {
+          "name": "Entzifferung",
+          "beschreibung": "Der Geweihte kann eine Inschrift oder ein Schriftstück in einer unbekannten oder unleserlichen Sprache oder Schrift entziffern."
+        },
+        {
+          "name": "Xenographus",
+          "beschreibung": "Der Zauberer versteht jeden geschriebenen Text dem Sinn nach, auch in fremder Schrift. Wirkt nicht bei gesprochener Sprache."
         }
       ]
     },
@@ -11518,16 +11874,12 @@
           "beschreibung": "Aus den Fingern des Geweihten schießt ein Strahl schwarzer oder purpurner Flammen, der in gerader Linie sein Ziel trifft. (SW-Modifikator: Anhaltender Schaden +2 – die Flammen brennen weiter.)"
         },
         {
-          "name": "Pestodem",
-          "beschreibung": "Die Zauberin stößt eine Übelkeit erregende Wolke stinkenden Gases aus."
-        },
-        {
           "name": "Göttliche Strafe",
           "beschreibung": "Der benannte Ort oder Gegenstand wird durch göttliches Wirken geschützt."
         },
         {
           "name": "Kleiner Bannstrahl",
-          "beschreibung": ""
+          "beschreibung": "Ein Lichtstrahl, der nur Dämonen und Paktierern schadet und sein Ziel sicher trifft."
         }
       ]
     },
@@ -11575,6 +11927,10 @@
         {
           "name": "Magnetismus",
           "beschreibung": "Der Geode bewegt mit magnetischer Kraft Gegenstände aus Metall und entreißt Gegnern ihre Waffen."
+        },
+        {
+          "name": "Hexenholz",
+          "beschreibung": "Bewegt Gegenstände, die zumindest teilweise aus Holz bestehen."
         }
       ]
     },
@@ -11665,6 +12021,10 @@
         {
           "name": "Tierempathie",
           "beschreibung": "Durch diese Liturgie kann die Geweihte empathischen Kontakt zu dem Tier herstellen und dessen Gefühle erkennen."
+        },
+        {
+          "name": "Schlangenzunge",
+          "beschreibung": "Die Liturgie gestattet es dem Geweihten, mit einer Schlange (Tier) zu sprechen."
         }
       ]
     },
@@ -11714,10 +12074,6 @@
           "beschreibung": "Fällt der Zauberer während der Wirkungsdauer und erleidet Sturzschaden, gilt die Fallhöhe als um Schritt gesenkt."
         },
         {
-          "name": "Sicherer Tritt",
-          "beschreibung": "Innerhalb eines Umkreis um den Geweihten können sich alle Wesen problemlos über Eis und Schnee bewegen."
-        },
-        {
           "name": "Unbeschwerte Wanderung",
           "beschreibung": "Durch die Zeremonie kann das Ziel Stein zusätzlich tragen ."
         },
@@ -11732,6 +12088,18 @@
         {
           "name": "Sechs Leben des Mungos",
           "beschreibung": "Der Geweihte kann durch göttlichen Beistand selbst einen Fall oder Sprung aus großer Höhe überleben."
+        },
+        {
+          "name": "Weg des Fuchses",
+          "beschreibung": "Mit Hilfe dieser Liturgie kann sich der Geweihte auf jedem Pfad wie auf einer hervorragend ausgebauten Reichsstraße bewegen."
+        },
+        {
+          "name": "Birkenzweig",
+          "beschreibung": "Die Geweihte erhält +2 Punkte als Bonus auf ihre GS, um einer ihr nahestehenden bedrohten Person zu Hilfe zu eilen."
+        },
+        {
+          "name": "Fall ins Nichts",
+          "beschreibung": "Der Phexgeweihte übersteht tiefe Stürze ohne Schaden."
         }
       ]
     },
@@ -11789,19 +12157,19 @@
         },
         {
           "name": "Heptagramma",
-          "beschreibung": "Erschafft einen Bannkreis gegen eine bestimmte Wesenheit."
+          "beschreibung": "Bannt einen niederen Geist."
         },
         {
           "name": "Hexagramma",
-          "beschreibung": "Erschafft einen Bannkreis gegen eine bestimmte Wesenheit."
+          "beschreibung": "Bannt einen Elementargeist."
         },
         {
           "name": "Oktagramma",
-          "beschreibung": "Erschafft einen Bannkreis gegen eine bestimmte Wesenheit."
+          "beschreibung": "Schickt eine niedere Fee in ihre Globule zurück."
         },
         {
           "name": "Pentagramma",
-          "beschreibung": "Erschafft einen Bannkreis gegen eine bestimmte Wesenheit."
+          "beschreibung": "Bannt einen niederen Dämon."
         },
         {
           "name": "Merkmalsbann",
@@ -11817,7 +12185,7 @@
         },
         {
           "name": "Seelenbannung",
-          "beschreibung": "Die schrecklichste aller Liturgien des Namenlosen verbannt die Seele eines Menschen und schickt sie direkt zum finsteren Herrn des Priesters – selbst dann, wenn das …"
+          "beschreibung": "Opfert die Seele eines Menschen dem Namenlosen; das Opfer stirbt dabei."
         },
         {
           "name": "Zerschmetternder Bannstrahl",
@@ -11825,15 +12193,27 @@
         },
         {
           "name": "Dämonenbann",
-          "beschreibung": ""
+          "beschreibung": "Hebt einen Zauber des Merkmals Dämonisch auf."
         },
         {
           "name": "Kleiner Bannstrahl",
-          "beschreibung": ""
+          "beschreibung": "Ein Lichtstrahl gegen Dämonen und Paktierer, schwächer als der Bannstrahl."
         },
         {
           "name": "Machtvoller Exorzismus",
-          "beschreibung": ""
+          "beschreibung": "Treibt auch mächtige Dämonen und Geister aus und schickt sie in Niederhöllen oder Totenreich zurück."
+        },
+        {
+          "name": "Bannfluch des Heiligen Khalid",
+          "beschreibung": "Der Geweihte bettet mehrere Untote oder verirrte Seelen zur ewigen Ruhe."
+        },
+        {
+          "name": "Geisterfalle",
+          "beschreibung": "Bindet einen Geist an einen Gegenstand, von dem er sich nur wenige Schritt entfernen kann."
+        },
+        {
+          "name": "Kleiner Bann wider Untote",
+          "beschreibung": "Fügt einem untoten Wesen sicher treffenden Schaden zu."
         }
       ]
     },
@@ -11851,18 +12231,6 @@
       "effekt": "",
       "auspraegungen": [
         {
-          "name": "Invocatio Maior",
-          "beschreibung": "Beschwört einen Dämon entsprechender Machtstufe."
-        },
-        {
-          "name": "Invocatio Maxima",
-          "beschreibung": "Beschwört einen Dämon entsprechender Machtstufe."
-        },
-        {
-          "name": "Invocatio Minor",
-          "beschreibung": "Beschwört einen Dämon entsprechender Machtstufe."
-        },
-        {
           "name": "Ecliptifactus",
           "beschreibung": "Der Schatten des Zauberers wird durch diesen Zauberspruch belebt und kämpft für ihn."
         },
@@ -11875,28 +12243,8 @@
           "beschreibung": "Der Zauberer ruft einen mittleren Geist einer verstorbenen Person innerhalb eines Umkreis herbei."
         },
         {
-          "name": "Hilfreiche Pfote",
-          "beschreibung": "Der Zauberer wählt eine Säugetierart aus und konzentriert sich beim Zaubern auf diese."
-        },
-        {
-          "name": "Hilfreiche Schwinge",
-          "beschreibung": "Der Zauberer wählt eine Vogelart aus und konzentriert sich beim Zaubern auf diese."
-        },
-        {
-          "name": "Hilfreiche Tatze",
-          "beschreibung": "Der Zauberer wählt eine Säugetierart aus und konzentriert sich beim Zaubern auf diese."
-        },
-        {
-          "name": "Ogerbindung",
-          "beschreibung": "Mit dieser Zeremonie kann ein Tairachschamane einen Oger dauerhaft an sich binden, sodass er allen seinen Befehlen gehorcht."
-        },
-        {
           "name": "Ruf der Feenwesen",
           "beschreibung": "Ein zufällig ausgewähltes, mittleres Feenwesen aus einem Umkreis kommt zum Zauberer und ist in der Regel bereit, ihm zu Diensten zu sein."
-        },
-        {
-          "name": "Zauberpferd herbeirufen",
-          "beschreibung": "Neben dem Elfen manifestiert sich ein Zauberpferd von den Inseln im Nebel."
         },
         {
           "name": "Zauberwesen der Natur",
@@ -11907,12 +12255,20 @@
           "beschreibung": "Durch diese Liturgie ruft die Geweihte Armalion herbei."
         },
         {
-          "name": "Vertrauter der Flamme",
-          "beschreibung": "Während der Wirkungsdauer kann kurzer Kontakt mit Feuer dem Geweihten nichts anhaben."
+          "name": "Nuntiovolo",
+          "beschreibung": "Ein Rauchvogel trägt einen leichten Gegenstand oder Brief an einen fernen Ort. Er kämpft nicht."
         },
         {
-          "name": "Vertrauter des Felsens",
-          "beschreibung": "Die Liturgie bewahrt den Geweihten vor Steinschlägen und anderen Schadensquellen, die von Steinen herrühren."
+          "name": "Radau",
+          "beschreibung": "Besen oder Stab der Hexe greifen selbstständig einen Gegner an."
+        },
+        {
+          "name": "Geisterruf",
+          "beschreibung": "Ruft den niederen Geist eines in der Nähe Verstorbenen herbei."
+        },
+        {
+          "name": "Rat der Ahnen",
+          "beschreibung": "Der Schamane ruft einen niederen Geist, der ihm zu Diensten ist."
         }
       ]
     },
@@ -11952,6 +12308,10 @@
         {
           "name": "Khablas makelloser Leib",
           "beschreibung": "Die Liturgie bewirkt die Beseitigung von Schönheitsmakeln."
+        },
+        {
+          "name": "Sinesigil",
+          "beschreibung": "Verbirgt Tätowierungen und Bemalungen an einem Körperteil, auch Gildensiegel."
         }
       ]
     },
@@ -11989,8 +12349,16 @@
           "beschreibung": "Das Ziel wird Festgehalten und erleidet am Ende jeder Kampfrunde Schaden."
         },
         {
-          "name": "Levthans Fesseln",
-          "beschreibung": "Die Rahjageweihte lenkt Interesse und Leidenschaft der Zielperson auf ein einziges Ziel."
+          "name": "Invinculo",
+          "beschreibung": "Der Invinculo erschafft Dornenranken, die sich um das Ziel winden, ihm Schaden zufügen und es Festhalten."
+        },
+        {
+          "name": "Firuns Zorn",
+          "beschreibung": "Das Ziel der Liturgie wird mit einem Reifpanzer überzogen, der seine Bewegungen behindert und Kälteschaden verursacht."
+        },
+        {
+          "name": "Sumpfstrudel",
+          "beschreibung": "Der Boden wird zum Sumpf und hält alle darin bis zur Brust fest. (SW-Modifikator: Flächeneffekt.)"
         }
       ]
     },
@@ -12018,10 +12386,6 @@
         {
           "name": "Lust erzeugen",
           "beschreibung": "Der Geweihte erzeugt bei einem Kulturschaffenden Lustgefühle, die Verwirrung verursachen."
-        },
-        {
-          "name": "Mit Dummheit schlagen",
-          "beschreibung": "Die Klugheit des Ziels sinkt um."
         },
         {
           "name": "Namenlose Zweifel",
@@ -12061,6 +12425,10 @@
         {
           "name": "Riesengestalt",
           "beschreibung": "Der Zauberer wird fast doppelt so groß wie bisher."
+        },
+        {
+          "name": "Macht des Levthan",
+          "beschreibung": "Der Levthangeweihte wird riesig und widderartig, stärker und schneller."
         }
       ]
     },
@@ -12100,6 +12468,10 @@
         {
           "name": "Grosser Weihesegen der Waffe",
           "beschreibung": "Durch diese Liturgie werden alle Waffen des Heeres (eine pro Kämpfer) einfach geweiht."
+        },
+        {
+          "name": "Waffenfluch",
+          "beschreibung": "Der Waffenfluch bewirkt, dass die gesegnete Waffe schreckliche Wunden verursacht."
         }
       ]
     },
@@ -12136,16 +12508,8 @@
       "effekt": "",
       "auspraegungen": [
         {
-          "name": "Aufnahme (Initiation)",
-          "beschreibung": "Der Seele des Betroffenen eröffnet sich die Möglichkeit, in ein Paradies der Götter einzukehren."
-        },
-        {
           "name": "Selbstopferung",
           "beschreibung": "Die Schamanin kann Lebenspunkte auf jemanden übertragen, der im Sterben liegt und an seiner Stelle den Tod finden."
-        },
-        {
-          "name": "Initiation",
-          "beschreibung": "Der Initiat wird in die Gemeinschaft der Zwölfgöttergläubigen aufgenommen, gilt nun als eigenständiges Mitglied der Gemeinschaft, und damit in einigen Regionen auch als …"
         },
         {
           "name": "Tsas heiliges Lebensgeschenk",
@@ -12172,10 +12536,6 @@
         {
           "name": "Immortalis Lebenszeit",
           "beschreibung": "Während der Wirkungsdauer wird die Alterung des Zauberers ausgesetzt."
-        },
-        {
-          "name": "Infinitum Immerdar",
-          "beschreibung": "Mithilfe des INFINITUM IMMERDAR kann ein Zauberer sich darauf vorbereiten, ein dauerhaft wirkendes Artefakt herzustellen."
         },
         {
           "name": "Jugendlichkeit",
@@ -12221,20 +12581,16 @@
       "effekt": "",
       "auspraegungen": [
         {
-          "name": "Elfenstimme",
-          "beschreibung": "Das Ziel vernimmt in seinem Geist vom Zauberer gewählte akustische Signale, beispielsweise gesprochene Worte oder eine Melodie."
-        },
-        {
           "name": "Gespräch mit den Toten",
           "beschreibung": "Der Borongeweihte kann sich in einer Zeremonie auf einen ihm bekannten Verstorbenen einstimmen."
         },
         {
-          "name": "Schlangenzunge",
-          "beschreibung": "Die Liturgie gestattet es dem Geweihten, mit einer Schlange (Tier) zu sprechen."
+          "name": "Nemekaths Zwiesprache",
+          "beschreibung": "Die Seele des Geweihten verlässt den Körper, um mit den Toten zu sprechen."
         },
         {
-          "name": "Nemekaths Zwiesprache",
-          "beschreibung": "Die Seele des Geweihten verlässt, ähnlich wie beim Zauber KÖRPERLOSE REISE (Liber Cantiones S."
+          "name": "Geistersprache",
+          "beschreibung": "Der Geist des Schamanen reist in ein Totenreich, um dort mit einer Seele zu sprechen."
         }
       ]
     },
@@ -12264,7 +12620,7 @@
         },
         {
           "name": "Ogerruf",
-          "beschreibung": "Ruft ein bestimmtes Tier herbei, das dem Wirker dient."
+          "beschreibung": "Ruft einen Oger aus einigen Meilen Umkreis, der einfache Befehle befolgt, etwa Wache halten oder kämpfen."
         },
         {
           "name": "Chimaeroform",
@@ -12317,6 +12673,22 @@
         {
           "name": "Meister der Elemente",
           "beschreibung": "Ein Elementarer Meister des gewünschten Elements erscheint."
+        },
+        {
+          "name": "Invocatio Minor",
+          "beschreibung": "Beschwört einen niederen Dämon."
+        },
+        {
+          "name": "Invocatio Maior",
+          "beschreibung": "Beschwört einen gehörnten Dämon mit bis zu 5 Hörnern."
+        },
+        {
+          "name": "Invocatio Maxima",
+          "beschreibung": "Beschwört einen gehörnten Dämon mit mehr als 5 Hörnern."
+        },
+        {
+          "name": "Ogerbindung",
+          "beschreibung": "Mit dieser Zeremonie kann ein Tairachschamane einen Oger dauerhaft an sich binden, sodass er allen seinen Befehlen gehorcht."
         }
       ]
     },
@@ -12333,22 +12705,6 @@
       "custom": false,
       "auspraegungen": [
         {
-          "name": "Friedfertigkeit",
-          "beschreibung": "Innerhalb eines Umkreis um einen von der Tsageweihten bestimmten Punkt ist es kaum noch möglich, Handlungen durchzuführen, die anderen Lebewesen zum Schaden gereichen."
-        },
-        {
-          "name": "Friedvolle Aura",
-          "beschreibung": "Um den Geweihten anzugreifen, ist eine Probe auf Willenskraft (Bedrohungen standhalten) des Gegners notwendig, bei der er mehr erzielen muss als die der Friedvollen Aura."
-        },
-        {
-          "name": "Göttliches Zeichen",
-          "beschreibung": "Es erscheint ein kleines, göttliches Zeichen, das dem Wesen der Gottheit der Geweihten und der aktuellen Situation entspricht."
-        },
-        {
-          "name": "Kleiner Schutzsegen",
-          "beschreibung": "Der Schutzsegen kann einige als unheilig geltende Wesen fernhalten."
-        },
-        {
           "name": "Schutz der Hornissenkönigin",
           "beschreibung": "Die Priesterin kann bis zu Verbündete bestimmen, auf die der von ihr erlittene Schaden zu Beginn jeder Kampfrunde bis zu einem Maximum von Schaden zu gleichen Teilen übertragen wird."
         },
@@ -12357,64 +12713,8 @@
           "beschreibung": "Der Geweihte kann einen Kämpfer, der eine wehr- oder schutzlose Person angreift oder angreifen will, herausfordern."
         },
         {
-          "name": "Schutzsegen",
-          "beschreibung": "Der markierte Bereich wirkt für eine bestimmte Art unheiliger Wesen, z.B."
-        },
-        {
           "name": "Seelenbannung",
-          "beschreibung": "Durch diese finstere Zeremonie ist es einem Geweihten möglich, die Seele eines Kulturschaffenden dem Namenlosen zu opfern."
-        },
-        {
-          "name": "Segnung des Heims",
-          "beschreibung": "Jedes denkende Wesen, das den Wirkungsbereich betritt, wird sich unbewusst an die Gesetze der Gastfreundschaft und des Anstandes halten."
-        },
-        {
-          "name": "Tabu-Zone",
-          "beschreibung": "Der Schamane kann ein Gebiet zur Tabuzone erklären."
-        },
-        {
-          "name": "Travias Wachgänse",
-          "beschreibung": "Der Geweihte segnet das Herdfeuer eines Gebäudes oder Lagers."
-        },
-        {
-          "name": "Waffenfluch (umgekehrt)",
-          "beschreibung": "Der Geweihte kann eine beliebige Waffe mit einem Waffenfluch belegen."
-        },
-        {
-          "name": "Zuflucht",
-          "beschreibung": "Nach Wirken der Zeremonie tut sich eine sichere Zuflucht auf, sei es in Form einer schützenden Kuhle im Boden oder einer Höhle im Fels."
-        },
-        {
-          "name": "Ächtung (Exkommunikation)",
-          "beschreibung": "Die betroffene Person wird aus dem Kreis der Initiaten des Pantheons ausgestoßen und erhält den Makel des Frevlers (siehe Aventurisches Götterwirken bzw."
-        },
-        {
-          "name": "Aura des Regenbogens",
-          "beschreibung": "Die Liturgie erschafft um die Tsageweihte eine Zone der Friedfertigkeit."
-        },
-        {
-          "name": "Exkommunikation",
-          "beschreibung": "Durch diese Liturgie wird eine Person aus der Zwölfgöttlichen Gemeinschaft ausgeschlossen."
-        },
-        {
-          "name": "Flagge des Regenbogens",
-          "beschreibung": "Wer im Wirkungsbereich weiter angreifen oder kämpfen will, muss eine Willenskraftprobe bestehen."
-        },
-        {
-          "name": "Travias Gebet der sicheren Zuflucht",
-          "beschreibung": "Im Wirkungsbereich entsteht eine orange leuchtende Schutzkuppel, die vor Umweltbedingungen und dämonischen Einflüssen schützt."
-        },
-        {
-          "name": "Wachsamkeit der Gänse",
-          "beschreibung": "Sollte sich ein Wesen, von dem eine Gefahr für die Geweihte ausgeht, auf +5 Schritt der Zone nähern, wird sie von einem lauten Gänseschnattern geweckt."
-        },
-        {
-          "name": "Zuflucht finden",
-          "beschreibung": "Durch diese Liturgie kann der Geweihte ohne weitere Proben eine sichere Zuflucht finden, in der er und seine Gefährten vor Wind und Wetter geschützt sind."
-        },
-        {
-          "name": "Wundersame Blütenpracht",
-          "beschreibung": "Mit Beginn des Liedes wachsen bunte Frühlingsblumen innerhalb eines Radius von Schritt, genau dort, wohin das regenbogenfarbene Licht des Prismas fällt."
+          "beschreibung": "Opfert die Seele eines Menschen dem Namenlosen; das Opfer stirbt dabei."
         }
       ]
     },
@@ -12452,7 +12752,7 @@
         },
         {
           "name": "Glückssegen",
-          "beschreibung": "Der Gesegnete darf eine Probe wiederholen und das günstigere Ergebnis wählen, ganz so, als hätte er den Vorteil Glück (Wege der ­Helden, S."
+          "beschreibung": "Der Gesegnete darf eine Probe wiederholen und das bessere Ergebnis nehmen."
         },
         {
           "name": "Grabsegen",
@@ -12500,7 +12800,7 @@
         },
         {
           "name": "Rahjas Fest der Freude",
-          "beschreibung": "Ein durch diese Liturgie gesegnetes Fest bewirkt, dass es in den Augen der Teilnehmer als besonders gelungen gilt: Speisen und Trunk schmecken hervorragend, Musik und …"
+          "beschreibung": "Das gesegnete Fest gilt allen als besonders gelungen: Speisen, Trunk und Musik sind hervorragend."
         },
         {
           "name": "Tsas wundersame Fruchtbarkeit",
@@ -12524,7 +12824,7 @@
         },
         {
           "name": "Eidsegen",
-          "beschreibung": "DSA-Liturgie, abgebildet über die Macht Segen."
+          "beschreibung": "Wer freiwillig einen Eid ablegt, fühlt sich ein Jahr lang daran gebunden."
         },
         {
           "name": "Gesegneter Fang",
@@ -12536,7 +12836,7 @@
         },
         {
           "name": "Grosser Speisesegen",
-          "beschreibung": "Durch diese Liturgie werden Nahrung und Getränke auf dem Tisch von allen Krankheiten, Giften, Schmutz etc."
+          "beschreibung": "Reinigt Speisen und Getränke auf dem Tisch von Krankheiten, Giften und Schmutz."
         },
         {
           "name": "Kälbchensegen",
@@ -12556,7 +12856,7 @@
         },
         {
           "name": "Reisesegen",
-          "beschreibung": "Der Gesegnete wird überall freundlich aufgenommen, findet gute Lagerplätze, kann seine Ausrüstung besser in Stand halten und besser orientieren, solange er sich an …"
+          "beschreibung": "Der Gesegnete findet sich auf Reisen in der Natur besser zurecht."
         },
         {
           "name": "Schutz des Geleges",
@@ -12588,15 +12888,35 @@
         },
         {
           "name": "Indoktrination",
-          "beschreibung": "Diese Liturgie ermöglicht es einer Geweihten, die zuvor theoretisch vermittelte Liturgie mit göttlicher Kraft und Hilfe als regeltechnische Liturgie zu erlernen und …"
+          "beschreibung": "Hilft einer Geweihten, eine zuvor gelernte Liturgie mit göttlicher Kraft zu verinnerlichen."
         },
         {
           "name": "Ordination",
-          "beschreibung": "Durch diese Liturgie wird die Seele des Novizen geprüft, und er wird, so er in den Augen seiner Gottheit Gnade findet, als Geweihter angenommen und kann fortan mittels …"
+          "beschreibung": "Prüft die Seele des Novizen und nimmt ihn, wenn die Gottheit zustimmt, als Geweihten auf."
         },
         {
           "name": "Sterne funkeln immerfort",
           "beschreibung": "Die Liturgie verhilft dem Phexgeweihten zu einer ungetrübten Sicht auf den Sternenhimmel."
+        },
+        {
+          "name": "Aufnahme (Initiation)",
+          "beschreibung": "Nimmt das Ziel in die Glaubensgemeinschaft auf und öffnet seiner Seele den Weg in die Paradiese der Götter."
+        },
+        {
+          "name": "Getreidewachstum",
+          "beschreibung": "Ein Sack gesegnetes Saatgetreide bringt höheren Ertrag."
+        },
+        {
+          "name": "Nahrungsreinigung",
+          "beschreibung": "Befreit Speisen und Getränke für bis zu 6 Personen von Gift, Krankheit und Schmutz. Verfaultes bleibt verfault."
+        },
+        {
+          "name": "Pflanzenkraft",
+          "beschreibung": "Karmale Kraft hält gepflückte Heil- und Nutzpflanzen länger frisch."
+        },
+        {
+          "name": "Sättigung",
+          "beschreibung": "Schon eine kleine Portion des gesegneten Essens macht satt."
         }
       ]
     },
@@ -12630,7 +12950,7 @@
         },
         {
           "name": "Herbeirufung Tairachs Diener (Nebelkrähen)",
-          "beschreibung": "Ruft eine Schar von Dienern des Namenlosen herbei."
+          "beschreibung": "Ruft Nebelkrähen aus dem Nichts, die dem Tairachschamanen vollständig gehorchen."
         },
         {
           "name": "Affenruf",
@@ -12658,7 +12978,7 @@
         },
         {
           "name": "Greifenruf",
-          "beschreibung": "Ruft ein bestimmtes Tier herbei, das dem Wirker dient."
+          "beschreibung": "Ruft einen Greifen, der den Geweihten durch die Lüfte trägt oder an seiner Seite kämpft."
         },
         {
           "name": "Jaguarruf",
@@ -12721,14 +13041,6 @@
           "beschreibung": "Mit dieser Liturgie kann der Schamane Streifenhaie herbeirufen."
         },
         {
-          "name": "Nebelkrähenschwarm",
-          "beschreibung": "Der Schamane verwandelt sich auf der Stelle in einen Schwarm Nebelkrähen."
-        },
-        {
-          "name": "Rattenschwarm",
-          "beschreibung": "Der Geweihte des Namenlosen verwandelt sich auf der Stelle in einen Schwarm Ratten."
-        },
-        {
           "name": "Reptilea",
           "beschreibung": "Alle innerhalb im Umkreisbefindlichen Reptilien und Amphibien der Größenkategorie winzig werden vom Zauberer angezogen und bewegen sich in seine Richtung."
         },
@@ -12747,6 +13059,34 @@
         {
           "name": "Ruf der Gefährten",
           "beschreibung": "Durch diese Liturgie ruft der Geweihte ein ihm freundlich gesinntes Meerestier zu sich."
+        },
+        {
+          "name": "Hilfreiche Pfote",
+          "beschreibung": "Der Zauberer wählt eine Säugetierart aus und konzentriert sich beim Zaubern auf diese."
+        },
+        {
+          "name": "Hilfreiche Schwinge",
+          "beschreibung": "Der Zauberer wählt eine Vogelart aus und konzentriert sich beim Zaubern auf diese."
+        },
+        {
+          "name": "Hilfreiche Tatze",
+          "beschreibung": "Der Zauberer wählt eine Säugetierart aus und konzentriert sich beim Zaubern auf diese."
+        },
+        {
+          "name": "Garafans gleissende Schwingen",
+          "beschreibung": "Diese Liturgie ermöglicht es dem Geweihten, einen Greifen herbeizurufen."
+        },
+        {
+          "name": "Arachnea",
+          "beschreibung": "Lockt winzige Insekten, Käfer und Spinnen aus einer Meile Umkreis an. Sie bleiben bei der Hexe, kämpfen aber nicht für sie."
+        },
+        {
+          "name": "Avilea",
+          "beschreibung": "Lockt winzige Vögel aus einer Meile Umkreis an. Sie bleiben beim Zauberer, kämpfen aber nicht für ihn."
+        },
+        {
+          "name": "Hornissenruf",
+          "beschreibung": "Beschwört Schwärme magischer Hornissen, die für die Hexe kämpfen."
         }
       ]
     },
@@ -12811,6 +13151,14 @@
         {
           "name": "Phexens Meisterschlüssel",
           "beschreibung": "Diese Liturgie ruft den Mondsilberschlüssel herbei, einen göttlichen Talisman der Phexkirche."
+        },
+        {
+          "name": "Rahjas Freiheit",
+          "beschreibung": "Die Zielperson kann sich mittels dieser Liturgie von einer Fessel oder Einschränkung lösen."
+        },
+        {
+          "name": "Entfesselung",
+          "beschreibung": "Löst Fesseln, öffnet Fallen und befreit das Ziel sogar aus Treibsand."
         }
       ]
     },
@@ -12870,6 +13218,14 @@
         {
           "name": "Angroschs Opfergabe",
           "beschreibung": "Durch diese Liturgie verschmilzt der Gegenstand mit dem Felsen."
+        },
+        {
+          "name": "Blutiges Siegel",
+          "beschreibung": "Versiegelt ein Buch. Wer es unbefugt berührt, dem schneidet das Siegel schmerzhaft in die Hand, jedes Mal schlimmer."
+        },
+        {
+          "name": "Staub und Schimmel",
+          "beschreibung": "Ein Gegenstand wird porös und schimmlig oder zerfällt zu Staub, vom Stuhl bis zum Burgtor. (Nur schaden.)"
         }
       ]
     },
@@ -12888,463 +13244,471 @@
       "auspraegungen": [
         {
           "name": "Accuratum",
-          "beschreibung": ""
+          "beschreibung": "Ändert Schnitt und Farbe eines Satzes Kleidung und flickt Risse. Material und Menge bleiben gleich."
         },
         {
           "name": "Sapefacta",
-          "beschreibung": ""
+          "beschreibung": "Reinigt Lebewesen und ihre Kleidung rund um den Zauberer von Schmutz."
         },
         {
           "name": "Bartwuchs",
-          "beschreibung": ""
+          "beschreibung": "Der Bart wächst augenblicklich auf bis zu 1 Schritt Länge."
         },
         {
           "name": "Beruhigung",
-          "beschreibung": ""
+          "beschreibung": "Ein festgehaltener, schreiender Patient wird kurz still. Seine Angst bleibt."
         },
         {
           "name": "Blütenduft",
-          "beschreibung": ""
+          "beschreibung": "Im weiten Umkreis duftet es nach Blüten und Waldesgrün."
         },
         {
           "name": "Abkühlung",
-          "beschreibung": ""
+          "beschreibung": "Kühlt einen Becher Flüssigkeit um bis zu 10 Grad ab."
         },
         {
           "name": "Astralmanifestation",
-          "beschreibung": ""
+          "beschreibung": "Kleine Blitze zwischen den Fingern weisen den Zauberer als solchen aus."
         },
         {
           "name": "Bauchreden",
-          "beschreibung": ""
+          "beschreibung": "Ein Wort oder leises Geräusch erklingt bis zu 8 Schritt entfernt."
         },
         {
           "name": "Elementarling",
-          "beschreibung": ""
+          "beschreibung": "Ein handgroßes Wesen aus einem Element begleitet den Magier und wirkt eindrucksvoll, tut aber nichts."
         },
         {
           "name": "Dämonling",
-          "beschreibung": ""
+          "beschreibung": "Ein kleiner Gargyl erscheint neben dem Magier und wirkt unheimlich, tut aber nichts."
         },
         {
           "name": "Buchschließer",
-          "beschreibung": ""
+          "beschreibung": "Klappt beliebig viele Bücher in der Nähe zu."
         },
         {
           "name": "Elfenhaar",
-          "beschreibung": ""
+          "beschreibung": "Zerzaustes Haar liegt wieder glatt und wirkt wie vom Wind umspielt."
         },
         {
           "name": "Feenfüße",
-          "beschreibung": ""
+          "beschreibung": "Einem leichten Gegenstand wachsen kurze Beine, auf denen er umherläuft."
         },
         {
           "name": "Feenzauber",
-          "beschreibung": ""
+          "beschreibung": "Ein Glimmen wie Feenstaub umgibt den Magier."
         },
         {
           "name": "Feuerspiel",
-          "beschreibung": ""
+          "beschreibung": "Harmlose Flämmchen kreisen um den Zauberer und verlöschen bei Berührung."
         },
         {
           "name": "Gelöscht",
-          "beschreibung": ""
+          "beschreibung": "Lässt frisch selbst Geschriebenes von einer Seite verschwinden."
         },
         {
           "name": "Flammenhaar",
-          "beschreibung": ""
+          "beschreibung": "Das Haar steht in Flammen, die weder heiß sind noch etwas entzünden."
         },
         {
           "name": "Feuerfinger",
-          "beschreibung": ""
+          "beschreibung": "Über einem Finger brennt eine kleine Flamme. Vor ihrer Hitze schützt der Trick nicht."
         },
         {
           "name": "Geistergeräusche",
-          "beschreibung": ""
+          "beschreibung": "Wispern, leise Stimmen und Stöhnen erklingen rund um den Magier."
         },
         {
           "name": "Geräuschhexerei",
-          "beschreibung": ""
+          "beschreibung": "Ein Lachen, Rülpsen oder Furzen ist zu hören."
         },
         {
           "name": "Glücksgriff",
-          "beschreibung": ""
+          "beschreibung": "Greift aus Kartenstapel oder Beutel gezielt das gewünschte Stück heraus."
         },
         {
           "name": "Geräuschschutz",
-          "beschreibung": ""
+          "beschreibung": "Der Zauberer hört nichts mehr, bis er den Trick beendet."
         },
         {
           "name": "Handwärmer",
-          "beschreibung": ""
+          "beschreibung": "Ein faustgroßer Gegenstand behält in der Hand einige Minuten lang seine Temperatur."
         },
         {
           "name": "Grußworte",
-          "beschreibung": ""
+          "beschreibung": "Übermittelt jemandem in Gedanken einige Grußworte."
         },
         {
           "name": "Haarpracht",
-          "beschreibung": ""
+          "beschreibung": "Bestimmt Farbe und Länge des Haupthaars nach Belieben."
         },
         {
           "name": "Hautbild",
-          "beschreibung": ""
+          "beschreibung": "Selbst erdachte Bilder erscheinen auf der Haut und bewegen sich auf Wunsch."
         },
         {
           "name": "Hexenblick",
-          "beschreibung": ""
+          "beschreibung": "Die Augen einer anderen Hexe leuchten für die Wirkerin kurz purpurn auf."
         },
         {
           "name": "Hintergrundmusik",
-          "beschreibung": ""
+          "beschreibung": "Zum Ort passende Musik erklingt rund um den Zauberer."
         },
         {
           "name": "Duft",
-          "beschreibung": ""
+          "beschreibung": "Der Zauberer riecht einige Minuten lang nach Parfüm."
         },
         {
           "name": "Hundekeks",
-          "beschreibung": ""
+          "beschreibung": "Ein Keks erscheint, der jedem befreundeten Tier schmeckt."
         },
         {
           "name": "Insektenbann",
-          "beschreibung": ""
+          "beschreibung": "Fliegen, Mücken und ähnliche Plagegeister lassen den Zauberer in Ruhe."
         },
         {
           "name": "Kleingeld",
-          "beschreibung": ""
+          "beschreibung": "Eine Münze wandert aus dem geschlossenen Geldbeutel in die Hand einer Person."
         },
         {
           "name": "Jagdtrommel",
-          "beschreibung": ""
+          "beschreibung": "Jagdtrommeln erklingen und folgen dem Animisten."
         },
         {
           "name": "Kehrbesen",
-          "beschreibung": ""
+          "beschreibung": "Ein Besen fegt selbstständig den Boden."
         },
         {
           "name": "Keimling",
-          "beschreibung": ""
+          "beschreibung": "Aus einem Samen wächst ein winziges Männchen, das wackelig umherläuft."
         },
         {
           "name": "Kneifen",
-          "beschreibung": ""
+          "beschreibung": "Kneift jemanden aus der Ferne, neckend und ohne Schaden."
         },
         {
           "name": "Kreide",
-          "beschreibung": ""
+          "beschreibung": "Lässt Kreideschrift auf einer Tafel erscheinen."
         },
         {
           "name": "Körperpflege",
-          "beschreibung": ""
+          "beschreibung": "Beseitigt durch Berührung Hautunreinheiten, Rötungen und kleine Kratzer."
         },
         {
           "name": "Kriegsbemalung",
-          "beschreibung": ""
+          "beschreibung": "Leuchtende Zauberzeichen erscheinen auf dem Körper, ohne Licht zu spenden."
         },
         {
           "name": "Leselampe",
-          "beschreibung": ""
+          "beschreibung": "Der Zeigefinger leuchtet gerade hell genug zum Lesen."
         },
         {
           "name": "Leuchtblume",
-          "beschreibung": ""
+          "beschreibung": "Eine berührte Blume leuchtet schwach, bis sie gepflückt oder beschädigt wird."
         },
         {
           "name": "Nagellack",
-          "beschreibung": ""
+          "beschreibung": "Lackiert beliebig viele Nägel in beliebiger Farbe."
         },
         {
           "name": "Luftstoß",
-          "beschreibung": ""
+          "beschreibung": "Ein Lufthauch bläst Kerzen in der Nähe aus."
         },
         {
           "name": "Lockruf",
-          "beschreibung": ""
+          "beschreibung": "Ein kleines Tier kommt neugierig näher."
         },
         {
           "name": "Patron-Illusion",
-          "beschreibung": ""
+          "beschreibung": "Ein geisterhaftes Abbild des Patrons erscheint über dem Kopf."
         },
         {
           "name": "Ordentlich",
-          "beschreibung": ""
+          "beschreibung": "Die Kleidung einer Person sitzt tadellos."
         },
         {
           "name": "Platscher",
-          "beschreibung": ""
+          "beschreibung": "Ein Händeklatschen verspritzt genug Wasser, um jemanden nass zu machen oder eine Pflanze zu gießen."
         },
         {
           "name": "Pflanzenempathie",
-          "beschreibung": ""
+          "beschreibung": "Eine Berührung verrät, wie gesund eine Pflanze ist und was ihr fehlt."
         },
         {
           "name": "Regenschirm",
-          "beschreibung": ""
+          "beschreibung": "Ein unsichtbarer Schirm hält Regen und Schnee von Körper und Kleidung ab."
         },
         {
           "name": "Regenbogenaugen",
-          "beschreibung": ""
+          "beschreibung": "Ändert für einige Minuten die Augenfarbe, auch in unnatürliche Farben."
         },
         {
           "name": "Rohrstock",
-          "beschreibung": ""
+          "beschreibung": "Jemand bekommt einen harmlosen Schlag auf die Finger."
         },
         {
           "name": "Schattenspiel",
-          "beschreibung": ""
+          "beschreibung": "Ein Schatten hüllt den Magier oder eine Stelle ein, ohne die Sicht zu behindern."
         },
         {
           "name": "Rührlöffel",
-          "beschreibung": ""
+          "beschreibung": "Ein Löffel rührt selbstständig in Tasse oder Kessel."
         },
         {
           "name": "Sandfigur",
-          "beschreibung": ""
+          "beschreibung": "Eine Handvoll Sand formt eine kleine Figur, die Kunststücke vorführt."
         },
         {
           "name": "Schnipsen",
-          "beschreibung": ""
+          "beschreibung": "Ein kleiner Stoß fegt aus der Ferne eine Münze vom Tisch."
         },
         {
           "name": "Schlangenhände",
-          "beschreibung": ""
+          "beschreibung": "Hände und Finger werden so biegsam, dass sie durch enge Öffnungen passen."
         },
         {
           "name": "Schmutzabweisend",
-          "beschreibung": ""
+          "beschreibung": "An Haut und Haar des Elfen bleibt kein Schmutz haften."
         },
         {
           "name": "Schönschrift",
-          "beschreibung": ""
+          "beschreibung": "Macht aus der eigenen krakeligen Schrift auf einer Seite eine gut lesbare."
         },
         {
           "name": "Schulgong",
-          "beschreibung": ""
+          "beschreibung": "Nach einer festgelegten Zeit bis 2 Stunden ertönt ein Gong."
         },
         {
           "name": "Schminken",
-          "beschreibung": ""
+          "beschreibung": "Schminke trägt sich von selbst auf."
         },
         {
           "name": "Selbstarchivierung",
-          "beschreibung": ""
+          "beschreibung": "Ein selbst entliehenes Buch fliegt zurück an seinen Platz im Regal."
         },
         {
           "name": "Signatur",
-          "beschreibung": ""
+          "beschreibung": "Eine Glyphe erscheint dauerhaft auf einem Gegenstand, lässt sich aber abwischen."
         },
         {
           "name": "Tiertrick",
-          "beschreibung": ""
+          "beschreibung": "Zaubert ein winziges, harmloses Tier aus dem Hut, das bald wieder verschwindet."
         },
         {
           "name": "Tafelschwamm",
-          "beschreibung": ""
+          "beschreibung": "Wischt Kreideschrift ganz oder teilweise von einer Tafel."
         },
         {
           "name": "Stabhalter",
-          "beschreibung": ""
+          "beschreibung": "Der Magierstab bleibt frei stehen, bis ihn ein Lebewesen berührt."
         },
         {
           "name": "Steinempathie",
-          "beschreibung": ""
+          "beschreibung": "Eine Berührung verrät, was ein Stein erlebt hat."
         },
         {
           "name": "Tentakelgriff",
-          "beschreibung": ""
+          "beschreibung": "Ein Tentakel schnellt aus der Hand und holt einen kleinen, leichten Gegenstand heran."
         },
         {
           "name": "Tätowierung",
-          "beschreibung": ""
+          "beschreibung": "Eine kleine, einfache Tätowierung erscheint auf dem Körper des Ziels."
         },
         {
           "name": "Tierpflege",
-          "beschreibung": ""
+          "beschreibung": "Bürsten und Lappen putzen selbstständig ein befreundetes Tier."
         },
         {
           "name": "Totenmaske",
-          "beschreibung": ""
+          "beschreibung": "Das Gesicht erscheint hinter einer Totenmaske."
         },
         {
           "name": "Trocken",
-          "beschreibung": ""
+          "beschreibung": "Hält Körper und Kleidung einige Minuten lang trocken. Bereits Nasses trocknet nicht."
         },
         {
           "name": "Türklinkenbetätiger",
-          "beschreibung": ""
+          "beschreibung": "Öffnet oder schließt eine unverschlossene Tür aus der Ferne."
         },
         {
           "name": "Verbundenheitsgefühl",
-          "beschreibung": ""
+          "beschreibung": "Eine Berührung verrät die Gefühle eines Magiers der eigenen Akademie."
         },
         {
           "name": "Türklopfer",
-          "beschreibung": ""
+          "beschreibung": "Beim Anklopfen ertönt ein gewähltes Geräusch oder eine kurze Melodie."
         },
         {
           "name": "Verneigung",
-          "beschreibung": ""
+          "beschreibung": "Willensschwache Personen in der Nähe verneigen sich."
         },
         {
           "name": "Wechselschein",
-          "beschreibung": ""
+          "beschreibung": "Ein Wechselschein wandert aus der geschlossenen Tasche in die Hand einer Person."
         },
         {
           "name": "Waffensäuberung",
-          "beschreibung": ""
+          "beschreibung": "Reinigt eine berührte Waffe von Blut, Flugrost und Schmutz."
         },
         {
           "name": "Übergangen",
-          "beschreibung": ""
+          "beschreibung": "Ein Scherz aus Honingen: Das Ziel wird für kurze Zeit gern übersehen."
         },
         {
           "name": "Wasserhöhe",
-          "beschreibung": ""
+          "beschreibung": "Der Zauberer weiß, ob ein Gewässer tiefer ist, als er groß ist."
         },
         {
           "name": "Wohlgeruch",
-          "beschreibung": ""
+          "beschreibung": "Der Elf duftet nach einer Blume seiner Wahl und überdeckt schlechten Geruch."
         },
         {
           "name": "Würze",
-          "beschreibung": ""
+          "beschreibung": "Würzt eine einfache Speise, auch ohne Gewürze."
         },
         {
           "name": "Zauberfeder",
-          "beschreibung": ""
+          "beschreibung": "Ein Federkiel schreibt wortgetreu mit, was der Zauberer sagt."
         },
         {
           "name": "Blick in den Limbus",
-          "beschreibung": ""
+          "beschreibung": "Ein bullaugengroßes Fenster zeigt die graue Masse des Limbus."
         },
         {
           "name": "Aranische Rasur",
-          "beschreibung": ""
+          "beschreibung": "Entfernt Körperhaare, wo der Zauberer es wünscht."
         },
         {
           "name": "Beeren & Nüsse",
-          "beschreibung": ""
+          "beschreibung": "Ein kleines Tier bringt dem Druiden eine Nuss oder ein paar Beeren."
         },
         {
           "name": "Eiskalter Blick",
-          "beschreibung": ""
+          "beschreibung": "Der Blick des Zauberers wirkt gefährlich und überlegen; die Person meidet ihn."
         },
         {
           "name": "Auffälliger Stil",
-          "beschreibung": ""
+          "beschreibung": "Anmutige, selbstbewusste Bewegungen ziehen alle Blicke auf den Zauberer."
         },
         {
           "name": "Einfache Telekinese",
-          "beschreibung": ""
+          "beschreibung": "Bewegt einen sehr leichten Gegenstand einige Schritt weit, ohne Schaden anzurichten."
         },
         {
           "name": "Astrales Leuchten",
-          "beschreibung": ""
+          "beschreibung": "Ein bereits magisch analysierter Gegenstand schimmert für alle sichtbar rot."
         },
         {
           "name": "Aura der Eitelkeit",
-          "beschreibung": ""
+          "beschreibung": "Jeder erkennt auf den ersten Blick, dass er einen Zauberer vor sich hat."
         },
         {
           "name": "Ehrfürchtiges Verhalten",
-          "beschreibung": ""
+          "beschreibung": "Diener, Bauern und andere Ehrfürchtige weichen dem Zauberer mit einer Verbeugung aus."
         },
         {
           "name": "Heller Stern",
-          "beschreibung": ""
+          "beschreibung": "Ein gezeigter Stern leuchtet für den Zauberer und das Ziel kurz auf."
         },
         {
           "name": "Guten Morgen",
-          "beschreibung": ""
+          "beschreibung": "Wer dem Zauberer nicht feindlich gesinnt ist, erwidert freundlich seinen Gruß."
         },
         {
           "name": "Hand der Antimagie",
-          "beschreibung": ""
+          "beschreibung": "Beendet durch Berührung einen anderen Zaubertrick."
         },
         {
           "name": "Konstante Temperatur",
-          "beschreibung": ""
+          "beschreibung": "Der Inhalt einer Schale behält seine Temperatur."
         },
         {
           "name": "Essenz der Niederhöllen",
-          "beschreibung": ""
+          "beschreibung": "Ein Hauch der Niederhöllen zeigt sich, etwa als abstoßender Geruch oder dämonisches Geräusch."
         },
         {
           "name": "Gut behütet",
-          "beschreibung": ""
+          "beschreibung": "Kein Wind weht dem Zauberer den Hut vom Kopf."
         },
         {
           "name": "Kleiner fliegender Teppich",
-          "beschreibung": ""
+          "beschreibung": "Ein handtellergroßer Teppich fliegt um den Magier herum und macht Eindruck, sonst nichts."
         },
         {
           "name": "Heilsame Berührung",
-          "beschreibung": ""
+          "beschreibung": "Lindert einmal am Tag einen Kratzer oder kleinen Schmerz. Wunden heilt das nicht."
         },
         {
           "name": "Laufendes Händchen",
-          "beschreibung": ""
+          "beschreibung": "Eine abgeschlagene Hand krabbelt als harmloser Untoter um den Magier herum."
         },
         {
           "name": "Ruhige Ausstrahlung",
-          "beschreibung": ""
+          "beschreibung": "Der Magier strahlt Ruhe aus, die auf willensschwache Personen in der Nähe übergeht."
         },
         {
           "name": "Putziges Tierchen",
-          "beschreibung": ""
+          "beschreibung": "Ein winziges Tier aus der Nähe setzt sich zutraulich zum Elfen."
         },
         {
           "name": "Rutschiger Boden",
-          "beschreibung": ""
+          "beschreibung": "Der Zauberer rutscht einige Schritt weit wie auf Seife."
         },
         {
           "name": "Siegel der Elemente",
-          "beschreibung": ""
+          "beschreibung": "Bringt ein sichtbares, leuchtendes Hexagramm der sechs Elemente an einem Gegenstand an."
         },
         {
           "name": "Sauberes Werkzeug",
-          "beschreibung": ""
+          "beschreibung": "Säubert ein Werkzeug für die Runenherstellung."
         },
         {
           "name": "Sprechendes Kästchen",
-          "beschreibung": ""
+          "beschreibung": "Ein Schmuckkästchen erzählt auf Wunsch, was es enthält."
         },
         {
           "name": "Schutz vor dem Tierpatron",
-          "beschreibung": ""
+          "beschreibung": "Ein Tier von der Art des eigenen Patrons bleibt friedlich und geht seiner Wege."
         },
         {
           "name": "Strahlendes Lächeln",
-          "beschreibung": ""
+          "beschreibung": "Die Zähne blitzen strahlend weiß."
         },
         {
           "name": "Unauffälliger Stab",
-          "beschreibung": ""
+          "beschreibung": "Willensschwache Personen achten kurz nicht auf das Traditionsartefakt."
         },
         {
           "name": "Bereit zum Aufbruch",
-          "beschreibung": ""
+          "beschreibung": "Schuhe und Reisegewand fliegen herbei und kleiden den Magier an."
         },
         {
           "name": "Unheimliches Lachen",
-          "beschreibung": ""
+          "beschreibung": "Das Lachen des Zauberers klingt bedrohlich."
         },
         {
           "name": "Warmes Blut",
-          "beschreibung": ""
+          "beschreibung": "Der Zauberer sieht Warmes in Rot und Kaltes in Blau."
         },
         {
           "name": "Weisheit des Leytfadens",
-          "beschreibung": ""
+          "beschreibung": "Eine Stimme liest den Umstehenden eine bekannte Stelle aus einem Zauberbuch vor."
         },
         {
           "name": "Wind im Haar",
-          "beschreibung": ""
+          "beschreibung": "Ein ständiger Wind umspielt Haar und Kleidung."
         },
         {
           "name": "Verrücktes Kichern",
-          "beschreibung": ""
+          "beschreibung": "Ein irres Kichern hallt durch den ganzen Raum."
+        },
+        {
+          "name": "Göttliches Zeichen",
+          "beschreibung": "Es erscheint ein kleines, göttliches Zeichen, das dem Wesen der Gottheit der Geweihten und der aktuellen Situation entspricht."
+        },
+        {
+          "name": "Wundersame Blütenpracht",
+          "beschreibung": "Mit Beginn des Liedes wachsen bunte Frühlingsblumen innerhalb eines Radius von Schritt, genau dort, wohin das regenbogenfarbene Licht des Prismas fällt."
         }
       ]
     },
@@ -13376,6 +13740,10 @@
         {
           "name": "Wille zur Wahrheit",
           "beschreibung": "Diese Liturgie weckt in allen Zuhörern die Überzeugung, nur noch die Wahrheit zu sprechen und sich an geltende Gesetze halten zu wollen."
+        },
+        {
+          "name": "Levthans Fesseln",
+          "beschreibung": "Die Rahjageweihte lenkt Interesse und Leidenschaft der Zielperson auf ein einziges Ziel."
         }
       ]
     },
@@ -13394,7 +13762,7 @@
       "auspraegungen": [
         {
           "name": "Kleine Liturgie des heiligen Nemekath",
-          "beschreibung": "Der zur Ruhe gebettete Gläubige kann in seinen Träumen seine Vergangenheit nacherleben und sich so selbst lange verschüttet geglaubte Erinnerungen wieder ins Gedächtnis …"
+          "beschreibung": "Der Schlafende erlebt im Traum seine Vergangenheit und findet verschüttete Erinnerungen wieder."
         },
         {
           "name": "Prophezeiung",
@@ -13407,6 +13775,14 @@
         {
           "name": "Wandeln in Hesindes Hain",
           "beschreibung": "Der Geweihten ist es, als erhalte sie Zugang zu Hesindes Hain."
+        },
+        {
+          "name": "Blick in die Flammen",
+          "beschreibung": "Schemenhafte Visionen zeigen, wodurch ein Feuer entstand und wann es entzündet und gelöscht wurde."
+        },
+        {
+          "name": "Blick in die Vergangenheit",
+          "beschreibung": "Die Sicht des Zauberers wird in die Vergangenheit seines derzeitigen Aufenthaltsorts versetzt."
         }
       ]
     }

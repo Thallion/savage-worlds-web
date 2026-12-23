@@ -1035,6 +1035,42 @@ def test_verschobene_auspraegung_wird_eigene():
     assert migriere_verschobene_auspraegungen(neu, load_setting("Savage Aventurien")) is False
 
 
+def test_verschobene_auspraegung_zieht_zur_neuen_macht_um():
+    from app.services.charakter_init import ergaenze_fehlende_eigenschaften, load_setting
+    from app.services.macht_auspraegungen import migriere_verschobene_auspraegungen
+    d = initialisiere_charakter_daten("Druidin", "Savage Aventurien")
+    d["selected_maechte"] = ["Betäuben", "Verstricken", "Aufheben"]
+    d["macht_auspraegungen"] = {
+        "Betäuben": ["Invinculo"], "Verstricken": ["Fesselfeld"], "Aufheben": ["Klarum Purum", "Illusionsbann"],
+    }
+    neu, geaendert = ergaenze_fehlende_eigenschaften(d)
+    assert geaendert
+    # Verstricken wird beherrscht: umgezogen. Heilung nicht: bleibt als eigene Ausprägung.
+    assert neu["macht_auspraegungen"] == {
+        "Verstricken": ["Fesselfeld", "Invinculo"], "Aufheben": ["Klarum Purum", "Illusionsbann"],
+    }
+    assert list(neu["eigene_auspraegungen"]) == ["Aufheben"]
+    assert migriere_verschobene_auspraegungen(neu, load_setting("Savage Aventurien")) is False
+
+
+def test_aventurien_auspraegungen_vollstaendig_beschrieben():
+    from app.services.charakter_init import load_setting
+    m = load_setting("Savage Aventurien")["maechte"]
+    wo = {}
+    for macht, werte in m.items():
+        namen = [a["name"] for a in werte.get("auspraegungen") or []]
+        assert len(namen) == len(set(namen)), macht
+        for a in werte.get("auspraegungen") or []:
+            assert a["beschreibung"].strip(), a["name"]
+            assert not a["beschreibung"].endswith(("…", "z.B.", "etc.")), a["name"]
+            wo.setdefault(a["name"], []).append(macht)
+    assert wo["Flim Flam"] == ["Licht/Dunkelheit"]
+    assert wo["Invinculo"] == ["Verstricken"]
+    assert wo["Schutzsegen"] == ["Heiligtum"]
+    assert wo["Hilfreiche Pfote"] == ["Tier Beschwören"]
+    assert wo["Pestodem"] == ["Betäuben"]
+
+
 def test_charakterbogen_html_hebt_modifikatoren_und_auspraegungen_hervor(aventurien):
     from app.services.charakter_init import load_setting
     from app.services.charakterbogen import _macht_beschreibung_html

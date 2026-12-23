@@ -20,7 +20,7 @@ def list_ordner():
 
 @router.get("")
 def list_archetypen():
-    """Kurzinfos aller Archetypen (id, name, setting, char_gen_completed)."""
+    """Kurzinfos aller Archetypen (id, name, konzept, setting, char_gen_completed)."""
     return archetyp_service.liste_archetypen()
 
 

@@ -14,6 +14,8 @@ Voraussetzungs-Strings in den Setting-JSONs (Beispiele aus SWAE):
   "Blutrünstig oder Fies"      Oder-Alternativen aus Talenten/Handicaps
   "Volk: Elf oder Halbelf"     gewählte Abstammung
   "Handicap: Klein"            gewähltes Handicap
+  "Status 3+"                  Status in Rippers
+  "Schutzgott: Tiw"            gewählter Schutzgott in Hellfrost
   "Mindestens zwei Hexen-Talente"  zwei dazugekaufte Talente der Kategorie
 
 Unbekannte Formate blockieren nicht (lenient), damit exotische Settings
@@ -24,6 +26,7 @@ import re
 
 from app.services.aufstiege import ausgegebene_aufstiege, rang_fuer_aufstiege
 from app.services.charakter_init import load_config
+from app.services.rippers import status_wert
 from app.services.talent_effekte import ist_auto_element
 from app.services.volk_wahlen import arkane_fertigkeit_aus_ah
 
@@ -102,6 +105,9 @@ def macht_kapazitaet(daten: dict, setting_talente: dict) -> tuple[int, int]:
         legendaer = regel.get("machtpunkte_legendaer", basis)
         for rang in talent_kopie_raenge(daten, name):
             punkte += legendaer if rang == "Legendär" else basis
+    if hat_arkanen_hintergrund(daten, setting_talente):
+        wahlen = (daten.get("volk_effekte") or {}).get("wahlen") or {}
+        punkte += sum(wahl.get("machtpunkte", 0) for wahl in wahlen.values())
     return slots, punkte
 
 
@@ -254,6 +260,12 @@ def _pruefe(
         # Altformat {Volk: bool} über alle Völker
         gewaehlt = daten.get("voelker_selected") or {}
         return any(gewaehlt.get(n, False) is not False for n in namen)
+    m = re.fullmatch(r"Status (\d)\+", v)
+    if m:
+        return status_wert(daten) >= int(m.group(1))
+    if v.startswith("Schutzgott: "):
+        gott = v.removeprefix("Schutzgott: ")
+        return any(gott in kopie for wahl in (daten.get("talent_wahlen") or {}).values() for kopie in wahl)
     m = _MINDESTENS_RE.match(v)
     if m:
         return _zwei_talente_erfuellt(m.group("gruppe"), daten, setting_talente)

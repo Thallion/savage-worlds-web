@@ -296,6 +296,9 @@ def migriere_handicap_schluessel(daten: dict, setting: dict) -> bool:
 UMBENANNTE_AUSRUESTUNG = {"Klerikerpaket": "Geweihtenpaket"}
 
 
+UMBENANNTE_FERTIGKEITEN = {"Runemagie": "Runenmagie"}
+
+
 def _benenne_ausruestung_um(daten: dict, setting: dict) -> bool:
     """Gekauftes unter dem neuen Namen weiterführen, wo das Setting nur noch
     diesen kennt (Savage Aventurien; andere Settings behalten den alten)."""
@@ -310,6 +313,23 @@ def _benenne_ausruestung_um(daten: dict, setting: dict) -> bool:
             else:
                 gekauft[neu] = eintrag
             geaendert = True
+    return geaendert
+
+
+def _benenne_fertigkeiten_um(daten: dict, setting: dict) -> bool:
+    """Hellfrost schrieb "Runemagie"; Wert und Journal ziehen auf den neuen Namen um."""
+    bekannt = setting.get("fertigkeiten_daten") or {}
+    fertigkeiten = daten.get("fertigkeiten") or {}
+    geaendert = False
+    for alt, neu in UMBENANNTE_FERTIGKEITEN.items():
+        if alt not in fertigkeiten or alt in bekannt or neu not in bekannt:
+            continue
+        fertigkeiten[neu] = fertigkeiten.pop(alt)
+        for eintrag in (daten.get("steigerungs_journal") or {}).get("entries") or []:
+            details = eintrag.get("details") or {}
+            if eintrag.get("type") == "fertigkeit_steigerung" and details.get("name") == alt:
+                details["name"] = neu
+        geaendert = True
     return geaendert
 
 
@@ -539,6 +559,7 @@ def ergaenze_fehlende_eigenschaften(daten: dict) -> tuple[dict, bool]:
     geaendert = migriere_zusammenlegungen(neu, setting) or geaendert
     geaendert = ersetze_handicaps(neu) or geaendert
     geaendert = _benenne_ausruestung_um(neu, setting) or geaendert
+    geaendert = _benenne_fertigkeiten_um(neu, setting) or geaendert
 
     start_attr = config.get("start_attributsteigerungen", START_ATTRIBUTSTEIGERUNGEN)
     start_fert = config.get("start_fertigkeitssteigerungen", START_FERTIGKEITSSTEIGERUNGEN)

@@ -1,0 +1,611 @@
+{
+  "profil_daten": {
+    "Name": "Melasion Morgentau",
+    "Konzept": "Klingentänzer: Elfischer Elitekrieger, der mit zwei Klingen durch die Reihen der Feinde wirbelt",
+    "Alter": "140",
+    "Geschlecht": "männlich",
+    "Sprachen": "Herdelfisch, Handelssprache, Schlachtenzunge"
+  },
+  "active_setting_name": "Hellfrost",
+  "char_gen_completed": true,
+  "attribute": {
+    "Geschicklichkeit": {
+      "attribut_name": "Geschicklichkeit",
+      "wert": 12,
+      "modifier": 0
+    },
+    "Verstand": {
+      "attribut_name": "Verstand",
+      "wert": 6,
+      "modifier": 0
+    },
+    "Stärke": {
+      "attribut_name": "Stärke",
+      "wert": 6,
+      "modifier": 0
+    },
+    "Konstitution": {
+      "attribut_name": "Konstitution",
+      "wert": 6,
+      "modifier": 0
+    },
+    "Willenskraft": {
+      "attribut_name": "Willenskraft",
+      "wert": 4,
+      "modifier": 0
+    }
+  },
+  "fertigkeiten": {
+    "Allgemeinwissen": {
+      "fertigkeit_name": "Allgemeinwissen",
+      "grundfertigkeit": true,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Athletik": {
+      "fertigkeit_name": "Athletik",
+      "grundfertigkeit": true,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 10,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Heimlichkeit": {
+      "fertigkeit_name": "Heimlichkeit",
+      "grundfertigkeit": true,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 6,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Überreden": {
+      "fertigkeit_name": "Überreden",
+      "grundfertigkeit": true,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Willenskraft"
+    },
+    "Wahrnehmung": {
+      "fertigkeit_name": "Wahrnehmung",
+      "grundfertigkeit": true,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 6,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Kämpfen": {
+      "fertigkeit_name": "Kämpfen",
+      "grundfertigkeit": false,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 12,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Schießen": {
+      "fertigkeit_name": "Schießen",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Diebeskunst": {
+      "fertigkeit_name": "Diebeskunst",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Überleben": {
+      "fertigkeit_name": "Überleben",
+      "grundfertigkeit": false,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 6,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Reiten": {
+      "fertigkeit_name": "Reiten",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Seefahrt": {
+      "fertigkeit_name": "Seefahrt",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Darbietung": {
+      "fertigkeit_name": "Darbietung",
+      "grundfertigkeit": false,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Willenskraft"
+    },
+    "Einschüchtern": {
+      "fertigkeit_name": "Einschüchtern",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Willenskraft"
+    },
+    "Glaube": {
+      "fertigkeit_name": "Glaube",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Willenskraft"
+    },
+    "Heilen": {
+      "fertigkeit_name": "Heilen",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Provozieren": {
+      "fertigkeit_name": "Provozieren",
+      "grundfertigkeit": false,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Recherche": {
+      "fertigkeit_name": "Recherche",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Reparieren": {
+      "fertigkeit_name": "Reparieren",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Glücksspiel": {
+      "fertigkeit_name": "Glücksspiel",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Geisteswissenschaften": {
+      "fertigkeit_name": "Geisteswissenschaften",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Naturwissenschaften": {
+      "fertigkeit_name": "Naturwissenschaften",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Wissen (Alchemie)": {
+      "fertigkeit_name": "Wissen (Alchemie)",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Wissen (Folklore)": {
+      "fertigkeit_name": "Wissen (Folklore)",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Wissen (Kriegsführung)": {
+      "fertigkeit_name": "Wissen (Kriegsführung)",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Wissen (Übernatürliches)": {
+      "fertigkeit_name": "Wissen (Übernatürliches)",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Umhören": {
+      "fertigkeit_name": "Umhören",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Willenskraft"
+    },
+    "Druidenmagie": {
+      "fertigkeit_name": "Druidenmagie",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Elementarmagie": {
+      "fertigkeit_name": "Elementarmagie",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Gesangsmagie": {
+      "fertigkeit_name": "Gesangsmagie",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Heahmagie": {
+      "fertigkeit_name": "Heahmagie",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Hrimmagie": {
+      "fertigkeit_name": "Hrimmagie",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Runenmagie": {
+      "fertigkeit_name": "Runenmagie",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    }
+  },
+  "selected_handicaps": [
+    "Zwei linke Hände",
+    "Übermütig",
+    "Loyal",
+    "Verpflichtung_leicht"
+  ],
+  "selected_talente": [
+    "Nachtsicht",
+    "Beidhändiger Kampf",
+    "Klingentänzer",
+    "Beidhändig",
+    "Ausweichen"
+  ],
+  "selected_maechte": [],
+  "voelker_selected": {
+    "Herdelf": {
+      "name": "Herdelf",
+      "handicaps": [
+        "Zwei linke Hände (Abneigung gegen mechanische Gegenstände inkl. Armbrüste)"
+      ],
+      "talente": [],
+      "besonderheiten": [
+        "Geschickt (Geschicklichkeit W6 statt W4, Maximum W12+3)",
+        "Nachtsicht (Ignoriert Abzüge für Düstere und Dunkle Beleuchtung)",
+        "Natürliche Umgebung (Druiden behandeln Elfenheime als Wildnis)",
+        "Waldblut (Keine Abzüge für unsicheren Grund in Wäldern)"
+      ],
+      "sprachen": [
+        "Herdelfisch"
+      ],
+      "altersspanne": "Erwachsen mit 115, Alt mit 350, maximales Alter 500",
+      "groesse_maennlich": "1,65-2,05m, 52-72kg (Durchschnitt 1,85m, 58kg)",
+      "groesse_weiblich": "1,65-1,95m, 44-57kg (Durchschnitt 1,85m, 53kg)",
+      "aktiv": true,
+      "custom": false,
+      "effects": {
+        "attribute_bonuses": {
+          "Geschicklichkeit": 2
+        },
+        "robustheit_bonus": 0,
+        "bewegungsweite_bonus": 0,
+        "fertigkeits_startboni": {},
+        "auto_talente": [
+          "Nachtsicht"
+        ],
+        "auto_handicaps": [
+          "Zwei linke Hände"
+        ],
+        "spezielle_effekte": {
+          "nachtsicht": true,
+          "natuerliche_umgebung": true,
+          "waldblut": true,
+          "zwei_linke_haende": true
+        },
+        "wahlmoeglichkeiten": {}
+      }
+    }
+  },
+  "ausruestung_selected": {
+    "Kurzschwert": {
+      "anzahl": 2,
+      "angelegt": true
+    },
+    "Lederrüstung": {
+      "anzahl": 1,
+      "angelegt": true
+    },
+    "Felle": {
+      "anzahl": 1,
+      "angelegt": false
+    }
+  },
+  "ausruestung_ausgegeben": 500,
+  "startgeld_bonus_punkte": 0,
+  "geld_angepasst": 0,
+  "cyberware_installationen": {},
+  "cyberware_inaktiv": [],
+  "cyberware_ausgegeben": 0,
+  "cyberware_nebenwirkungen": [],
+  "selected_superkraefte": {},
+  "verbleibende_attributsteigerungen": 0,
+  "maximale_attributsteigerungen": 5,
+  "verbleibende_fertigkeitssteigerungen": 0,
+  "maximale_fertigkeitssteigerungen": 12,
+  "gesamt_handicap_punkte": 4,
+  "verbleibende_handicap_punkte": 0,
+  "handicap_punkte_gewaehrt": {
+    "Übermütig": 2,
+    "Loyal": 1,
+    "Verpflichtung_leicht": 1
+  },
+  "handicap_einloesungen": {},
+  "verbleibende_talente": 0,
+  "pathfinder_kostenlose_talente_gewaehlt": 0,
+  "aufstiege_gesamt": 4,
+  "verbleibende_aufstiege": 0.0,
+  "volk_effekte": {
+    "attribute": {
+      "Geschicklichkeit": 2
+    },
+    "fertigkeiten": {},
+    "talente": [
+      "Nachtsicht"
+    ],
+    "handicaps": [
+      "Zwei linke Hände"
+    ]
+  },
+  "talent_zahlungen": {
+    "Beidhändiger Kampf": [
+      "handicap_punkte"
+    ],
+    "Klingentänzer": [
+      "handicap_punkte"
+    ],
+    "Beidhändig": [
+      "aufstieg"
+    ],
+    "Ausweichen": [
+      "aufstieg"
+    ]
+  },
+  "steigerungs_journal": {
+    "entries": [
+      {
+        "id": "000000000001",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "talent_hinzugefuegt",
+        "rang": "Anfänger",
+        "details": {
+          "name": "Beidhändig",
+          "kosten": 1,
+          "kosten_typ": "Aufstieg"
+        }
+      },
+      {
+        "id": "000000000002",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "attribut_steigerung",
+        "rang": "Anfänger",
+        "details": {
+          "name": "Geschicklichkeit",
+          "von": "10",
+          "nach": "12",
+          "kosten": 1,
+          "kosten_typ": "Aufstieg"
+        }
+      },
+      {
+        "id": "000000000003",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "fertigkeit_steigerung",
+        "rang": "Anfänger",
+        "details": {
+          "name": "Kämpfen",
+          "von": "10",
+          "nach": "12",
+          "kosten": 0.5,
+          "kosten_typ": "Aufstieg"
+        }
+      },
+      {
+        "id": "000000000004",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "fertigkeit_steigerung",
+        "rang": "Anfänger",
+        "details": {
+          "name": "Athletik",
+          "von": "8",
+          "nach": "10",
+          "kosten": 0.5,
+          "kosten_typ": "Aufstieg"
+        }
+      },
+      {
+        "id": "000000000005",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "talent_hinzugefuegt",
+        "rang": "Fortgeschritten",
+        "details": {
+          "name": "Ausweichen",
+          "kosten": 1,
+          "kosten_typ": "Aufstieg"
+        }
+      }
+    ]
+  }
+}

@@ -180,6 +180,10 @@ export interface AbgeleiteteWerte {
   waehrung: string
   traglast: number
   gesamtgewicht: number
+  // Weitere Werte des Settings, z. B. { Stabilität: '5', Status: '2 (Arbeiterklasse)' }
+  zusatzwerte?: Record<string, string>
+  // Hellfrost: Mächte, die Arkaner Hintergrund, Schutzgott, Element oder Rune erlauben
+  machtliste?: string[]
   // nur in Cyberware-Settings (SciFi-Kompendium)
   cyberware?: { stress: number; stresslimit: number; stress_maximum: number; ueber_limit: number }
   // nur in Superkräfte-Settings
@@ -232,6 +236,7 @@ export interface Ordner {
 export interface Archetyp {
   id: string
   name: string
+  konzept: string
   setting: string
   char_gen_completed: boolean
 }

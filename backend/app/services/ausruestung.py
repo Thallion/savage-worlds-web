@@ -61,8 +61,10 @@ def verfuegbares_geld(daten: dict, setting: dict) -> tuple[float, float]:
         # im Spiel erhaltenes/verlorenes Geld (Original: vermoegen direkt editierbar)
         + daten.get("geld_angepasst", 0)
     )
-    # Cyberware-Installationen über dem Cyborg-Budget belasten das Geld mit
-    return gesamt - daten.get("ausruestung_ausgegeben", 0) - geld_belastung(daten, setting), gesamt
+    # Cyberware-Installationen über dem Cyborg-Budget belasten das Geld mit.
+    # Gerundet, damit Schillinge (£ 0,05) keine Rechenreste hinterlassen.
+    rest = gesamt - daten.get("ausruestung_ausgegeben", 0) - geld_belastung(daten, setting)
+    return round(rest, 6), gesamt
 
 
 def _stueckpreis(setting: dict, item_name: str, preis: float | None) -> float:
@@ -78,6 +80,8 @@ def kaufe_ausruestung(
     item = setting.get("ausruestung", {}).get(item_name)
     if not item:
         return False, f"Ausrüstung '{item_name}' nicht gefunden"
+    if item.get("aktiv") is False:
+        return False, f"'{item_name}' gibt es in diesem Setting nicht"
     if menge < 1:
         return False, "Menge muss mindestens 1 sein"
 
@@ -85,7 +89,7 @@ def kaufe_ausruestung(
     if stueckpreis < 0:
         return False, "Preis darf nicht negativ sein"
 
-    gesamt = stueckpreis * menge
+    gesamt = round(stueckpreis * menge, 6)
     verfuegbar, _ = verfuegbares_geld(daten, setting)
     if gesamt > verfuegbar:
         return False, f"Nicht genug Geld ({gesamt:g} benötigt, {verfuegbar:g} verfügbar)"

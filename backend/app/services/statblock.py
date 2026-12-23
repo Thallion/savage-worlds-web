@@ -189,6 +189,7 @@ def generiere_statblock(daten: dict, setting: dict, werte: dict) -> str:
         f"Parade: {werte.get('parade', 2)}; "
         f"Robustheit: {robustheit}; "
         f"Größe: {werte.get('groesse', 0):+d}"
+        + "".join(f"; {name}: {wert}" for name, wert in (werte.get("zusatzwerte") or {}).items())
     )
 
     for label, text in (

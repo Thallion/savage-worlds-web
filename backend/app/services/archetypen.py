@@ -19,7 +19,7 @@ ARCHETYPEN_DIR: Path = settings.gamelogic_path / "archetypen"
 
 @lru_cache(maxsize=1)
 def _index() -> dict[str, dict[str, Any]]:
-    """Baut einmalig den Index {id: {id, name, setting, pfad}}. Die id ist der
+    """Baut einmalig den Index {id: {id, name, konzept, setting, pfad}}. Die id ist der
     Dateiname ohne Endung — stabil und über die Dateimenge eindeutig."""
     eintraege: dict[str, dict[str, Any]] = {}
     if not ARCHETYPEN_DIR.is_dir():
@@ -29,10 +29,12 @@ def _index() -> dict[str, dict[str, Any]]:
             daten = json.loads(pfad.read_text(encoding="utf-8"))
         except (json.JSONDecodeError, OSError):
             continue
-        name = (daten.get("profil_daten", {}) or {}).get("Name") or pfad.stem
+        profil = daten.get("profil_daten") or {}
+        name = profil.get("Name") or pfad.stem
         eintraege[pfad.stem] = {
             "id": pfad.stem,
             "name": name.strip() or pfad.stem,
+            "konzept": (profil.get("Konzept") or "").strip(),
             "setting": daten.get("active_setting_name") or "Unbekannt",
             "char_gen_completed": bool(daten.get("char_gen_completed", False)),
             "pfad": pfad,

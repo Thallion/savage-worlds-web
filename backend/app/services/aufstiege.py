@@ -62,7 +62,7 @@ def rang_erlaubt(element_rang: str, daten: dict, kosten: float = 0) -> bool:
     char_index = next(
         (i for i, (_, _, name) in enumerate(RANG_MAPPING) if name == rang_name), 0
     )
-    element_index = (
-        RANG_REIHENFOLGE.index(element_rang) if element_rang in RANG_REIHENFOLGE else 0
-    )
+    # Manche Settings schreiben den Rang aus ("Fortgeschritten" statt "F")
+    kuerzel = (element_rang or "")[:1]
+    element_index = RANG_REIHENFOLGE.index(kuerzel) if kuerzel in RANG_REIHENFOLGE else 0
     return element_index <= char_index

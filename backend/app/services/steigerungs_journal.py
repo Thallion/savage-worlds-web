@@ -24,7 +24,9 @@ from app.services.aufstiege import (
     rang_erlaubt,
     rang_fuer_aufstiege,
 )
+from app.services.talent_effekte import geschenkte_maechte
 from app.services.talent_voraussetzungen import RANG_NAMEN, macht_kapazitaet, pruefe_voraussetzungen
+from app.services.talent_wahlen import machtliste
 
 
 def wuerfel_anzeige(wert: int, modifier: int = 0) -> str:
@@ -178,13 +180,17 @@ def abhaengigkeits_konflikte(vorher: dict, nachher: dict, setting: dict) -> list
         rang = talent.get("rang", "A")
         if rang_erlaubt(rang, vorher) and not rang_erlaubt(rang, nachher):
             konflikte.append(f"{name} (braucht Rang {RANG_NAMEN.get(rang, rang)})")
+    _, ohne_rang, _ = machtliste(nachher, talente)
     for name in nachher.get("selected_maechte", []):
+        if name in ohne_rang:
+            continue
         rang = maechte.get(name, {}).get("rang", "A")
         if rang_erlaubt(rang, vorher) and not rang_erlaubt(rang, nachher):
             konflikte.append(f"{name} (braucht Rang {RANG_NAMEN.get(rang, rang)})")
     slots_vorher, _ = macht_kapazitaet(vorher, talente)
     slots_nachher, _ = macht_kapazitaet(nachher, talente)
-    anzahl = len(nachher.get("selected_maechte", []))
+    geschenkt = geschenkte_maechte(nachher, talente)
+    anzahl = sum(m not in geschenkt for m in nachher.get("selected_maechte", []))
     if anzahl > slots_nachher and anzahl <= slots_vorher:
         konflikte.append(f"Mächte ({anzahl} gewählt, nur noch {slots_nachher} Slots)")
     return konflikte

@@ -35,6 +35,7 @@ from app.services.aufstiege import (
 )
 from app.services.talent_effekte import (
     entferne_talent_effekte,
+    geschenkte_maechte,
     ist_auto_element,
     wende_talent_effekte_an,
 )
@@ -42,6 +43,8 @@ from app.services.talent_wahlen import (
     auswahl_erschoepft,
     entferne_letzte_talent_wahl,
     entferne_macht_aus_wahlen,
+    fehlendes_element,
+    machtliste,
     setze_talent_wahl,
 )
 from app.services.talent_voraussetzungen import (
@@ -69,7 +72,7 @@ from app.services.ausruestung import (
     verfuegbares_geld,
     verkaufe_ausruestung,
 )
-from app.services import cyberware, superkraefte
+from app.services import cyberware, rippers, superkraefte
 from app.services.charakterbogen import generiere_charakterbogen
 from app.services import charakterbild
 from app.services.charakterbogen_pdf import generiere_charakterbogen_pdf
@@ -983,6 +986,8 @@ def talent_waehlen(req: SpiellogikRequest):
     talent_data = setting_talente.get(talent_name)
     if not talent_data:
         return SpiellogikResponse(success=False, message=f"Talent '{talent_name}' nicht gefunden")
+    if talent_data.get("aktiv") is False:
+        return SpiellogikResponse(success=False, message=f"'{talent_name}' gibt es in diesem Setting nicht")
 
     if talent_name in selected and not _ist_talent_duplizierbar(talent_name, talent_data):
         return SpiellogikResponse(
@@ -1203,9 +1208,12 @@ def macht_waehlen(req: SpiellogikRequest):
     macht_data = setting.get("maechte", {}).get(macht_name)
     if not macht_data:
         return SpiellogikResponse(success=False, message=f"Macht '{macht_name}' nicht gefunden")
+    if macht_data.get("aktiv") is False:
+        return SpiellogikResponse(success=False, message=f"'{macht_name}' gibt es in diesem Setting nicht")
 
+    erlaubt, ohne_rang, offene_wahl = machtliste(daten, setting.get("talente", {}))
     rang = macht_data.get("rang", "A")
-    if not rang_erlaubt(rang, daten) and not req.ignoriere_pruefungen:
+    if macht_name not in ohne_rang and not rang_erlaubt(rang, daten) and not req.ignoriere_pruefungen:
         return SpiellogikResponse(
             success=False,
             message=f"'{macht_name}' erfordert Rang {RANG_NAMEN.get(rang, rang)} — "
@@ -1219,11 +1227,29 @@ def macht_waehlen(req: SpiellogikRequest):
             success=False,
             message="Kein arkaner Hintergrund — zuerst ein AH-Talent wählen",
         )
-    if len(selected) >= slots:
+    geschenkt = geschenkte_maechte(daten, setting.get("talente", {}))
+    if sum(m not in geschenkt for m in selected) >= slots:
         return SpiellogikResponse(
             success=False,
             message=f"Alle Mächte-Slots belegt ({slots}) — z. B. Talent 'Neue Mächte' wählen",
             charakter_daten=daten,
+        )
+
+    elemente = fehlendes_element(daten, macht_data, setting.get("talente", {}))
+    if elemente and not req.ignoriere_pruefungen:
+        return SpiellogikResponse(
+            success=False,
+            message=f"'{macht_name}' gehört zum Element {' oder '.join(elemente)} — "
+            "wähle erst dein Element beim Talent",
+            bestaetigung_moeglich=True,
+        )
+
+    if erlaubt is not None and macht_name not in erlaubt and not req.ignoriere_pruefungen:
+        grund = f"wähle erst '{offene_wahl}' beim Talent" if offene_wahl else "die Macht steht nicht auf deiner Zauberliste"
+        return SpiellogikResponse(
+            success=False,
+            message=f"'{macht_name}' kannst du nicht lernen — {grund}",
+            bestaetigung_moeglich=True,
         )
 
     selected.append(macht_name)
@@ -1873,6 +1899,9 @@ def _sammle_effekt_boni(daten: dict, setting: dict) -> dict:
         boni["parade"] += effekte.get("parade_bonus", 0)
         boni["panzerung"] += effekte.get("panzerung_bonus", 0)
 
+    for stat, wert in rippers.rippertech_boni(daten, setting).items():
+        boni[stat] += wert
+
     return boni
 
 
@@ -1895,9 +1924,7 @@ def berechne_abgeleitete_werte(req: SpiellogikRequest):
     boni = _sammle_effekt_boni(daten, setting)
     macht_slots, machtpunkte = macht_kapazitaet(daten, setting.get("talente", {}))
     # Volks-Mächte (Eigenart "Macht" einer eigenen Abstammung) belegen eigene Slots
-    for volk_data in daten.get("voelker_selected", {}).values():
-        if isinstance(volk_data, dict):
-            macht_slots += len((volk_data.get("effects") or {}).get("auto_maechte") or [])
+    macht_slots += len(geschenkte_maechte(daten, setting.get("talente", {})))
 
     cyber_aktiv = cyberware.ist_cyberware_setting(daten.get("active_setting_name", ""))
     cyber_boni = (
@@ -1948,6 +1975,13 @@ def berechne_abgeleitete_werte(req: SpiellogikRequest):
             "kraftobergrenze": superkraefte.kraftobergrenze(daten, setting),
             "talent_gewaehlt": superkraefte.hat_superkraefte_talent(daten),
         }
+
+    zusatzwerte = rippers.zusatzwerte(daten, setting)
+    if zusatzwerte:
+        extra["zusatzwerte"] = zusatzwerte
+    erlaubt, _, _ = machtliste(daten, setting.get("talente", {}))
+    if erlaubt is not None:
+        extra["machtliste"] = sorted(erlaubt)
 
     return {
         **extra,
@@ -2058,7 +2092,8 @@ def talente_verfuegbar(req: SpiellogikRequest):
     verfuegbar = [
         name
         for name, talent in setting_talente.items()
-        if rang_erlaubt(talent.get("rang", "A"), daten, _talent_aufstiegskosten(daten, talent))
+        if talent.get("aktiv") is not False
+        and rang_erlaubt(talent.get("rang", "A"), daten, _talent_aufstiegskosten(daten, talent))
         and not pruefe_voraussetzungen(talent, daten, setting_talente, setting.get("handicaps"), setting.get("voelker"))
     ]
     return {"verfuegbar": verfuegbar}

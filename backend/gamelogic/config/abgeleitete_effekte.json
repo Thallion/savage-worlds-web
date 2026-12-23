@@ -23,7 +23,6 @@
     "Harter Block": { "parade": 1 },
     "Meister aller Waffen": { "parade": 1 },
     "Waffenmeister": { "parade": 1 },
-    "Herdritter": { "parade": 1 },
     "Lieblingswaffe": { "parade": 1, "nicht_kumulativ_gruppe": "lieblingswaffe" },
     "Absolute Lieblingswaffe": { "parade": 2, "nicht_kumulativ_gruppe": "lieblingswaffe" },
     "Behände": { "bewegungsweite": 2, "nicht_kumulativ_gruppe": "flink" },
@@ -36,6 +35,7 @@
     "AH (Zauberer) Dämonische Blutlinie": { "robustheit": 1 },
     "AH (Zauberer) Drachenblutlinie": { "robustheit": 2 },
     "Kämpferische Disziplin": { "robustheit": 1, "bedingung": "keine_getragene_ruestung" },
+    "Wer wagt, gewinnt": { "bennys": 1 },
     "Glück": { "bennys": 1 },
     "Großes Glück": { "bennys": 1 }
   },

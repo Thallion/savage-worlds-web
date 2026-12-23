@@ -46,6 +46,12 @@ _FERTIGKEIT_WAHLEN = {
     "spezialisierung": (None, "Eine Fertigkeit als Spezialisierung beginnt auf W6"),
 }
 
+# Kraken (50 Fathoms): Machtpunkte zählen nur mit Arkanem Hintergrund (macht_kapazitaet)
+NATUERLICHE_BEGABUNG = {
+    "+10 Machtpunkte (mit Arkanem Hintergrund)": {"machtpunkte": 10},
+    "Zwei freie Talente (ohne Arkanen Hintergrund)": {"talente": 2},
+}
+
 _BESCHREIBENDE_WAHLEN = ("pflanzenerbe_auswahl", "tierart_auswahl")
 
 
@@ -110,6 +116,16 @@ def verfuegbare_spezialwahlen(volk_data: dict) -> list[dict]:
                 "typ": "handicap_verzicht",
                 "handicap": "Trennungsangst",
                 "beschreibung": "Außenseiter statt Trennungsangst",
+            }
+        )
+
+    if wm.get("natuerliche_begabung"):
+        wahlen.append(
+            {
+                "id": "natuerliche_begabung",
+                "typ": "natuerliche_begabung",
+                "optionen": list(NATUERLICHE_BEGABUNG),
+                "beschreibung": "Mit Arkanem Hintergrund zusätzliche Machtpunkte, sonst zwei freie Talente",
             }
         )
 
@@ -278,6 +294,13 @@ def _wende_spezialwahl_an(
             volk_handicaps.remove(handicap)
         return {"typ": "handicap_verzicht", "handicap": handicap, "entfernt": entfernt}, ""
 
+    if typ == "natuerliche_begabung":
+        if auswahl not in NATUERLICHE_BEGABUNG:
+            return None, f"Gültige Optionen: {', '.join(NATUERLICHE_BEGABUNG)}"
+        bonus = NATUERLICHE_BEGABUNG[auswahl]
+        daten["verbleibende_talente"] = daten.get("verbleibende_talente", 0) + bonus.get("talente", 0)
+        return {"typ": typ, "ziel": auswahl, **bonus}, ""
+
     if typ == "beschreibung":
         optionen = wahl.get("optionen") or []
         if optionen and auswahl not in optionen:
@@ -307,6 +330,8 @@ def _entferne_spezialwahl(daten: dict, snapshot: dict) -> None:
             volk_handicaps = daten.setdefault("volk_effekte", {}).setdefault("handicaps", [])
             if handicap not in volk_handicaps:
                 volk_handicaps.append(handicap)
+    elif typ == "natuerliche_begabung":
+        daten["verbleibende_talente"] = max(0, daten.get("verbleibende_talente", 0) - snapshot.get("talente", 0))
     # typ "beschreibung": nichts zurückzunehmen
 
 

@@ -1,6 +1,6 @@
 {
     "name": "Rippers",
-    "description": "Rippers - Viktorianisches Horror-Setting. Monster jagen im Zeitalter von Dampf und Stahl.",
+    "description": "Rippers: Viktorianisches Horror-Setting. Monsterjäger im Zeitalter von Dampf und Stahl. Preise in Pfund Sterling (£ 1 = 20 Schillinge, etwa $ 100 der Savage-Worlds-Preislisten), gerundet auf den nächsten Schilling (£ 0,05).",
     "voelker": {
         "Mensch": {
             "name": "Mensch",
@@ -148,7 +148,7 @@
             "Verstand"
         ],
         "Psionik": [
-            "Willenskraft"
+            "Verstand"
         ],
         "Verrückte Wissenschaft": [
             "Verstand"
@@ -170,7 +170,7 @@
             "neue_maechte": 3,
             "machtpunkte": 15,
             "auto_handicaps": [
-                "Materialkomponenten"
+                "Materialkomponenten_schwer"
             ],
             "ausgewaehlt": false,
             "aktiv": true
@@ -186,7 +186,7 @@
             "neue_maechte": 3,
             "machtpunkte": 10,
             "auto_handicaps": [
-                "Verderbnis"
+                "Verderbnis_schwer"
             ],
             "ausgewaehlt": false,
             "aktiv": true
@@ -209,7 +209,7 @@
             "kategorie": "Hintergrund",
             "rang": "A",
             "voraussetzungen": [],
-            "beschreibung": "Arkane Fertigkeit: Zaubern (Verstand). Anfängliche Machtpunkte: 10. Anfängliche Mächte: 3. Theurgisc he Magie der ehemaligen Rosenkreuzer. Ausprägungen sind subtile Effekte in Form von Pech oder Unglück. Verfügbare Mächte: Ablenken, Angst, Arkanes entdecken/verbergen, Bannen, Barriere, Blenden, Eigenschaft stärken/schwächen, Element manipulieren, Fernsicht, Fliegen, Gabe des Kriegers, Geschoss, Körperlosigkeit, Licht/Verschleiern, Machtraub, Niederwerfen, Schlaf, Schock, Sprache verstehen, Verwirrung, Verwüstung, Wachsen/Schrumpfen, Waffe verbessern, Weissagung.",
+            "beschreibung": "Arkane Fertigkeit: Zaubern (Verstand). Theurgische Magie der geächteten Rosenkreuzer. Ausprägungen sind subtil: Pech oder Unglück, herbeigeführt durch eine Geste oder ein Flüstern. Wird die Magie bekannt, erleidet der Ripper –4 auf Überreden bei Hexenjägern und dem Orden des Heiligen Georg, erhält aber +2 bei Magiern und Rosenkreuzern. Übliche Mächte in Rippers: Abwehren, Arkanes entdecken/verbergen, Aufheben, Barriere, Betäuben, Blenden, Chaos, Eigenschaft erhöhen/senken, Elementarmanipulation, Fernsicht, Fliegen, Furcht, Geschoss, Kriegersegen, Licht/Dunkelheit, Machtpunkte entziehen, Schlummer, Sprachen sprechen, Unberührbarkeit, Verwirrung, Wachsen/Schrumpfen, Waffe verbessern, Zwiesprache. Andere nur in Absprache mit dem Spielleiter.",
             "neue_maechte": 3,
             "machtpunkte": 10,
             "ausgewaehlt": false,
@@ -249,7 +249,7 @@
             "kategorie": "Hintergrund",
             "rang": "A",
             "voraussetzungen": [],
-            "beschreibung": "Arkane Fertigkeit: Psionik (Verstand). Anfängliche Machtpunkte: 10. Anfängliche Mächte: 3. Eher selten, Funktionsweisen noch unerforschtet. Ausprägungen: Hypnose oder Willenskraft. Verfügbare Mächte: Angst, Barriere, Beschleunigen, Blenden, Dunkelsicht, Eigenschaft stärken/schwächen, Fernsicht, Fesseln, Fliegen, Gedanken lesen, Marionette, Maskieren, Niederwerfen, Panzerung, Schlaf, Schnelligkeit, Schock, Sprache verstehen, Telekinese, Tierfreund, Unsichtbarkeit, Verwirrung, Verwüstung.",
+            "beschreibung": "Arkane Fertigkeit: Psionik (Verstand). Seltene, kaum erforschte Begabung von Irrenärzten, Hypnotiseuren und Psychoanalytikern. Ausprägungen: Hypnose oder schiere Willenskraft. Übliche Mächte in Rippers: Barriere, Betäuben, Blenden, Chaos, Dunkelsicht, Eigenschaft erhöhen/senken, Fernsicht, Fliegen, Furcht, Gedankenlesen, Marionette, Schlummer, Schutz, Sprachen sprechen, Telekinese, Tierfreund, Trägheit/Beschleunigung, Unsichtbarkeit, Verkleiden, Verstricken, Verwirrung. Andere nur in Absprache mit dem Spielleiter.",
             "neue_maechte": 3,
             "machtpunkte": 10,
             "ausgewaehlt": false,
@@ -262,7 +262,7 @@
             "voraussetzungen": [
                 "VER W6"
             ],
-            "beschreibung": "Arkane Fertigkeit: Psionik (Willenskraft). Nutzt übersinnliche Fähigkeiten zur Aufklärung.",
+            "beschreibung": "Arkane Fertigkeit: Psionik (Verstand). Nutzt übersinnliche Fähigkeiten zur Aufklärung.",
             "neue_maechte": 3,
             "machtpunkte": 10,
             "ausgewaehlt": false,
@@ -273,7 +273,7 @@
             "kategorie": "Hintergrund",
             "rang": "A",
             "voraussetzungen": [],
-            "beschreibung": "Arkane Fertigkeit: Verrückte Wissenschaft (Verstand). Anfängliche Machtpunkte: 10. Anfängliche Mächte: 1. Wissenschaftler oder Tüftler mit Gizmos. Verfügbare Mächte: Ablenken, Blenden, Dunkelsicht, Eigenschaft stärken/schwächen, Fernsicht, Fesseln, Flächenschlag, Fliegen, Geschoss, Graben, Kegelschlag, Licht/Verschleiern, Machtraub, Maskieren, Panzerung, Schadensfeld, Schlaf, Schnelligkeit, Schock, Schutz vor Naturgewalten, Spinnengang, Unsichtbarkeit, Verbündeten beschwören, Waffe verbessern.",
+            "beschreibung": "Arkane Fertigkeit: Verrückte Wissenschaft (Verstand). Wissenschaftler und Tüftler, deren Gerätschaften (Gizmos) den Effekt bewirken. Übliche Mächte in Rippers: Abwehren, Betäuben, Blenden, Dunkelsicht, Eigenschaft erhöhen/senken, Fernsicht, Fliegen, Flächenschlag, Geschoss, Graben, Licht/Dunkelheit, Machtpunkte entziehen, Schadensfeld, Schlummer, Schutz, Schutz vor Naturgewalten, Strahl, Trägheit/Beschleunigung, Unsichtbarkeit, Verbündeten beschwören, Verkleiden, Verstricken, Waffe verbessern, Wandkrabbler. Andere nur in Absprache mit dem Spielleiter.",
             "neue_maechte": 1,
             "machtpunkte": 10,
             "ausgewaehlt": false,
@@ -290,7 +290,7 @@
             "neue_maechte": 3,
             "machtpunkte": 10,
             "auto_handicaps": [
-                "Materialkomponenten"
+                "Materialkomponenten_schwer"
             ],
             "ausgewaehlt": false,
             "aktiv": true
@@ -300,7 +300,7 @@
             "kategorie": "Hintergrund",
             "rang": "A",
             "voraussetzungen": [],
-            "beschreibung": "Arkane Fertigkeit: Wunder (Willenskraft). Anfängliche Machtpunkte: 10. Anfängliche Mächte: 2. Meist Priester oder Mitglieder im Orden des Heiligen Georg. Ausprägungen: Gebete, Gesänge, Weihrauch, Schutzengel, heiliges Licht. Verfügbare Mächte: Ablenken, Bannen, Barriere, Beistand, Beschleunigen, Blenden, Eigenschaft stärken/schwächen, Flächenschlag, Gabe des Kriegers, Heilung, Heilungsritual, Kegelschlag, Licht, Niederwerfen, Panzerung, Schlaf, Schock, Schutz vor Naturgewalten, Sprache verstehen, Verbündeten beschwören, Verwirrung, Verwüstung, Waffe verbessern, Weissagung.",
+            "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Meist Priester oder Mitglieder im Orden des Heiligen Georg. Ausprägungen: Gebete, Gesänge, Weihrauch, Schutzengel, heiliges Licht. Übliche Mächte in Rippers: Abwehren, Aufheben, Barriere, Betäuben, Blenden, Chaos, Eigenschaft erhöhen/senken, Flächenschlag, Heilung, Kriegersegen, Licht/Dunkelheit, Linderung, Schlummer, Schutz, Schutz vor Naturgewalten, Sprachen sprechen, Strahl, Trägheit/Beschleunigung, Verbündeten beschwören, Verwirrung, Waffe verbessern, Zwiesprache. Andere nur in Absprache mit dem Spielleiter.",
             "neue_maechte": 2,
             "machtpunkte": 10,
             "ausgewaehlt": false,
@@ -338,11 +338,14 @@
             "kategorie": "Hintergrund",
             "rang": "A",
             "voraussetzungen": [],
-            "beschreibung": "Der Held hat hohen gesellschaftlichen Rang. In Rippers erhält er zusätzlich +1 auf seinen Status (insgesamt +2 durch die Vorzüge des Talents Reich).",
+            "beschreibung": "Der Held hat hohen gesellschaftlichen Rang. Er erhält die Vorzüge des Talents Reich und zusätzlich +1 auf seinen Status (insgesamt +2).",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": true,
+            "auto_talente": [
+                "Reich"
+            ]
         },
         "Akrobat": {
             "name": "Akrobat",
@@ -388,8 +391,10 @@
             "name": "Amulette und Schutzzeichen",
             "kategorie": "Hintergrund",
             "rang": "A",
-            "voraussetzungen": [],
-            "beschreibung": "Hexenjäger-Talent: Schwarze Magie erleidet gegen diesen Helden –2 auf die arkane Fertigkeitsprobe. (Rückschlag tritt nur bei einem Kritischen Fehlschlag auf.)",
+            "voraussetzungen": [
+                "Fraktion (Hexenjäger)"
+            ],
+            "beschreibung": "Schwarze Magie (und Merkmale, die solche Mächte imitieren) erleidet gegen diesen Helden –2 auf die arkane Fertigkeitsprobe.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -461,7 +466,7 @@
             "kategorie": "Experte",
             "rang": "A",
             "voraussetzungen": [
-                "Verrückte Wissenschaft W6",
+                "Naturwissenschaften W6",
                 "Wissen (Rippertech) W6"
             ],
             "beschreibung": "Beim Brauen von Extrakten kann der Ripper doppelt so viele Dosierungen herstellen wie üblich.",
@@ -768,7 +773,6 @@
             ],
             "beschreibung": "Der Held hat einen starken Verstand und ist vor Hirngespinsten gefeit. Erhöhe die Stabilität um +1.",
             "neue_maechte": 0,
-            "maktpunkte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
             "aktiv": true
@@ -872,8 +876,10 @@
             "name": "Dunkler Fatalismus",
             "kategorie": "Hintergrund",
             "rang": "A",
-            "voraussetzungen": [],
-            "beschreibung": "Altweltler-Talent: +2 auf Wissensprobe (Okkultes) bezüglich Vampiren, Werwölfen etc. Wenn Panisch oder Gelähmt, ignoriert der Held alle Bewegungseinschränkungen und behandelt beide Ergebnisse als Angeschlagen.",
+            "voraussetzungen": [
+                "Fraktion (Altweltler)"
+            ],
+            "beschreibung": "+2 auf Okkultismus, wenn es um Vampire, Werwölfe und ähnliche Gestalten geht. Wird der Held Panisch oder Gelähmt, ignoriert er alle Bewegungseinschränkungen und ist stattdessen nur Angeschlagen.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -1200,8 +1206,10 @@
             "name": "Gerechter Zorn",
             "kategorie": "Hintergrund",
             "rang": "A",
-            "voraussetzungen": [],
-            "beschreibung": "Venatoren-Talent: +1 auf alle stärkebasierten Schadenswürfe gegen übernatürlich böse Kreaturen. Der Bonus erhöht sich um +1 für jede erlittene Wunde.",
+            "voraussetzungen": [
+                "Fraktion (Venatoren)"
+            ],
+            "beschreibung": "+1 auf alle stärkebasierten Schadenswürfe gegen übernatürlich böse Kreaturen. Der Bonus erhöht sich um +1 für jede erlittene Wunde.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -1352,12 +1360,18 @@
             "name": "Herausragendes Individuum",
             "kategorie": "Hintergrund",
             "rang": "A",
-            "voraussetzungen": [],
-            "beschreibung": "Maskierte-Kreuzritter-Talent: Gewährt ein freies Kampftalent ungeachtet der Rangvoraussetzungen. Alle anderen Voraussetzungen müssen erfüllt werden. Nur einmal wählbar.",
+            "voraussetzungen": [
+                "Fraktion (Maskierte Kreuzritter)"
+            ],
+            "beschreibung": "Gewährt ein freies Kampftalent ungeachtet der Rangvoraussetzungen (beim Wählen „Trotzdem auswählen“). Alle anderen Voraussetzungen müssen erfüllt sein. Nur einmal wählbar.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": true,
+            "effekt": {
+                "freie_talente": 1
+            },
+            "mehrfach": false
         },
         "Höllenfeuer": {
             "name": "Höllenfeuer",
@@ -1504,7 +1518,50 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": true,
+            "wahl": {
+                "typ": "liste",
+                "anzahl": 1,
+                "bezeichnung": "Monsterart",
+                "optionen": {
+                    "Dämonen": {
+                        "rang": "A",
+                        "beschreibung": "Höllenwesen und ihre Diener"
+                    },
+                    "Geister": {
+                        "rang": "A",
+                        "beschreibung": "Spukgestalten und ätherische Wesen"
+                    },
+                    "Hybride": {
+                        "rang": "A",
+                        "beschreibung": "Mischwesen aus Mensch und Tier"
+                    },
+                    "Konstrukte": {
+                        "rang": "A",
+                        "beschreibung": "Frankensteins Monster, Golems, Automaten"
+                    },
+                    "Lykanthropen": {
+                        "rang": "A",
+                        "beschreibung": "Werwölfe und andere Wertiere"
+                    },
+                    "Mumien": {
+                        "rang": "A",
+                        "beschreibung": "Untote des alten Ägypten"
+                    },
+                    "Tiere": {
+                        "rang": "A",
+                        "beschreibung": "Natürliche und monströse Tiere"
+                    },
+                    "Vampire": {
+                        "rang": "A",
+                        "beschreibung": "Vampire und ihre Brut"
+                    },
+                    "Zombies": {
+                        "rang": "A",
+                        "beschreibung": "Wiedergänger und Ghule"
+                    }
+                }
+            }
         },
         "Killerinstinkt": {
             "name": "Killerinstinkt",
@@ -1560,7 +1617,10 @@
             "name": "Koryphäe der Fraktion",
             "kategorie": "Sozial",
             "rang": "H",
-            "voraussetzungen": [],
+            "voraussetzungen": [
+                "Verteidiger der Fraktion",
+                "Status 4+"
+            ],
             "beschreibung": "+2 auf Überreden-Proben bei befreundeten Rippern und deren Verbündeten (außer feindlich gesonnenen Logen). Gefallen von allen diesen Personen kosten einen Punkt weniger (Minimum 1).",
             "neue_maechte": 0,
             "machtpunkte": 0,
@@ -1611,8 +1671,10 @@
             "name": "Lied des Heiligen Georg",
             "kategorie": "Hintergrund",
             "rang": "A",
-            "voraussetzungen": [],
-            "beschreibung": "Orden-Talent: Als Aktion einige Zeilen singen. Alle Angeschlagenen Verbündeten innerhalb von 10\" legen als freie Aktion eine sofortige Willenskraftprobe ab, um sich zu erholen.",
+            "voraussetzungen": [
+                "Fraktion (Orden des Heiligen Georg)"
+            ],
+            "beschreibung": "Als Aktion einige Zeilen singen: Alle Angeschlagenen Verbündeten innerhalb von 10\" legen als freie Aktion sofort eine Willenskraftprobe ab, um sich zu erholen.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -1762,7 +1824,54 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": true,
+            "wahl": {
+                "typ": "liste",
+                "anzahl": 1,
+                "bezeichnung": "Monsterart",
+                "optionen": {
+                    "Dämonen": {
+                        "rang": "A",
+                        "beschreibung": "Höllenwesen und ihre Diener"
+                    },
+                    "Geister": {
+                        "rang": "A",
+                        "beschreibung": "Spukgestalten und ätherische Wesen"
+                    },
+                    "Hybride": {
+                        "rang": "A",
+                        "beschreibung": "Mischwesen aus Mensch und Tier"
+                    },
+                    "Konstrukte": {
+                        "rang": "A",
+                        "beschreibung": "Frankensteins Monster, Golems, Automaten"
+                    },
+                    "Lykanthropen": {
+                        "rang": "A",
+                        "beschreibung": "Werwölfe und andere Wertiere"
+                    },
+                    "Mumien": {
+                        "rang": "A",
+                        "beschreibung": "Untote des alten Ägypten"
+                    },
+                    "Tiere": {
+                        "rang": "A",
+                        "beschreibung": "Natürliche und monströse Tiere"
+                    },
+                    "Vampire": {
+                        "rang": "A",
+                        "beschreibung": "Vampire und ihre Brut"
+                    },
+                    "Zombies": {
+                        "rang": "A",
+                        "beschreibung": "Wiedergänger und Ghule"
+                    },
+                    "Spruchzauberer": {
+                        "rang": "A",
+                        "beschreibung": "Hexen, Kultisten, Schwarzmagier; schließt die Macht Furcht ein"
+                    }
+                }
+            }
         },
         "Monsterschlächter": {
             "name": "Monsterschlächter",
@@ -1775,7 +1884,54 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": true,
+            "wahl": {
+                "typ": "liste",
+                "anzahl": 1,
+                "bezeichnung": "Monsterart",
+                "optionen": {
+                    "Dämonen": {
+                        "rang": "A",
+                        "beschreibung": "Höllenwesen und ihre Diener"
+                    },
+                    "Geister": {
+                        "rang": "A",
+                        "beschreibung": "Spukgestalten und ätherische Wesen"
+                    },
+                    "Hybride": {
+                        "rang": "A",
+                        "beschreibung": "Mischwesen aus Mensch und Tier"
+                    },
+                    "Konstrukte": {
+                        "rang": "A",
+                        "beschreibung": "Frankensteins Monster, Golems, Automaten"
+                    },
+                    "Lykanthropen": {
+                        "rang": "A",
+                        "beschreibung": "Werwölfe und andere Wertiere"
+                    },
+                    "Mumien": {
+                        "rang": "A",
+                        "beschreibung": "Untote des alten Ägypten"
+                    },
+                    "Tiere": {
+                        "rang": "A",
+                        "beschreibung": "Natürliche und monströse Tiere"
+                    },
+                    "Vampire": {
+                        "rang": "A",
+                        "beschreibung": "Vampire und ihre Brut"
+                    },
+                    "Zombies": {
+                        "rang": "A",
+                        "beschreibung": "Wiedergänger und Ghule"
+                    },
+                    "Spruchzauberer": {
+                        "rang": "A",
+                        "beschreibung": "Hexen, Kultisten, Schwarzmagier; schließt die Macht Furcht ein"
+                    }
+                }
+            }
         },
         "Mut": {
             "name": "Mut",
@@ -1831,8 +1987,10 @@
             "name": "Mystischer Pakt",
             "kategorie": "Hintergrund",
             "rang": "A",
-            "voraussetzungen": [],
-            "beschreibung": "Rosenkreuzer-Talent: Nutze die Regeln für das Talent Seelenentzug aus SWAE. Eine Stufe Erschöpfung in Kauf nehmen und dafür 5 Machtpunkte erhalten.",
+            "voraussetzungen": [
+                "Fraktion (Rosenkreuzer)"
+            ],
+            "beschreibung": "Wie Seelenentzug, aber ohne dessen Voraussetzungen: Der Rosenkreuzer nimmt eine Stufe Erschöpfung in Kauf und erhält dafür 5 Machtpunkte. Er kann sie auch für eine Macht ausgeben, deren Empfänger er ist.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -1948,7 +2106,7 @@
             "kategorie": "Hintergrund",
             "rang": "A",
             "voraussetzungen": [],
-            "beschreibung": "Dreifaches Startkapital und hohes Jahreseinkommen. In Rippers erhält der Held zusätzlich +1 auf seinen Status.",
+            "beschreibung": "Dreifaches Startkapital und +1 auf den Status. Das monatliche Einkommen richtet sich nach dem Status.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -1996,11 +2154,12 @@
             "kategorie": "Hintergrund",
             "rang": "A",
             "voraussetzungen": [],
-            "beschreibung": "Der Held startet mit bis zu seiner halben Stabilität (aufgerundet) an Rippertech. Dies reduziert die Stabilität um den entsprechenden Betrag.",
+            "beschreibung": "Der Held startet mit Rippertech im Wert von bis zu seiner halben Stabilität (aufgerundet). Die Implantate stehen kostenlos bei der Ausrüstung unter „Rippertech“; ihr Modifikator wird von der Stabilität abgezogen.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": true,
+            "mehrfach": false
         },
         "Rohling": {
             "name": "Rohling",
@@ -2072,7 +2231,7 @@
             "kategorie": "Sozial",
             "rang": "A",
             "voraussetzungen": [
-                "Reich"
+                "Adelig oder Reich"
             ],
             "beschreibung": "Liebling der viktorianischen Gesellschaft. +1 zusätzlicher Gefallen bei Erhalt. Skandale benötigen einen zusätzlichen Gefallen zum Vertuschen. Verliert jeden Monat ohne soziale Funktion einen Gefallen.",
             "neue_maechte": 0,
@@ -2384,7 +2543,7 @@
             "voraussetzungen": [
                 "Reich"
             ],
-            "beschreibung": "Fünffaches Startkapital und sehr hohes Jahreseinkommen. In Rippers erhält der Held zusätzlich +1 auf seinen Status (insgesamt +2 in Kombination mit Reich).",
+            "beschreibung": "Fünffaches Startkapital und zusätzlich +1 auf den Status (insgesamt +2 mit Reich). Das monatliche Einkommen richtet sich nach dem Status.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -2554,7 +2713,8 @@
             "kategorie": "Sozial",
             "rang": "F",
             "voraussetzungen": [
-                "Überreden W6"
+                "Überreden W6",
+                "Status 3+"
             ],
             "beschreibung": "Wohlbekanntes Fraktionsmitglied. Gefallen bei Mitgliedern der eigenen Fraktion kosten einen Punkt weniger (Minimum 1).",
             "neue_maechte": 0,
@@ -2605,8 +2765,10 @@
             "name": "Vorbild",
             "kategorie": "Sozial",
             "rang": "V",
-            "voraussetzungen": [],
-            "beschreibung": "Wenn dieser Charakter einem anderen einen Bennie gibt und dieser für eine Eigenschaftsprobe (inkl. Schaden wegstecken) verwendet wird, erhält der Empfänger +2 auf das Endergebnis. Kumulativ zu Elan.",
+            "voraussetzungen": [
+                "Selbstlos"
+            ],
+            "beschreibung": "Gibt dieser Charakter einem anderen einen Benny und wird dieser für eine Eigenschaftsprobe (auch Schaden wegstecken) verwendet, erhält der Empfänger +2 auf das Endergebnis. Kumulativ zu Elan.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -2653,8 +2815,10 @@
             "name": "Wer wagt, gewinnt",
             "kategorie": "Hintergrund",
             "rang": "A",
-            "voraussetzungen": [],
-            "beschreibung": "Frazers-Streiter-Talent: Der Charakter beginnt jede Spielsitzung mit einem zusätzlichen Bennie.",
+            "voraussetzungen": [
+                "Fraktion (Frazers Streiter)"
+            ],
+            "beschreibung": "Der Charakter beginnt jede Spielsitzung mit einem zusätzlichen Benny.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -2693,10 +2857,9 @@
             "voraussetzungen": [
                 "Heimlichkeit W6",
                 "Überleben W6",
-                "Überleben W6",
                 "Wahrnehmung W6"
             ],
-            "beschreibung": "+2 gegen Effekte eines Werwolfheulens. Ignoriert das Merkmal \"An die Kehle gehen\". +2 auf Heimlichkeits-, Spuren-lesen- und Wahrnehmungsproben beim Jagen von Werwölfen und Wölfen. Kumulativ zu anderen Talenten.",
+            "beschreibung": "+2, um den Effekten eines Werwolfheulens zu widerstehen. Ignoriert das Merkmal „An die Kehle gehen“ jeder Kreatur. +2 auf Heimlichkeit, Überleben (Spuren lesen) und Wahrnehmung beim Jagen von Werwölfen und Wölfen. Kumulativ zu Talenten wie Naturbursche.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -2735,7 +2898,7 @@
             "kategorie": "Hintergrund",
             "rang": "A",
             "voraussetzungen": [],
-            "beschreibung": "Der Charakter ignoriert einen Punkt Abzüge beim Widerstand gegen natürliche Erschöpfung durch Umgebungseinflüsse (Hitze, Kälte etc.).",
+            "beschreibung": "Der Charakter hat sich an eine fremde Kultur angepasst. Er ignoriert einen Punkt Abzüge beim Widerstand gegen natürliche Erschöpfung durch Umgebungseinflüsse (Hitze, Kälte usw.) und erhält +2 auf Überreden bei den Einheimischen, gilt aber weiter als Außenseiter.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -2882,7 +3045,7 @@
             "name": "Berüchtigt",
             "stufe": "leicht",
             "punkte": 1,
-            "beschreibung": "Der Charakter ist bekannt dafür, ein Schurke oder Halunke zu sein. Leute in den gleichen sozialen Kreisen meiden es, sich zu sehr mit ihm abzugeben. Alle Kosten beim Einfordern eines Gefallens werden verdoppelt.",
+            "beschreibung": "Der Charakter ist als Schurke oder Halunke bekannt, und Leute seiner Kreise meiden ihn. Alle Kosten beim Einfordern eines Gefallens werden verdoppelt.",
             "ausgewaehlt": false,
             "aktiv": true,
             "custom": false
@@ -2936,7 +3099,7 @@
             "name": "Chauvinist",
             "stufe": "leicht",
             "punkte": 1,
-            "beschreibung": "Der Charakter hält seine eigene Kultur für weit überlegen. –2 auf Überreden-Proben im Umgang mit anderen Kulturen. Kann Anführer-Talente bei Fremden nicht anwenden.",
+            "beschreibung": "Der Charakter hält seine eigene Kultur für weit überlegen. –2 auf Überreden im Umgang mit anderen Kulturen. Seine Anführertalente wirken bei „Fremden“ nicht, und er profitiert nicht von deren, bis er mindestens eine Woche mit ihnen gearbeitet hat.",
             "ausgewaehlt": false,
             "aktiv": true,
             "custom": false
@@ -2945,7 +3108,7 @@
             "name": "Chauvinist",
             "stufe": "schwer",
             "punkte": 2,
-            "beschreibung": "Der Charakter hält seine eigene Kultur für weit überlegen. –4 auf Überreden-Proben im Umgang mit anderen Kulturen. Kann Anführer-Talente bei Fremden nicht anwenden.",
+            "beschreibung": "Der Charakter hält seine eigene Kultur für weit überlegen. –4 auf Überreden im Umgang mit anderen Kulturen. Seine Anführertalente wirken bei „Fremden“ nicht, und er profitiert nicht von deren, bis er mindestens eine Woche mit ihnen gearbeitet hat.",
             "ausgewaehlt": false,
             "aktiv": true,
             "custom": false
@@ -3413,7 +3576,7 @@
             "name": "Schreihals",
             "stufe": "leicht",
             "punkte": 1,
-            "beschreibung": "Schreit bei fehlgeschlagenen Furchtproben los und alarmiert möglicherweise Feinde.",
+            "beschreibung": "Bei jeder misslungenen Furchtprobe schreit der Charakter in den höchsten Tönen. Das kann weitere Feinde anlocken; alle in einer großen Schablone um ihn erleiden –1 auf ihre eigene Furchtprobe.",
             "ausgewaehlt": false,
             "aktiv": true,
             "custom": false
@@ -3593,7 +3756,7 @@
             "name": "Verflucht",
             "stufe": "schwer",
             "punkte": 2,
-            "beschreibung": "Nur in Settings mit Wundern. Hilfreiche magische Effekte erleiden -2 auf die arkane Fertigkeitsprobe. Bei Kritischem Fehlschlag wird der Wirker Betäubt.",
+            "beschreibung": "Der Charakter hat eine dunkle Macht übers Ohr gehauen und trägt ihr Mal. Er kann niemals nützliche Segnungen erhalten, etwa durch den Arkanen Hintergrund (Wunder).",
             "ausgewaehlt": false,
             "aktiv": true,
             "custom": false
@@ -3702,6 +3865,33 @@
             "stufe": "leicht",
             "punkte": 1,
             "beschreibung": "Der Held hat eine Schwäche gegenüber einem bestimmten Material (Kaltes Eisen, Holz, Silber, Sonnenlicht, Salz oder Feuer). Er kann dieses Material nicht verwenden und dessen Berührung nicht ertragen. Waffen aus diesem Material verursachen +4 Schaden. Kann mehrfach gewählt werden (jedes Mal andere Schwäche).",
+            "ausgewaehlt": false,
+            "aktiv": true,
+            "custom": false
+        },
+        "Nichtschwimmer": {
+            "name": "Nichtschwimmer",
+            "stufe": "leicht",
+            "punkte": 1,
+            "beschreibung": "-2 auf Athletik-Würfe zum Schwimmen. Bewegungsweite im Wasser halbiert.",
+            "ausgewaehlt": false,
+            "aktiv": true,
+            "custom": false
+        },
+        "Zwei linke Hände": {
+            "name": "Zwei linke Hände",
+            "stufe": "leicht",
+            "punkte": 1,
+            "beschreibung": "Der Charakter ist ungeschickt mit den Händen und erleidet -2 bei Fertigkeitswürfen, die Fingerfertigkeit erfordern.",
+            "ausgewaehlt": false,
+            "aktiv": true,
+            "custom": false
+        },
+        "Zerbrechlich": {
+            "name": "Zerbrechlich",
+            "stufe": "leicht",
+            "punkte": 1,
+            "beschreibung": "Der Charakter ist körperlich schwach oder zerbrechlich gebaut und erleidet +1 Schaden durch alle Angriffe.",
             "ausgewaehlt": false,
             "aktiv": true,
             "custom": false
@@ -4412,7 +4602,7 @@
         },
         "Bannung": {
             "name": "Bannung",
-            "rang": "Fortgeschritten",
+            "rang": "F",
             "machtpunkte": 3,
             "reichweite": "Willenskraft",
             "dauer": "Sofort",
@@ -4424,7 +4614,7 @@
         },
         "Bindung": {
             "name": "Bindung",
-            "rang": "Veteran",
+            "rang": "V",
             "machtpunkte": 5,
             "reichweite": "Berührung",
             "dauer": "Permanent (bis gebrochen)",
@@ -4436,7 +4626,7 @@
         },
         "Seele entziehen": {
             "name": "Seele entziehen",
-            "rang": "Veteran",
+            "rang": "V",
             "machtpunkte": 5,
             "reichweite": "Berührung",
             "dauer": "Sofort",
@@ -4448,7 +4638,7 @@
         },
         "Geistersicht": {
             "name": "Geistersicht",
-            "rang": "Anfänger",
+            "rang": "A",
             "machtpunkte": 2,
             "reichweite": "Selbst",
             "dauer": "5",
@@ -4460,7 +4650,7 @@
         },
         "Wahnsinn": {
             "name": "Wahnsinn",
-            "rang": "Veteran",
+            "rang": "V",
             "machtpunkte": 3,
             "reichweite": "Verstand",
             "dauer": "Sofort",
@@ -4472,7 +4662,7 @@
         },
         "Geisterkontrolle": {
             "name": "Geisterkontrolle",
-            "rang": "Fortgeschritten",
+            "rang": "F",
             "machtpunkte": 3,
             "reichweite": "Willenskraft",
             "dauer": "5",
@@ -4484,7 +4674,7 @@
         },
         "Düstere Beschwörung": {
             "name": "Düstere Beschwörung",
-            "rang": "Veteran",
+            "rang": "V",
             "machtpunkte": 5,
             "reichweite": "Verstand",
             "dauer": "5",
@@ -4496,7 +4686,7 @@
         },
         "Schutzkreis": {
             "name": "Schutzkreis",
-            "rang": "Fortgeschritten",
+            "rang": "F",
             "machtpunkte": 3,
             "reichweite": "Selbst",
             "dauer": "10 Minuten",
@@ -4508,7 +4698,7 @@
         },
         "Grabeskälte": {
             "name": "Grabeskälte",
-            "rang": "Fortgeschritten",
+            "rang": "F",
             "machtpunkte": 2,
             "reichweite": "Verstand",
             "dauer": "Sofort",
@@ -4520,7 +4710,7 @@
         },
         "Fluchwort": {
             "name": "Fluchwort",
-            "rang": "Fortgeschritten",
+            "rang": "F",
             "machtpunkte": 3,
             "reichweite": "Verstand",
             "dauer": "Bis zur nächsten Steigerung",
@@ -4532,7 +4722,7 @@
         },
         "Zombiemeister": {
             "name": "Zombiemeister",
-            "rang": "Veteran",
+            "rang": "V",
             "machtpunkte": 3,
             "reichweite": "Berührung",
             "dauer": "1 Stunde",
@@ -4544,7 +4734,7 @@
         },
         "Blutmagie": {
             "name": "Blutmagie",
-            "rang": "Fortgeschritten",
+            "rang": "F",
             "machtpunkte": 0,
             "reichweite": "Selbst",
             "dauer": "Sofort",
@@ -4556,7 +4746,7 @@
         },
         "Letzte Ruhe": {
             "name": "Letzte Ruhe",
-            "rang": "Fortgeschritten",
+            "rang": "F",
             "machtpunkte": 3,
             "reichweite": "Berührung",
             "dauer": "Permanent",
@@ -4568,7 +4758,7 @@
         },
         "Geisterruf": {
             "name": "Geisterruf",
-            "rang": "Fortgeschritten",
+            "rang": "F",
             "machtpunkte": 3,
             "reichweite": "Verstand",
             "dauer": "5",
@@ -5290,7 +5480,7 @@
             "kosten": 50,
             "setting": "horror",
             "beschreibung": "Verursacht +4 Schaden gegen Werwölfe und andere silberempfindliche Kreaturen.",
-            "aktiv": true
+            "aktiv": false
         },
         "Silbernitratkugeln (10)": {
             "name": "Silbernitratkugeln (10)",
@@ -5299,7 +5489,7 @@
             "kosten": 100,
             "setting": "horror",
             "beschreibung": "Verursacht +4 Schaden gegen Vampire und Werwölfe.",
-            "aktiv": true
+            "aktiv": false
         },
         "Knoblauchkugeln (10)": {
             "name": "Knoblauchkugeln (10)",
@@ -5308,7 +5498,7 @@
             "kosten": 25,
             "setting": "horror",
             "beschreibung": "Verursacht +2 Schaden gegen Vampire.",
-            "aktiv": true
+            "aktiv": false
         },
         "UV-Kugeln (10)": {
             "name": "UV-Kugeln (10)",
@@ -5317,7 +5507,7 @@
             "kosten": 75,
             "setting": "horror",
             "beschreibung": "Simulieren Sonnenlicht. Verursacht +4 Schaden gegen lichtempfindliche Kreaturen.",
-            "aktiv": true
+            "aktiv": false
         },
         "Kaltes-Eisen-Kugeln (10)": {
             "name": "Kaltes-Eisen-Kugeln (10)",
@@ -5326,7 +5516,7 @@
             "kosten": 50,
             "setting": "horror",
             "beschreibung": "Verursacht +4 Schaden gegen Feen und Dämonen.",
-            "aktiv": true
+            "aktiv": false
         },
         "Geisterjägerpaket": {
             "name": "Geisterjägerpaket",
@@ -5335,7 +5525,7 @@
             "kosten": 500,
             "setting": "horror",
             "beschreibung": "Enthält EMF-Detektor, Infrarotkamera, Salzvorräte, Eisenstaub und Aufnahmegerät.",
-            "aktiv": true
+            "aktiv": false
         },
         "Geisterfalle": {
             "name": "Geisterfalle",
@@ -5344,7 +5534,7 @@
             "kosten": 1000,
             "setting": "horror",
             "beschreibung": "Kann einen Geist oder ätherische Kreatur einfangen. Erfordert eine Okkultismus-Probe.",
-            "aktiv": true
+            "aktiv": false
         },
         "Bewegungsmelder": {
             "name": "Bewegungsmelder",
@@ -5353,7 +5543,7 @@
             "kosten": 200,
             "setting": "horror",
             "beschreibung": "Erfasst Bewegungen im Umkreis von 20''. +2 auf Wahrnehmung in der Dunkelheit.",
-            "aktiv": true
+            "aktiv": false
         },
         "UV-Granate": {
             "name": "UV-Granate",
@@ -5362,7 +5552,7 @@
             "kosten": 100,
             "setting": "horror",
             "beschreibung": "Erzeugt helles UV-Licht in der Mittleren Explosionsschablone. 3W6 Schaden gegen lichtempfindliche Kreaturen.",
-            "aktiv": true
+            "aktiv": false
         },
         "Holzpfähle (5)": {
             "name": "Holzpfähle (5)",
@@ -5371,7 +5561,7 @@
             "kosten": 5,
             "setting": "horror",
             "beschreibung": "Stä+W4 Schaden. Gezielter Schuss ins Herz eines Vampirs: Sofortiger Tod bei Treffer.",
-            "aktiv": true
+            "aktiv": false
         },
         "Weihwasser (Flasche)": {
             "name": "Weihwasser (Flasche)",
@@ -5380,23 +5570,23 @@
             "kosten": 10,
             "setting": "horror",
             "beschreibung": "2W4 Schaden gegen Dämonen, Vampire und andere unheilige Kreaturen. Wurfwaffe, Reichweite 3/6/12.",
-            "aktiv": true
+            "aktiv": false
         },
         "Knoblauch (Bund)": {
             "name": "Knoblauch (Bund)",
-            "kategorie": "Ausrüstung",
+            "kategorie": "Allgemein",
             "gewicht": 0.5,
-            "kosten": 2,
-            "setting": "horror",
+            "kosten": 0.05,
+            "setting": "Rippers",
             "beschreibung": "Hält Vampire auf Distanz. Vampir muss Willenskraftprobe (-2) bestehen, um sich zu nähern.",
             "aktiv": true
         },
         "Heiliges Symbol": {
             "name": "Heiliges Symbol",
-            "kategorie": "Ausrüstung",
-            "gewicht": 0.5,
-            "kosten": 25,
-            "setting": "horror",
+            "kategorie": "Allgemein",
+            "gewicht": 2,
+            "kosten": 1,
+            "setting": "Rippers",
             "beschreibung": "Kann gegen Vampire und Dämonen eingesetzt werden. Der Träger macht eine Glaubensprobe; das Wesen muss mit Willenskraft dagegen bestehen oder ist Abgeschreckt.",
             "aktiv": true
         },
@@ -5407,14 +5597,14 @@
             "kosten": 100,
             "setting": "horror",
             "beschreibung": "Stä+W4. Verursacht +4 Schaden gegen silberempfindliche Kreaturen.",
-            "aktiv": true
+            "aktiv": false
         },
         "Salz (5kg Sack)": {
             "name": "Salz (5kg Sack)",
-            "kategorie": "Ausrüstung",
+            "kategorie": "Allgemein",
             "gewicht": 5,
-            "kosten": 5,
-            "setting": "horror",
+            "kosten": 0.05,
+            "setting": "Rippers",
             "beschreibung": "Kann als Schutzkreis gegen Geister und bestimmte übernatürliche Wesen gelegt werden.",
             "aktiv": true
         },
@@ -5425,7 +5615,7 @@
             "kosten": 150,
             "setting": "horror",
             "beschreibung": "Erkennt elektromagnetische Felder, die auf übernatürliche Aktivität hindeuten. +2 auf Wahrnehmung für Geistererkennung.",
-            "aktiv": true
+            "aktiv": false
         },
         "Kaltes-Eisen-Schwert": {
             "name": "Kaltes-Eisen-Schwert",
@@ -5434,7 +5624,7 @@
             "kosten": 500,
             "setting": "horror",
             "beschreibung": "Stä+W8. Verursacht +4 Schaden gegen Feen und Dämonen.",
-            "aktiv": true
+            "aktiv": false
         },
         "Vampirjäger-Armbrust": {
             "name": "Vampirjäger-Armbrust",
@@ -5443,12 +5633,2422 @@
             "kosten": 350,
             "setting": "horror",
             "beschreibung": "2W6 Schaden, Reichweite 15/30/60. Verschießt Holzpfähle mit Seilzug.",
+            "aktiv": false
+        },
+        "Axt": {
+            "name": "Axt",
+            "kategorie": "Waffe",
+            "gewicht": 1,
+            "kosten": 0.5,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W6",
+            "eigenschaften": {
+                "Schaden": "Stä+W6",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Axt (Silber)": {
+            "name": "Axt (Silber)",
+            "kategorie": "Waffe",
+            "gewicht": 1,
+            "kosten": 1.5,
+            "setting": "Rippers",
+            "beschreibung": "Aus Silber, gegen Kreaturen mit dieser Schwäche",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W6",
+            "eigenschaften": {
+                "Schaden": "Stä+W6",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Axt (Kaltes Eisen)": {
+            "name": "Axt (Kaltes Eisen)",
+            "kategorie": "Waffe",
+            "gewicht": 1,
+            "kosten": 1.0,
+            "setting": "Rippers",
+            "beschreibung": "Aus kaltem Eisen, gegen Kreaturen mit dieser Schwäche",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W6",
+            "eigenschaften": {
+                "Schaden": "Stä+W6",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Bajonett": {
+            "name": "Bajonett",
+            "kategorie": "Waffe",
+            "gewicht": 0.5,
+            "kosten": 0.5,
+            "setting": "Rippers",
+            "beschreibung": "Stä+W6 und Parade +1 wenn an einem Gewehr befestigt, Reichweite 1, Zweihändig",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Dolch/Messer": {
+            "name": "Dolch/Messer",
+            "kategorie": "Waffe",
+            "gewicht": 0.5,
+            "kosten": 0.25,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Dolch/Messer (Silber)": {
+            "name": "Dolch/Messer (Silber)",
+            "kategorie": "Waffe",
+            "gewicht": 0.5,
+            "kosten": 0.75,
+            "setting": "Rippers",
+            "beschreibung": "Aus Silber, gegen Kreaturen mit dieser Schwäche",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Dolch/Messer (Kaltes Eisen)": {
+            "name": "Dolch/Messer (Kaltes Eisen)",
+            "kategorie": "Waffe",
+            "gewicht": 0.5,
+            "kosten": 0.5,
+            "setting": "Rippers",
+            "beschreibung": "Aus kaltem Eisen, gegen Kreaturen mit dieser Schwäche",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Fackel": {
+            "name": "Fackel",
+            "kategorie": "Waffe",
+            "gewicht": 0.5,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "Improvisierte Waffe, Schaden +2 falls brennend, kann das Ziel entzünden. Brennt 4 Stunden, erleuchtet eine mittlere Schablone. Geht bei einem Kritischen Fehlschlag aus",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Holzpflock": {
+            "name": "Holzpflock",
+            "kategorie": "Waffe",
+            "gewicht": 1,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "Für den Kampf angepasst; Pfählen eines Vampirs verlangt einen angesagten Treffer ins Herz",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Kampfstab": {
+            "name": "Kampfstab",
+            "kategorie": "Waffe",
+            "gewicht": 4,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "Parade +1, Reichweite 1, Zweihändig",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Peitsche": {
+            "name": "Peitsche",
+            "kategorie": "Waffe",
+            "gewicht": 1,
+            "kosten": 0.1,
+            "setting": "Rippers",
+            "beschreibung": "Parade –1, Reichweite 2. Bei einer Steigerung erleidet das Ziel Schaden und ist Festgehalten; kein Bonusschaden",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "2",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Rapier": {
+            "name": "Rapier",
+            "kategorie": "Waffe",
+            "gewicht": 1.5,
+            "kosten": 2,
+            "setting": "Rippers",
+            "beschreibung": "Parade +1",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Rapier (Silber)": {
+            "name": "Rapier (Silber)",
+            "kategorie": "Waffe",
+            "gewicht": 1.5,
+            "kosten": 6,
+            "setting": "Rippers",
+            "beschreibung": "Parade +1. Aus Silber, gegen Kreaturen mit dieser Schwäche",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Rapier (Kaltes Eisen)": {
+            "name": "Rapier (Kaltes Eisen)",
+            "kategorie": "Waffe",
+            "gewicht": 1.5,
+            "kosten": 4,
+            "setting": "Rippers",
+            "beschreibung": "Parade +1. Aus kaltem Eisen, gegen Kreaturen mit dieser Schwäche",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Ripperklauen": {
+            "name": "Ripperklauen",
+            "kategorie": "Waffe",
+            "gewicht": 2,
+            "kosten": 3,
+            "setting": "Rippers",
+            "beschreibung": "Parade +1. Kann nicht entwaffnet werden. Anlegen dauert eine Runde (mit Schnellziehen eine Aktion)",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W6",
+            "eigenschaften": {
+                "Schaden": "Stä+W6",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Ripperklauen (Silber)": {
+            "name": "Ripperklauen (Silber)",
+            "kategorie": "Waffe",
+            "gewicht": 2,
+            "kosten": 9,
+            "setting": "Rippers",
+            "beschreibung": "Parade +1. Kann nicht entwaffnet werden. Anlegen dauert eine Runde (mit Schnellziehen eine Aktion). Aus Silber, gegen Kreaturen mit dieser Schwäche",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W6",
+            "eigenschaften": {
+                "Schaden": "Stä+W6",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Ripperklauen (Kaltes Eisen)": {
+            "name": "Ripperklauen (Kaltes Eisen)",
+            "kategorie": "Waffe",
+            "gewicht": 2,
+            "kosten": 6,
+            "setting": "Rippers",
+            "beschreibung": "Parade +1. Kann nicht entwaffnet werden. Anlegen dauert eine Runde (mit Schnellziehen eine Aktion). Aus kaltem Eisen, gegen Kreaturen mit dieser Schwäche",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W6",
+            "eigenschaften": {
+                "Schaden": "Stä+W6",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Säbel": {
+            "name": "Säbel",
+            "kategorie": "Waffe",
+            "gewicht": 2,
+            "kosten": 2,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W6",
+            "eigenschaften": {
+                "Schaden": "Stä+W6",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Säbel (Silber)": {
+            "name": "Säbel (Silber)",
+            "kategorie": "Waffe",
+            "gewicht": 2,
+            "kosten": 6,
+            "setting": "Rippers",
+            "beschreibung": "Aus Silber, gegen Kreaturen mit dieser Schwäche",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W6",
+            "eigenschaften": {
+                "Schaden": "Stä+W6",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Säbel (Kaltes Eisen)": {
+            "name": "Säbel (Kaltes Eisen)",
+            "kategorie": "Waffe",
+            "gewicht": 2,
+            "kosten": 4,
+            "setting": "Rippers",
+            "beschreibung": "Aus kaltem Eisen, gegen Kreaturen mit dieser Schwäche",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W6",
+            "eigenschaften": {
+                "Schaden": "Stä+W6",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Schlagstock": {
+            "name": "Schlagstock",
+            "kategorie": "Waffe",
+            "gewicht": 0.5,
+            "kosten": 0.1,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Schwert": {
+            "name": "Schwert",
+            "kategorie": "Waffe",
+            "gewicht": 4,
+            "kosten": 3,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W8",
+            "eigenschaften": {
+                "Schaden": "Stä+W8",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Schwert (Silber)": {
+            "name": "Schwert (Silber)",
+            "kategorie": "Waffe",
+            "gewicht": 4,
+            "kosten": 9,
+            "setting": "Rippers",
+            "beschreibung": "Aus Silber, gegen Kreaturen mit dieser Schwäche",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W8",
+            "eigenschaften": {
+                "Schaden": "Stä+W8",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Schwert (Kaltes Eisen)": {
+            "name": "Schwert (Kaltes Eisen)",
+            "kategorie": "Waffe",
+            "gewicht": 4,
+            "kosten": 6,
+            "setting": "Rippers",
+            "beschreibung": "Aus kaltem Eisen, gegen Kreaturen mit dieser Schwäche",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W8",
+            "eigenschaften": {
+                "Schaden": "Stä+W8",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Spazierstock": {
+            "name": "Spazierstock",
+            "kategorie": "Waffe",
+            "gewicht": 1,
+            "kosten": 0.5,
+            "setting": "Rippers",
+            "beschreibung": "Parade +1",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Stockdegen": {
+            "name": "Stockdegen",
+            "kategorie": "Waffe",
+            "gewicht": 2.5,
+            "kosten": 2.5,
+            "setting": "Rippers",
+            "beschreibung": "Parade +1. Spazierstock mit verborgenem Rapier; kein Statusabzug für bewaffnetes Reisen",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Stockdegen (Silber)": {
+            "name": "Stockdegen (Silber)",
+            "kategorie": "Waffe",
+            "gewicht": 2.5,
+            "kosten": 7.5,
+            "setting": "Rippers",
+            "beschreibung": "Parade +1. Spazierstock mit verborgenem Rapier; kein Statusabzug für bewaffnetes Reisen. Aus Silber, gegen Kreaturen mit dieser Schwäche",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Stockdegen (Kaltes Eisen)": {
+            "name": "Stockdegen (Kaltes Eisen)",
+            "kategorie": "Waffe",
+            "gewicht": 2.5,
+            "kosten": 5.0,
+            "setting": "Rippers",
+            "beschreibung": "Parade +1. Spazierstock mit verborgenem Rapier; kein Statusabzug für bewaffnetes Reisen. Aus kaltem Eisen, gegen Kreaturen mit dieser Schwäche",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Totschläger": {
+            "name": "Totschläger",
+            "kategorie": "Waffe",
+            "gewicht": 2,
+            "kosten": 0.25,
+            "setting": "Rippers",
+            "beschreibung": "Zählt als unbewaffneter Verteidiger",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Zweihandaxt": {
+            "name": "Zweihandaxt",
+            "kategorie": "Waffe",
+            "gewicht": 6,
+            "kosten": 4,
+            "setting": "Rippers",
+            "beschreibung": "Parade –1, Zweihändig",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W10",
+            "eigenschaften": {
+                "Schaden": "Stä+W10",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "1"
+            }
+        },
+        "Zweihandschwert": {
+            "name": "Zweihandschwert",
+            "kategorie": "Waffe",
+            "gewicht": 6,
+            "kosten": 4,
+            "setting": "Rippers",
+            "beschreibung": "Parade –1, Zweihändig",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W10",
+            "eigenschaften": {
+                "Schaden": "Stä+W10",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Hammer": {
+            "name": "Hammer",
+            "kategorie": "Waffe",
+            "gewicht": 2.5,
+            "kosten": 0.2,
+            "setting": "Rippers",
+            "beschreibung": "Improvisierte Waffe; meist zum Einschlagen von Pflöcken",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Derringer": {
+            "name": "Derringer",
+            "kategorie": "Waffe",
+            "gewicht": 0.25,
+            "kosten": 0.5,
+            "setting": "Rippers",
+            "beschreibung": "Leicht in einer Tasche zu verstecken",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "2W6",
+                "Reichweite": "5/10/20",
+                "FR": 1,
+                "Schuss": 2,
+                "PB": 1
+            }
+        },
+        "Gatlingpistole": {
+            "name": "Gatlingpistole",
+            "kategorie": "Waffe",
+            "gewicht": 3,
+            "kosten": 8,
+            "setting": "Rippers",
+            "beschreibung": "Rotierende Läufe, normaler Rückstoß. Ladehemmung bei einem Kritischen Fehlschlag (1 Aktion zum Beheben)",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "2W6",
+                "Reichweite": "12/24/48",
+                "FR": 2,
+                "Schuss": 12,
+                "PB": 1
+            }
+        },
+        "Pistole": {
+            "name": "Pistole",
+            "kategorie": "Waffe",
+            "gewicht": 1.5,
+            "kosten": 1,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "2W6",
+                "Reichweite": "12/24/48",
+                "FR": 1,
+                "Schuss": 6,
+                "PB": "-"
+            }
+        },
+        "Steinschlosspistole": {
+            "name": "Steinschlosspistole",
+            "kategorie": "Waffe",
+            "gewicht": 1.5,
+            "kosten": 0.5,
+            "setting": "Rippers",
+            "beschreibung": "Nachladen 2, Schwarzpulver",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "2W6+1",
+                "Reichweite": "5/10/20",
+                "FR": 1,
+                "Schuss": 1,
+                "PB": "-"
+            }
+        },
+        "Abgesägte Schrotflinte": {
+            "name": "Abgesägte Schrotflinte",
+            "kategorie": "Waffe",
+            "gewicht": 4,
+            "kosten": 4,
+            "setting": "Rippers",
+            "beschreibung": "Schießen +2 mit Schrot; Schaden 3W6/2W6/1W6 je Reichweite. Mit Kugeln 2W10. Leicht zu verbergen",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "1-3W6",
+                "Reichweite": "5/10/20",
+                "FR": 1,
+                "Schuss": 1,
+                "PB": "-"
+            }
+        },
+        "Donnerbüchse": {
+            "name": "Donnerbüchse",
+            "kategorie": "Waffe",
+            "gewicht": 6,
+            "kosten": 2,
+            "setting": "Rippers",
+            "beschreibung": "Schießen +2 mit Schrot; Schaden 3W6/2W6/1W6 je Reichweite. Improvisierte Munition 1-3W4 ohne Bonus. Nachladen 2, Schwarzpulver",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "1-3W6",
+                "Reichweite": "5/10/20",
+                "FR": 1,
+                "Schuss": 1,
+                "PB": "-"
+            }
+        },
+        "Elefantenbüchse": {
+            "name": "Elefantenbüchse",
+            "kategorie": "Waffe",
+            "gewicht": 6,
+            "kosten": 5,
+            "setting": "Rippers",
+            "beschreibung": "Schnellschussabzug",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "W8",
+            "eigenschaften": {
+                "Schaden": "2W10",
+                "Reichweite": "30/60/120",
+                "FR": 1,
+                "Schuss": 1,
+                "PB": 2
+            }
+        },
+        "Gewehr": {
+            "name": "Gewehr",
+            "kategorie": "Waffe",
+            "gewicht": 5,
+            "kosten": 2,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "W6",
+            "eigenschaften": {
+                "Schaden": "2W8",
+                "Reichweite": "24/48/96",
+                "FR": 1,
+                "Schuss": 8,
+                "PB": 2
+            }
+        },
+        "Muskete": {
+            "name": "Muskete",
+            "kategorie": "Waffe",
+            "gewicht": 5,
+            "kosten": 1,
+            "setting": "Rippers",
+            "beschreibung": "Nachladen 2, Schwarzpulver",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "W6",
+            "eigenschaften": {
+                "Schaden": "2W8+1",
+                "Reichweite": "10/20/40",
+                "FR": 1,
+                "Schuss": 1,
+                "PB": 1
+            }
+        },
+        "Schrotflinte": {
+            "name": "Schrotflinte",
+            "kategorie": "Waffe",
+            "gewicht": 6,
+            "kosten": 4,
+            "setting": "Rippers",
+            "beschreibung": "Schießen +2 mit Schrot; Schaden 3W6/2W6/1W6 je Reichweite. Mit Kugeln 2W10",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "1-3W6",
+                "Reichweite": "12/24/48",
+                "FR": 1,
+                "Schuss": 1,
+                "PB": "-"
+            }
+        },
+        "Armbrust": {
+            "name": "Armbrust",
+            "kategorie": "Waffe",
+            "gewicht": 3,
+            "kosten": 3,
+            "setting": "Rippers",
+            "beschreibung": "Nachladen 1",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "W6",
+            "eigenschaften": {
+                "Schaden": "2W6",
+                "Reichweite": "15/30/60",
+                "FR": 1,
+                "Schuss": 1,
+                "PB": 2
+            }
+        },
+        "Flammenwerfer": {
+            "name": "Flammenwerfer",
+            "kategorie": "Waffe",
+            "gewicht": 15,
+            "kosten": 10,
+            "setting": "Rippers",
+            "beschreibung": "Kann ausgewichen werden. Explodiert bei einem Kritischen Fehlschlag: 5W6 Schaden in einer mittleren Schablone. Tank: Robustheit 10 (2)",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "W8",
+            "eigenschaften": {
+                "Schaden": "2W8",
+                "Reichweite": "Kegel",
+                "FR": 1,
+                "Schuss": 10,
+                "PB": "-"
+            }
+        },
+        "Maschinengewehr": {
+            "name": "Maschinengewehr",
+            "kategorie": "Waffe",
+            "gewicht": 50,
+            "kosten": 50,
+            "setting": "Rippers",
+            "beschreibung": "Kann nicht bewegt und abgefeuert werden",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "-",
+            "eigenschaften": {
+                "Schaden": "2W8+1",
+                "Reichweite": "24/48/96",
+                "FR": 3,
+                "Schuss": 250,
+                "PB": 2
+            },
+            "traglastfrei": true
+        },
+        "Mini-Armbrust": {
+            "name": "Mini-Armbrust",
+            "kategorie": "Waffe",
+            "gewicht": 1.5,
+            "kosten": 1,
+            "setting": "Rippers",
+            "beschreibung": "Nachladen 1, einhändig nutzbar",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "2W4",
+                "Reichweite": "6/12/24",
+                "FR": 1,
+                "Schuss": 1,
+                "PB": 1
+            }
+        },
+        "Pfähler": {
+            "name": "Pfähler",
+            "kategorie": "Waffe",
+            "gewicht": 6,
+            "kosten": 10,
+            "setting": "Rippers",
+            "beschreibung": "Nachladen 2. Wer Angeschlagen wird, ist gepfählt: –2 auf alle Aktionen, bis der Pfahl mit einer Stärkeprobe entfernt ist (selbst mit –2)",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "W8",
+            "eigenschaften": {
+                "Schaden": "2W8+1",
+                "Reichweite": "5/10/20",
+                "FR": 1,
+                "Schuss": 1,
+                "PB": "-"
+            }
+        },
+        "Repetier-Armbrust": {
+            "name": "Repetier-Armbrust",
+            "kategorie": "Waffe",
+            "gewicht": 6,
+            "kosten": 15,
+            "setting": "Rippers",
+            "beschreibung": "Einzelschuss oder vollautomatisch. Magazinwechsel dauert eine Runde",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "W6",
+            "eigenschaften": {
+                "Schaden": "2W6",
+                "Reichweite": "10/20/40",
+                "FR": 3,
+                "Schuss": 36,
+                "PB": 2
+            }
+        },
+        "Netz": {
+            "name": "Netz",
+            "kategorie": "Waffe",
+            "gewicht": 2.5,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "Bei einem Treffer ist das Ziel Festgehalten, bei einer Steigerung Gebunden. Angelhaken: –2 auf Versuche, sich zu befreien",
+            "aktiv": true,
+            "typ": "Wurf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "-",
+                "Reichweite": "3/6/12",
+                "FR": 1,
+                "Schuss": 1,
+                "PB": "-"
+            }
+        },
+        "Wurfmesser": {
+            "name": "Wurfmesser",
+            "kategorie": "Waffe",
+            "gewicht": 0.5,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "Im Nahkampf improvisierte Waffe",
+            "aktiv": true,
+            "typ": "Wurf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "4/8/16",
+                "FR": 1,
+                "Schuss": 1,
+                "PB": "-"
+            }
+        },
+        "Weihwasser (Phiole)": {
+            "name": "Weihwasser (Phiole)",
+            "kategorie": "Waffe",
+            "gewicht": 0.5,
+            "kosten": 0.1,
+            "setting": "Rippers",
+            "beschreibung": "Kleine Schablone. Dämonen weichen mit Geschicklichkeit –2 aus oder erleiden 3 Runden lang –2 auf alle Eigenschaftsproben. Um die Füße verteilt schützt es eine Stunde lang ein Feld",
+            "aktiv": true,
+            "typ": "Wurf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "-",
+                "Reichweite": "3/6/12",
+                "FR": 1,
+                "Schuss": 1,
+                "PB": "-"
+            }
+        },
+        "Lampenöl": {
+            "name": "Lampenöl",
+            "kategorie": "Waffe",
+            "gewicht": 0.5,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "Kleine Schablone, geworfen mit –1. Getränkte Ziele fangen bei Kontakt mit Feuer Feuer. Brennt sonst 8 Stunden in einer Laterne",
+            "aktiv": true,
+            "typ": "Wurf",
+            "mindeststaerke": "W4",
+            "eigenschaften": {
+                "Schaden": "1W10",
+                "Reichweite": "3/6/12",
+                "FR": 1,
+                "Schuss": 1,
+                "PB": "-"
+            }
+        },
+        "Kugeln, mittel (50)": {
+            "name": "Kugeln, mittel (50)",
+            "kategorie": "Munition",
+            "gewicht": 2.5,
+            "kosten": 0.25,
+            "setting": "Rippers",
+            "beschreibung": "Für Pistolen",
+            "aktiv": true
+        },
+        "Kugeln, mittel, Silber (10)": {
+            "name": "Kugeln, mittel, Silber (10)",
+            "kategorie": "Munition",
+            "gewicht": 0.5,
+            "kosten": 0.15,
+            "setting": "Rippers",
+            "beschreibung": "Für Pistolen. Gegen Kreaturen mit Schwäche gegen Silber",
+            "aktiv": true
+        },
+        "Kugeln, mittel, Kaltes Eisen (10)": {
+            "name": "Kugeln, mittel, Kaltes Eisen (10)",
+            "kategorie": "Munition",
+            "gewicht": 0.5,
+            "kosten": 0.1,
+            "setting": "Rippers",
+            "beschreibung": "Für Pistolen. Gegen Kreaturen mit Schwäche gegen kaltes Eisen",
+            "aktiv": true
+        },
+        "Kugeln, groß (50)": {
+            "name": "Kugeln, groß (50)",
+            "kategorie": "Munition",
+            "gewicht": 4,
+            "kosten": 0.5,
+            "setting": "Rippers",
+            "beschreibung": "Für Gewehre oder Schrotflinten",
+            "aktiv": true
+        },
+        "Kugeln, groß, Silber (10)": {
+            "name": "Kugeln, groß, Silber (10)",
+            "kategorie": "Munition",
+            "gewicht": 0.8,
+            "kosten": 0.3,
+            "setting": "Rippers",
+            "beschreibung": "Für Gewehre oder Schrotflinten. Gegen Kreaturen mit Schwäche gegen Silber",
+            "aktiv": true
+        },
+        "Kugeln, groß, Kaltes Eisen (10)": {
+            "name": "Kugeln, groß, Kaltes Eisen (10)",
+            "kategorie": "Munition",
+            "gewicht": 0.8,
+            "kosten": 0.2,
+            "setting": "Rippers",
+            "beschreibung": "Für Gewehre oder Schrotflinten. Gegen Kreaturen mit Schwäche gegen kaltes Eisen",
+            "aktiv": true
+        },
+        "Schrotpatronen, Steinsalz (10)": {
+            "name": "Schrotpatronen, Steinsalz (10)",
+            "kategorie": "Munition",
+            "gewicht": 0.8,
+            "kosten": 0.1,
+            "setting": "Rippers",
+            "beschreibung": "Für Schrotflinten. Ein Würfeltyp weniger Schaden (1-3W4)",
+            "aktiv": true
+        },
+        "Pulver und Kugel (50)": {
+            "name": "Pulver und Kugel (50)",
+            "kategorie": "Munition",
+            "gewicht": 2.5,
+            "kosten": 0.1,
+            "setting": "Rippers",
+            "beschreibung": "Für Schwarzpulverwaffen",
+            "aktiv": true
+        },
+        "Bolzen, Holz (5)": {
+            "name": "Bolzen, Holz (5)",
+            "kategorie": "Munition",
+            "gewicht": 0.5,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "Für Armbrüste",
+            "aktiv": true
+        },
+        "Bolzen, Silber (5)": {
+            "name": "Bolzen, Silber (5)",
+            "kategorie": "Munition",
+            "gewicht": 0.5,
+            "kosten": 0.15,
+            "setting": "Rippers",
+            "beschreibung": "Für Armbrüste. Gegen Kreaturen mit Schwäche gegen Silber",
+            "aktiv": true
+        },
+        "Bolzen, Kaltes Eisen (5)": {
+            "name": "Bolzen, Kaltes Eisen (5)",
+            "kategorie": "Munition",
+            "gewicht": 0.5,
+            "kosten": 0.1,
+            "setting": "Rippers",
+            "beschreibung": "Für Armbrüste. Gegen Kreaturen mit Schwäche gegen kaltes Eisen",
+            "aktiv": true
+        },
+        "Miniaturbolzen, Holz (10)": {
+            "name": "Miniaturbolzen, Holz (10)",
+            "kategorie": "Munition",
+            "gewicht": 0.5,
+            "kosten": 0.1,
+            "setting": "Rippers",
+            "beschreibung": "Für Mini-Armbrüste",
+            "aktiv": true
+        },
+        "Miniaturbolzen, Silber (10)": {
+            "name": "Miniaturbolzen, Silber (10)",
+            "kategorie": "Munition",
+            "gewicht": 0.5,
+            "kosten": 0.3,
+            "setting": "Rippers",
+            "beschreibung": "Für Mini-Armbrüste. Gegen Kreaturen mit Schwäche gegen Silber",
+            "aktiv": true
+        },
+        "Miniaturbolzen, Kaltes Eisen (10)": {
+            "name": "Miniaturbolzen, Kaltes Eisen (10)",
+            "kategorie": "Munition",
+            "gewicht": 0.5,
+            "kosten": 0.2,
+            "setting": "Rippers",
+            "beschreibung": "Für Mini-Armbrüste. Gegen Kreaturen mit Schwäche gegen kaltes Eisen",
+            "aktiv": true
+        },
+        "Pfahl, Holz": {
+            "name": "Pfahl, Holz",
+            "kategorie": "Munition",
+            "gewicht": 0.5,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "Für einen Pfähler",
+            "aktiv": true
+        },
+        "Pfahl, Silber": {
+            "name": "Pfahl, Silber",
+            "kategorie": "Munition",
+            "gewicht": 0.5,
+            "kosten": 0.15,
+            "setting": "Rippers",
+            "beschreibung": "Für einen Pfähler. Gegen Kreaturen mit Schwäche gegen Silber",
+            "aktiv": true
+        },
+        "Pfahl, Kaltes Eisen": {
+            "name": "Pfahl, Kaltes Eisen",
+            "kategorie": "Munition",
+            "gewicht": 0.5,
+            "kosten": 0.1,
+            "setting": "Rippers",
+            "beschreibung": "Für einen Pfähler. Gegen Kreaturen mit Schwäche gegen kaltes Eisen",
+            "aktiv": true
+        },
+        "Trickbolzen (Fesseln)": {
+            "name": "Trickbolzen (Fesseln)",
+            "kategorie": "Munition",
+            "gewicht": 0.5,
+            "kosten": 0.2,
+            "setting": "Rippers",
+            "beschreibung": "Für Armbrüste oder Mini-Armbrüste. Kein Schaden, das Ziel ist Festgehalten (Gebunden bei einer Steigerung)",
+            "aktiv": true
+        },
+        "Trickbolzen (Kletterseil)": {
+            "name": "Trickbolzen (Kletterseil)",
+            "kategorie": "Munition",
+            "gewicht": 0.5,
+            "kosten": 0.2,
+            "setting": "Rippers",
+            "beschreibung": "Für Armbrüste oder Mini-Armbrüste. Zieht ein Kabel hinter sich her, Reichweite 3/6/12. Getroffene erleiden 1W6 Schaden und hängen bei misslungener Stärkeprobe fest",
+            "aktiv": true
+        },
+        "Trickbolzen (Explosiv)": {
+            "name": "Trickbolzen (Explosiv)",
+            "kategorie": "Munition",
+            "gewicht": 0.5,
+            "kosten": 0.4,
+            "setting": "Rippers",
+            "beschreibung": "Für Armbrüste oder Mini-Armbrüste. 2W6 Schaden in einer kleinen Schablone",
+            "aktiv": true
+        },
+        "Trickbolzen (Schlafgas)": {
+            "name": "Trickbolzen (Schlafgas)",
+            "kategorie": "Munition",
+            "gewicht": 0.5,
+            "kosten": 0.4,
+            "setting": "Rippers",
+            "beschreibung": "Für Armbrüste oder Mini-Armbrüste. Lebende in einer kleinen Schablone: Konstitutionsprobe (–2 bei einer Steigerung) oder 1W6 Runden Außer Gefecht",
+            "aktiv": true
+        },
+        "Gaszylinder": {
+            "name": "Gaszylinder",
+            "kategorie": "Munition",
+            "gewicht": 4,
+            "kosten": 0.5,
+            "setting": "Rippers",
+            "beschreibung": "Für einen Flammenwerfer",
+            "aktiv": true
+        },
+        "Magazin für Repetier-Armbrust": {
+            "name": "Magazin für Repetier-Armbrust",
+            "kategorie": "Munition",
+            "gewicht": 4,
+            "kosten": 1,
+            "setting": "Rippers",
+            "beschreibung": "Enthält 36 Bolzen",
+            "aktiv": true
+        },
+        "Kesselplatte": {
+            "name": "Kesselplatte",
+            "kategorie": "Rüstung",
+            "gewicht": 15,
+            "kosten": 4,
+            "setting": "Rippers",
+            "beschreibung": "Stahlplatten im Futter eines schweren Mantels (Mantel nicht enthalten). Verursacht ein Angriff eine Wunde, ist die Platte bei einem geraden Würfelwurf ruiniert",
+            "aktiv": true,
+            "torso": 4,
+            "arme": 1,
+            "beine": 1,
+            "kopf": 0,
+            "mindeststaerke": "W10"
+        },
+        "Kettenweste": {
+            "name": "Kettenweste",
+            "kategorie": "Rüstung",
+            "gewicht": 5,
+            "kosten": 3,
+            "setting": "Rippers",
+            "beschreibung": "Kann unter einem schweren Mantel getragen werden",
+            "aktiv": true,
+            "torso": 2,
+            "arme": 0,
+            "beine": 0,
+            "kopf": 0,
+            "mindeststaerke": "W6"
+        },
+        "Lederkostüm": {
+            "name": "Lederkostüm",
+            "kategorie": "Rüstung",
+            "gewicht": 4,
+            "kosten": 3,
+            "setting": "Rippers",
+            "beschreibung": "Hautenges Kostüm, normalerweise mit Maske",
+            "aktiv": true,
+            "torso": 1,
+            "arme": 1,
+            "beine": 1,
+            "kopf": 1,
+            "mindeststaerke": "W4"
+        },
+        "Lederrüstung": {
+            "name": "Lederrüstung",
+            "kategorie": "Rüstung",
+            "gewicht": 1,
+            "kosten": 1,
+            "setting": "Rippers",
+            "beschreibung": "Leichte Lederweste",
+            "aktiv": true,
+            "torso": 1,
+            "arme": 0,
+            "beine": 0,
+            "kopf": 0,
+            "mindeststaerke": "W4"
+        },
+        "Schwerer Mantel": {
+            "name": "Schwerer Mantel",
+            "kategorie": "Rüstung",
+            "gewicht": 3,
+            "kosten": 2,
+            "setting": "Rippers",
+            "beschreibung": "Langer Mantel aus gehärtetem Leder",
+            "aktiv": true,
+            "torso": 1,
+            "arme": 1,
+            "beine": 1,
+            "kopf": 0,
+            "mindeststaerke": "W4"
+        },
+        "Behälter für Schriftrollen": {
+            "name": "Behälter für Schriftrollen",
+            "kategorie": "Allgemein",
+            "gewicht": 0.5,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Buch (leer, 50 Seiten)": {
+            "name": "Buch (leer, 50 Seiten)",
+            "kategorie": "Allgemein",
+            "gewicht": 1,
+            "kosten": 0.1,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Bürste/Kamm": {
+            "name": "Bürste/Kamm",
+            "kategorie": "Allgemein",
+            "gewicht": 0.25,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Enterhaken und Seil (15 m)": {
+            "name": "Enterhaken und Seil (15 m)",
+            "kategorie": "Allgemein",
+            "gewicht": 1,
+            "kosten": 0.25,
+            "setting": "Rippers",
+            "beschreibung": "Wurfreichweite 2/4/8, hält bis zu 100 kg, +2 auf Athletik beim Klettern",
+            "aktiv": true
+        },
+        "Fächer": {
+            "name": "Fächer",
+            "kategorie": "Allgemein",
+            "gewicht": 0.25,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Fernrohr/Feldstecher": {
+            "name": "Fernrohr/Feldstecher",
+            "kategorie": "Allgemein",
+            "gewicht": 0.5,
+            "kosten": 1,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Fesseln": {
+            "name": "Fesseln",
+            "kategorie": "Allgemein",
+            "gewicht": 1,
+            "kosten": 0.5,
+            "setting": "Rippers",
+            "beschreibung": "Fußfesseln: Bewegungsweite 2. Handfesseln: Hände nicht nutzbar. Robustheit 12, Schlossknacken mit –2",
+            "aktiv": true
+        },
+        "Feuerstein und Stahl": {
+            "name": "Feuerstein und Stahl",
+            "kategorie": "Allgemein",
+            "gewicht": 0.5,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Fläschchen (Keramik)": {
+            "name": "Fläschchen (Keramik)",
+            "kategorie": "Allgemein",
+            "gewicht": 0.5,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "Ein halber Liter, wasserdichter Korken",
+            "aktiv": true
+        },
+        "Galvanische Zelle": {
+            "name": "Galvanische Zelle",
+            "kategorie": "Allgemein",
+            "gewicht": 0.5,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "Betreibt einen Rühmkorffschen Apparat bis zu 24 Stunden",
+            "aktiv": true
+        },
+        "Graphophon": {
+            "name": "Graphophon",
+            "kategorie": "Allgemein",
+            "gewicht": 5,
+            "kosten": 7,
+            "setting": "Rippers",
+            "beschreibung": "Aufnahme- und Abspielgerät",
+            "aktiv": true
+        },
+        "Handwerkszeug": {
+            "name": "Handwerkszeug",
+            "kategorie": "Allgemein",
+            "gewicht": 2.5,
+            "kosten": 5,
+            "setting": "Rippers",
+            "beschreibung": "Tasche für eine bestimmte Tätigkeit, z. B. Arzttasche, Einbruchswerkzeug, Reparaturwerkzeug oder Schminkkoffer. +1 auf passende Proben; bei einem Kritischen Fehlschlag verbraucht",
+            "aktiv": true
+        },
+        "Kamera": {
+            "name": "Kamera",
+            "kategorie": "Allgemein",
+            "gewicht": 2.5,
+            "kosten": 0.2,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Kerzen (Dutzend)": {
+            "name": "Kerzen (Dutzend)",
+            "kategorie": "Allgemein",
+            "gewicht": 2.5,
+            "kosten": 0.25,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Kletterausrüstung": {
+            "name": "Kletterausrüstung",
+            "kategorie": "Allgemein",
+            "gewicht": 3,
+            "kosten": 0.5,
+            "setting": "Rippers",
+            "beschreibung": "Picke, kleiner Hammer und ein Satz Haken",
+            "aktiv": true
+        },
+        "Kleidung, Billig": {
+            "name": "Kleidung, Billig",
+            "kategorie": "Allgemein",
+            "gewicht": 3,
+            "kosten": 0.5,
+            "setting": "Rippers",
+            "beschreibung": "Startgarderobe bei Status 1 oder 2 (kostenlos)",
+            "aktiv": true
+        },
+        "Kleidung, Gewöhnlich": {
+            "name": "Kleidung, Gewöhnlich",
+            "kategorie": "Allgemein",
+            "gewicht": 2.5,
+            "kosten": 1,
+            "setting": "Rippers",
+            "beschreibung": "Startgarderobe bei Status 3 (kostenlos)",
+            "aktiv": true
+        },
+        "Kleidung, Edel": {
+            "name": "Kleidung, Edel",
+            "kategorie": "Allgemein",
+            "gewicht": 2.5,
+            "kosten": 2,
+            "setting": "Rippers",
+            "beschreibung": "Startgarderobe ab Status 4 (kostenlos)",
+            "aktiv": true
+        },
+        "Kompass": {
+            "name": "Kompass",
+            "kategorie": "Allgemein",
+            "gewicht": 0.5,
+            "kosten": 0.5,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Laterne": {
+            "name": "Laterne",
+            "kategorie": "Allgemein",
+            "gewicht": 1,
+            "kosten": 0.15,
+            "setting": "Rippers",
+            "beschreibung": "Leuchtradius bis 4\", brennt 8 Stunden mit einem halben Liter Lampenöl",
+            "aktiv": true
+        },
+        "Ledermappe": {
+            "name": "Ledermappe",
+            "kategorie": "Allgemein",
+            "gewicht": 1,
+            "kosten": 0.15,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Morphium (Dosis)": {
+            "name": "Morphium (Dosis)",
+            "kategorie": "Allgemein",
+            "gewicht": 0.25,
+            "kosten": 0.1,
+            "setting": "Rippers",
+            "beschreibung": "Verringert Abzüge durch Wunden oder Erschöpfung um 2 (eingenommen um 1) für 1W6 Stunden. Macht abhängig",
+            "aktiv": true
+        },
+        "Regenschirm": {
+            "name": "Regenschirm",
+            "kategorie": "Allgemein",
+            "gewicht": 1,
+            "kosten": 0.4,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Reisetasche": {
+            "name": "Reisetasche",
+            "kategorie": "Allgemein",
+            "gewicht": 1,
+            "kosten": 0.2,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Rühmkorffscher Apparat": {
+            "name": "Rühmkorffscher Apparat",
+            "kategorie": "Allgemein",
+            "gewicht": 2.5,
+            "kosten": 5,
+            "setting": "Rippers",
+            "beschreibung": "Tragbare elektrische Lampe, Radius 8\"",
+            "aktiv": true
+        },
+        "Schlafsack": {
+            "name": "Schlafsack",
+            "kategorie": "Allgemein",
+            "gewicht": 2,
+            "kosten": 0.2,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Seil, Hanf (3 m)": {
+            "name": "Seil, Hanf (3 m)",
+            "kategorie": "Allgemein",
+            "gewicht": 1,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Seil, Seide (3 m)": {
+            "name": "Seil, Seide (3 m)",
+            "kategorie": "Allgemein",
+            "gewicht": 0.5,
+            "kosten": 0.1,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Schaufel": {
+            "name": "Schaufel",
+            "kategorie": "Allgemein",
+            "gewicht": 2.5,
+            "kosten": 1,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Schreibzeug": {
+            "name": "Schreibzeug",
+            "kategorie": "Allgemein",
+            "gewicht": 0.5,
+            "kosten": 0.25,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Sonnenbrille": {
+            "name": "Sonnenbrille",
+            "kategorie": "Allgemein",
+            "gewicht": 0.25,
+            "kosten": 0.2,
+            "setting": "Rippers",
+            "beschreibung": "Hebt den Tageslichtabzug eines Retinatransplantats auf",
+            "aktiv": true
+        },
+        "Spiegel": {
+            "name": "Spiegel",
+            "kategorie": "Allgemein",
+            "gewicht": 0.25,
+            "kosten": 0.1,
+            "setting": "Rippers",
+            "beschreibung": "Manche Kreaturen haben kein Spiegelbild",
+            "aktiv": true
+        },
+        "Spitzhacke": {
+            "name": "Spitzhacke",
+            "kategorie": "Allgemein",
+            "gewicht": 2.5,
+            "kosten": 1,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Streichhölzer (grob)": {
+            "name": "Streichhölzer (grob)",
+            "kategorie": "Allgemein",
+            "gewicht": 0.25,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Tabakspfeife": {
+            "name": "Tabakspfeife",
+            "kategorie": "Allgemein",
+            "gewicht": 0.25,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Taschenbuch": {
+            "name": "Taschenbuch",
+            "kategorie": "Allgemein",
+            "gewicht": 0.25,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Taschenuhr": {
+            "name": "Taschenuhr",
+            "kategorie": "Allgemein",
+            "gewicht": 0.25,
+            "kosten": 1,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Trillerpfeife": {
+            "name": "Trillerpfeife",
+            "kategorie": "Allgemein",
+            "gewicht": 0.25,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Wassertasche": {
+            "name": "Wassertasche",
+            "kategorie": "Allgemein",
+            "gewicht": 2.5,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "Gut zwei Liter",
+            "aktiv": true
+        },
+        "Winterdecke": {
+            "name": "Winterdecke",
+            "kategorie": "Allgemein",
+            "gewicht": 2.5,
+            "kosten": 0.15,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Bier, vier Pints": {
+            "name": "Bier, vier Pints",
+            "kategorie": "Allgemein",
+            "gewicht": 2,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Billige Rationen (1 Woche)": {
+            "name": "Billige Rationen (1 Woche)",
+            "kategorie": "Allgemein",
+            "gewicht": 5,
+            "kosten": 1,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Champagner, Flasche": {
+            "name": "Champagner, Flasche",
+            "kategorie": "Allgemein",
+            "gewicht": 1,
+            "kosten": 0.25,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Gin, Flasche": {
+            "name": "Gin, Flasche",
+            "kategorie": "Allgemein",
+            "gewicht": 1,
+            "kosten": 0.1,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Mahlzeit, Gewöhnlich": {
+            "name": "Mahlzeit, Gewöhnlich",
+            "kategorie": "Allgemein",
+            "gewicht": 0.5,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Mahlzeit, Edel": {
+            "name": "Mahlzeit, Edel",
+            "kategorie": "Allgemein",
+            "gewicht": 0.5,
+            "kosten": 0.1,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Wein, Flasche": {
+            "name": "Wein, Flasche",
+            "kategorie": "Allgemein",
+            "gewicht": 1,
+            "kosten": 0.15,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Reitausrüstung (Sattel usw.)": {
+            "name": "Reitausrüstung (Sattel usw.)",
+            "kategorie": "Allgemein",
+            "gewicht": 0,
+            "kosten": 1,
+            "setting": "Rippers",
+            "beschreibung": "",
+            "aktiv": true,
+            "traglastfrei": true
+        },
+        "Wachhund": {
+            "name": "Wachhund",
+            "kategorie": "Tier",
+            "gewicht": 0,
+            "kosten": 2,
+            "setting": "Rippers",
+            "beschreibung": "Werte eines Wolfs",
+            "aktiv": true
+        },
+        "Bluthund": {
+            "name": "Bluthund",
+            "kategorie": "Tier",
+            "gewicht": 0,
+            "kosten": 4,
+            "setting": "Rippers",
+            "beschreibung": "GES W8, VER W6 (T), WIL W8, STÄ W8, KON W8; Heimlichkeit W6, Kämpfen W8, Überleben W12 (nur Geruch), Wahrnehmung W10; BW 6, Parade 6, Robustheit 6; Biss Stä+W4, wittert Übernatürliches in 6\", zwei Angriffe pro Runde ohne Abzug",
+            "aktiv": true
+        },
+        "Kamel": {
+            "name": "Kamel",
+            "kategorie": "Tier",
+            "gewicht": 0,
+            "kosten": 4,
+            "setting": "Rippers",
+            "beschreibung": "GES W6, VER W4 (T), WIL W6, STÄ W12+2, KON W10; Kämpfen W4, Überleben W6, Wahrnehmung W6; BW 8, Parade 4, Robustheit 10; Größe 3, Spucken, Tritt Stä, braucht nur wöchentlich Wasser",
+            "aktiv": true
+        },
+        "Reitpferd": {
+            "name": "Reitpferd",
+            "kategorie": "Tier",
+            "gewicht": 0,
+            "kosten": 5,
+            "setting": "Rippers",
+            "beschreibung": "Gewöhnliches Reitpferd",
+            "aktiv": true
+        },
+        "Ripperpferd": {
+            "name": "Ripperpferd",
+            "kategorie": "Tier",
+            "gewicht": 0,
+            "kosten": 7,
+            "setting": "Rippers",
+            "beschreibung": "GES W8, VER W4 (T), WIL W6, STÄ W12, KON W8; Kämpfen W4, Wahrnehmung W6; BW 10, Parade 4, Robustheit 7; Größe 2, Tritt Stä, +2 auf Furchtproben, spürt Übernatürliches (Ripper mit Stabilität unter 4: –2 auf Reiten)",
+            "aktiv": true
+        },
+        "Dampfbarkasse": {
+            "name": "Dampfbarkasse",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 50,
+            "setting": "Rippers",
+            "beschreibung": "Handhabung –2, Höchstgeschwindigkeit 9 mph, Robustheit 10 (3), Besatzung 1+6. Maschinengewehr am Bug möglich",
+            "aktiv": true
+        },
+        "Einspänner": {
+            "name": "Einspänner",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 10,
+            "setting": "Rippers",
+            "beschreibung": "Handhabung –1, Höchstgeschwindigkeit 16 mph, Robustheit 8, Besatzung 1+2, ein Pferd",
+            "aktiv": true
+        },
+        "Einspänner (Tagesmiete)": {
+            "name": "Einspänner (Tagesmiete)",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 0.05,
+            "setting": "Rippers",
+            "beschreibung": "Handhabung –1, Höchstgeschwindigkeit 16 mph, Robustheit 8, Besatzung 1+2, ein Pferd",
+            "aktiv": true
+        },
+        "Fahrrad": {
+            "name": "Fahrrad",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 1,
+            "setting": "Rippers",
+            "beschreibung": "Handhabung 0, Höchstgeschwindigkeit 12 mph, Robustheit 6 (1), Besatzung 1+1",
+            "aktiv": true
+        },
+        "Gepanzerter Wagen": {
+            "name": "Gepanzerter Wagen",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 25,
+            "setting": "Rippers",
+            "beschreibung": "Handhabung –2, Höchstgeschwindigkeit 12 mph, Robustheit 11 (3), Besatzung 1+2, zwei Pferde. Platz für eine Logeneinrichtung, fünf Passagiere oder eine Tonne Ladung",
+            "aktiv": true
+        },
+        "Kutsche": {
+            "name": "Kutsche",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 20,
+            "setting": "Rippers",
+            "beschreibung": "Handhabung –2, Höchstgeschwindigkeit 14 mph, Robustheit 10 (2), Besatzung 1+4, zwei Pferde",
+            "aktiv": true
+        },
+        "Adrenalbeschleunigung": {
+            "name": "Adrenalbeschleunigung",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –2. Torso. Bewegungsweite +2, Sprintwürfel einen Würfeltyp höher. Mehrfach möglich.",
+            "aktiv": true,
+            "stabilitaet": -2,
+            "effekte": {
+                "bewegungsweite": 2
+            }
+        },
+        "Extrakt: Adrenalbeschleunigung": {
+            "name": "Extrakt: Adrenalbeschleunigung",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –2. Wirkt 10 Minuten, im Kampf 2W6 Runden. Bewegungsweite +2, Sprintwürfel einen Würfeltyp höher.",
+            "aktiv": true
+        },
+        "Antike Organe": {
+            "name": "Antike Organe",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –1. Torso. +2, um Krankheiten und Giften zu widerstehen; viermal schnellere Erholung. 50 % Chance, tödliche oder permanente Wirkungen zu ignorieren.",
+            "aktiv": true,
+            "stabilitaet": -1
+        },
+        "Extrakt: Antike Organe": {
+            "name": "Extrakt: Antike Organe",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –1. Wirkt 10 Minuten, im Kampf 2W6 Runden. +2, um Krankheiten und Giften zu widerstehen; viermal schnellere Erholung. 50 % Chance, tödliche oder permanente Wirkungen zu ignorieren.",
+            "aktiv": true
+        },
+        "Ätherische Gestalt": {
+            "name": "Ätherische Gestalt",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –2. Blut. Macht Unsichtbarkeit mit Willenskraft als arkaner Fertigkeit, 2W6 Runden. Danach eine Stufe Erschöpfung.",
+            "aktiv": true,
+            "stabilitaet": -2
+        },
+        "Extrakt: Ätherische Gestalt": {
+            "name": "Extrakt: Ätherische Gestalt",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –2. Wirkt 10 Minuten, im Kampf 2W6 Runden. Macht Unsichtbarkeit mit Willenskraft als arkaner Fertigkeit, 2W6 Runden. Danach eine Stufe Erschöpfung.",
+            "aktiv": true
+        },
+        "Blut der Verdammten": {
+            "name": "Blut der Verdammten",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –1. Blut. Robustheit +4 gegen Feuer und Hitze, +4 auf Konstitutionsproben gegen deren Auswirkungen.",
+            "aktiv": true,
+            "stabilitaet": -1
+        },
+        "Extrakt: Blut der Verdammten": {
+            "name": "Extrakt: Blut der Verdammten",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –1. Wirkt 10 Minuten, im Kampf 2W6 Runden. Robustheit +4 gegen Feuer und Hitze, +4 auf Konstitutionsproben gegen deren Auswirkungen.",
+            "aktiv": true
+        },
+        "Dämonenhaut": {
+            "name": "Dämonenhaut",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –1. Torso. Natürliche Panzerung +2, kumulativ mit normaler Rüstung. Bei Wunden scheint die Dämonenhaut durch.",
+            "aktiv": true,
+            "stabilitaet": -1,
+            "effekte": {
+                "panzerung": 2
+            }
+        },
+        "Extrakt: Dämonenhaut": {
+            "name": "Extrakt: Dämonenhaut",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –1. Wirkt 10 Minuten, im Kampf 2W6 Runden. Natürliche Panzerung +2, kumulativ mit normaler Rüstung. Bei Wunden scheint die Dämonenhaut durch.",
+            "aktiv": true
+        },
+        "Dämonenhörner": {
+            "name": "Dämonenhörner",
+            "kategorie": "Waffe",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –1. Kopf. Angriff mit den Hörnern ohne Abzug für Mehrfachaktion oder falsche Hand. Nie unbewaffnet, schwer zu verbergen.",
+            "aktiv": true,
+            "unterkategorie": "Rippertech",
+            "typ": "Nahkampf",
+            "mindeststaerke": "-",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            },
+            "stabilitaet": -1
+        },
+        "Extrakt: Dämonenhörner": {
+            "name": "Extrakt: Dämonenhörner",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –1. Wirkt 10 Minuten, im Kampf 2W6 Runden. Angriff mit den Hörnern ohne Abzug für Mehrfachaktion oder falsche Hand. Nie unbewaffnet, schwer zu verbergen.",
+            "aktiv": true
+        },
+        "Eingewebte Muskulatur": {
+            "name": "Eingewebte Muskulatur",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –2. Torso. Stärke einen Würfeltyp höher (Traglast eingerechnet, Würfel bitte selbst beachten). Mehrfach möglich.",
+            "aktiv": true,
+            "stabilitaet": -2,
+            "effekte": {
+                "traglast_kg": 20
+            }
+        },
+        "Extrakt: Eingewebte Muskulatur": {
+            "name": "Extrakt: Eingewebte Muskulatur",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –2. Wirkt 10 Minuten, im Kampf 2W6 Runden. Stärke einen Würfeltyp höher.",
+            "aktiv": true
+        },
+        "Einziehbare Krallen": {
+            "name": "Einziehbare Krallen",
+            "kategorie": "Waffe",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –1. Hände. Verletzen jede Kreatur der Spenderart trotz Unverwundbarkeit.",
+            "aktiv": true,
+            "unterkategorie": "Rippertech",
+            "typ": "Nahkampf",
+            "mindeststaerke": "-",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            },
+            "stabilitaet": -1
+        },
+        "Formbare Visage": {
+            "name": "Formbare Visage",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –3. Kopf. Gesicht und Stimme verändern: 2W6 Runden und eine Verstandprobe. Überreden 1 Punkt besser oder schlechter (2 bei einer Steigerung). Wahrnehmung –4, um die wahre Identität zu erkennen.",
+            "aktiv": true,
+            "stabilitaet": -3
+        },
+        "Extrakt: Formbare Visage": {
+            "name": "Extrakt: Formbare Visage",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –3. Wirkt 10 Minuten, im Kampf 2W6 Runden. Gesicht und Stimme verändern: 2W6 Runden und eine Verstandprobe. Überreden 1 Punkt besser oder schlechter (2 bei einer Steigerung). Wahrnehmung –4, um die wahre Identität zu erkennen.",
+            "aktiv": true
+        },
+        "Frevlerisches Rückgrat": {
+            "name": "Frevlerisches Rückgrat",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –2. Torso. Wirkt wie das Talent Kampfreflexe: +2 auf Erholungsproben gegen Angeschlagen oder Betäubt.",
+            "aktiv": true,
+            "stabilitaet": -2
+        },
+        "Extrakt: Frevlerisches Rückgrat": {
+            "name": "Extrakt: Frevlerisches Rückgrat",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –2. Wirkt 10 Minuten, im Kampf 2W6 Runden. Wirkt wie das Talent Kampfreflexe: +2 auf Erholungsproben gegen Angeschlagen oder Betäubt.",
+            "aktiv": true
+        },
+        "Furienblut": {
+            "name": "Furienblut",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –2. Blut. Eine zusätzliche Aktion pro Runde ohne Mehrfachaktionsabzug (keine zusätzliche Bewegung). Der Träger ist heißblütig und impulsiv (Tick).",
+            "aktiv": true,
+            "stabilitaet": -2
+        },
+        "Extrakt: Furienblut": {
+            "name": "Extrakt: Furienblut",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –2. Wirkt 10 Minuten, im Kampf 2W6 Runden. Eine zusätzliche Aktion pro Runde ohne Mehrfachaktionsabzug (keine zusätzliche Bewegung). Der Träger ist heißblütig und impulsiv (Tick).",
+            "aktiv": true
+        },
+        "Gehärtete Hände": {
+            "name": "Gehärtete Hände",
+            "kategorie": "Waffe",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –1. Hände, einzigartig. Fäuste als unauffällige Waffen. Nie unbewaffnet.",
+            "aktiv": true,
+            "unterkategorie": "Rippertech",
+            "typ": "Nahkampf",
+            "mindeststaerke": "-",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "2"
+            },
+            "stabilitaet": -1
+        },
+        "Extrakt: Gehärtete Hände": {
+            "name": "Extrakt: Gehärtete Hände",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –1. Wirkt 10 Minuten, im Kampf 2W6 Runden. Fäuste als unauffällige Waffen. Nie unbewaffnet.",
+            "aktiv": true
+        },
+        "Geist der Ewigkeit": {
+            "name": "Geist der Ewigkeit",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –3. Gehirn, einzigartig. Kein Abzug von –2 für ungeübte Fertigkeiten, +2 auf Allgemeinwissen.",
+            "aktiv": true,
+            "stabilitaet": -3
+        },
+        "Extrakt: Geist der Ewigkeit": {
+            "name": "Extrakt: Geist der Ewigkeit",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –3. Wirkt 10 Minuten, im Kampf 2W6 Runden. Kein Abzug von –2 für ungeübte Fertigkeiten, +2 auf Allgemeinwissen.",
+            "aktiv": true
+        },
+        "Extrakt: Grabgebräu": {
+            "name": "Extrakt: Grabgebräu",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –1. +2 auf Willenskraftproben. Die Konstitutionsprobe zur Einnahme erleidet zusätzlich –2.",
+            "aktiv": true
+        },
+        "Extrakt: Grässliche Lotion": {
+            "name": "Extrakt: Grässliche Lotion",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –2. Konstitutionsprobe: heilt sofort eine Wunde, bei einer Steigerung zwei, auch nach der Goldenen Stunde. Eine Stufe Erschöpfung für vier Stunden.",
+            "aktiv": true
+        },
+        "Hauptfell": {
+            "name": "Hauptfell",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –2. Kopf, einzigartig. Als Aktion ohne Probe in einen Wolf verwandeln wie mit Gestaltwandeln. Ausrüstung verwandelt sich nicht mit.",
+            "aktiv": true,
+            "stabilitaet": -2
+        },
+        "Extrakt: Hauptfell": {
+            "name": "Extrakt: Hauptfell",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –2. Wirkt 10 Minuten, im Kampf 2W6 Runden. Als Aktion ohne Probe in einen Wolf verwandeln wie mit Gestaltwandeln. Ausrüstung verwandelt sich nicht mit.",
+            "aktiv": true
+        },
+        "Herz des Abgrunds": {
+            "name": "Herz des Abgrunds",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –3. Herz, einzigartig. Jede Stunde eine Genesungsprobe. –1 auf Willenskraftproben, um eine Ripperpsychose zu vermeiden.",
+            "aktiv": true,
+            "stabilitaet": -3
+        },
+        "Hexengalle": {
+            "name": "Hexengalle",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –2. Torso. Vorzüge des Talents Taktiker mit Willenskraft statt Kriegskunst, gelegentliche Visionen. Gegartes Fleisch: Konstitutionsprobe oder eine Stufe Erschöpfung.",
+            "aktiv": true,
+            "stabilitaet": -2
+        },
+        "Hexenherz": {
+            "name": "Hexenherz",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –2. Herz, einzigartig. 10 zusätzliche Machtpunkte für Charaktere mit AH (Magie) (bitte selbst dazurechnen).",
+            "aktiv": true,
+            "stabilitaet": -2
+        },
+        "Extrakt: Hexenherz": {
+            "name": "Extrakt: Hexenherz",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –2. Wirkt 10 Minuten, im Kampf 2W6 Runden. 10 zusätzliche Machtpunkte für Charaktere mit AH (Magie).",
+            "aktiv": true
+        },
+        "Höllenfeuersynapsen": {
+            "name": "Höllenfeuersynapsen",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –2. Gehirn. Verstand einen Würfeltyp höher (Würfel bitte selbst beachten). Mehrfach möglich.",
+            "aktiv": true,
+            "stabilitaet": -2
+        },
+        "Extrakt: Höllenfeuersynapsen": {
+            "name": "Extrakt: Höllenfeuersynapsen",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –2. Wirkt 10 Minuten, im Kampf 2W6 Runden. Verstand einen Würfeltyp höher.",
+            "aktiv": true
+        },
+        "Hypnotische Augen": {
+            "name": "Hypnotische Augen",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –2. Augen, einzigartig. Macht Marionette auf ein sichtbares Ziel innerhalb von 12\" mit Willenskraft als arkaner Fertigkeit. Dabei –1 auf andere Aktionen und halbe Bewegungsweite; endet, wenn der Träger Angeschlagen oder Betäubt wird und nicht sofort einen Benny ausgibt. Danach eine Stufe Erschöpfung.",
+            "aktiv": true,
+            "stabilitaet": -2
+        },
+        "Infernale Faszien": {
+            "name": "Infernale Faszien",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –2. Torso. Als Aktion Tentakel: Alle Benachbarten bestehen Geschicklichkeit –2 oder erleiden 2W6 Schaden. Verursacht Furcht.",
+            "aktiv": true,
+            "stabilitaet": -2
+        },
+        "Karnivorenkiefer": {
+            "name": "Karnivorenkiefer",
+            "kategorie": "Waffe",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –1. Kopf, einzigartig. Reißzähne als freie Aktion; zusätzlicher Biss mit normalem Mehrfachaktionsabzug. Verletzt jede Kreatur der Spenderart trotz Unverwundbarkeit.",
+            "aktiv": true,
+            "unterkategorie": "Rippertech",
+            "typ": "Nahkampf",
+            "mindeststaerke": "-",
+            "eigenschaften": {
+                "Schaden": "Stä+W4",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            },
+            "stabilitaet": -1
+        },
+        "Kiemen": {
+            "name": "Kiemen",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –1. Hals. Aquatisch: kann nicht ertrinken. Athletik gilt beim Schwimmen als einen Würfeltyp höher.",
+            "aktiv": true,
+            "stabilitaet": -1
+        },
+        "Extrakt: Kiemen": {
+            "name": "Extrakt: Kiemen",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –1. Wirkt 10 Minuten, im Kampf 2W6 Runden. Aquatisch: kann nicht ertrinken. Athletik gilt beim Schwimmen als einen Würfeltyp höher.",
+            "aktiv": true
+        },
+        "Klauen": {
+            "name": "Klauen",
+            "kategorie": "Waffe",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –1. Hände, einzigartig. Parade +1 wenn keine andere Waffe geführt wird. Kaum zu verbergen: –4 auf Überreden bei allen, die das nicht gewohnt sind.",
+            "aktiv": true,
+            "unterkategorie": "Rippertech",
+            "typ": "Nahkampf",
+            "mindeststaerke": "-",
+            "eigenschaften": {
+                "Schaden": "Stä+W6",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            },
+            "stabilitaet": -1
+        },
+        "Limbische Bindung": {
+            "name": "Limbische Bindung",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –2. Torso. Im Kampf eine zusätzliche Aktionskarte, kumulativ mit Kühler Kopf. Mehrfach möglich.",
+            "aktiv": true,
+            "stabilitaet": -2
+        },
+        "Extrakt: Limbische Bindung": {
+            "name": "Extrakt: Limbische Bindung",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –2. Wirkt 10 Minuten, im Kampf 2W6 Runden. Im Kampf eine zusätzliche Aktionskarte, kumulativ mit Kühler Kopf.",
+            "aktiv": true
+        },
+        "Lymphtransplantat": {
+            "name": "Lymphtransplantat",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –1. Torso. Der Charakter altert nicht mehr.",
+            "aktiv": true,
+            "stabilitaet": -1
+        },
+        "Monströse Wildheit": {
+            "name": "Monströse Wildheit",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –2. Gehirn. Ein Kampftalent nach Wahl; alle Voraussetzungen außer anderen Talenten entfallen. Mehrfach möglich, einmal je Talent.",
+            "aktiv": true,
+            "stabilitaet": -2
+        },
+        "Extrakt: Monströse Wildheit": {
+            "name": "Extrakt: Monströse Wildheit",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –2. Wirkt 10 Minuten, im Kampf 2W6 Runden. Ein Kampftalent nach Wahl; alle Voraussetzungen außer anderen Talenten entfallen. Mehrfach möglich, einmal je Talent.",
+            "aktiv": true
+        },
+        "Pechschwarze Körpersäfte": {
+            "name": "Pechschwarze Körpersäfte",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –1. Torso. Kein zusätzlicher Schaden durch angesagte Ziele.",
+            "aktiv": true,
+            "stabilitaet": -1
+        },
+        "Extrakt: Pechschwarze Körpersäfte": {
+            "name": "Extrakt: Pechschwarze Körpersäfte",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –1. Wirkt 10 Minuten, im Kampf 2W6 Runden. Kein zusätzlicher Schaden durch angesagte Ziele.",
+            "aktiv": true
+        },
+        "Pharaonenflechte": {
+            "name": "Pharaonenflechte",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –2. Torso. Talent Arkane Resistenz. Ohne tägliche Creme (£ 1 pro Woche) –1 auf Überreden.",
+            "aktiv": true,
+            "stabilitaet": -2
+        },
+        "Extrakt: Pharaonenflechte": {
+            "name": "Extrakt: Pharaonenflechte",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –2. Wirkt 10 Minuten, im Kampf 2W6 Runden. Talent Arkane Resistenz. Ohne tägliche Creme (£ 1 pro Woche) –1 auf Überreden.",
+            "aktiv": true
+        },
+        "Pheromone": {
+            "name": "Pheromone",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –1. Torso. +2 auf Überreden.",
+            "aktiv": true,
+            "stabilitaet": -1
+        },
+        "Extrakt: Pheromone": {
+            "name": "Extrakt: Pheromone",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –1. Wirkt 10 Minuten, im Kampf 2W6 Runden. +2 auf Überreden.",
+            "aktiv": true
+        },
+        "Retinatransplantat": {
+            "name": "Retinatransplantat",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –1. Augen. Ignoriert Abzüge für schlechte Beleuchtung. Bei Tageslicht –1 auf Wahrnehmung und Fernkampf, außer mit Sonnenbrille oder breitkrempigem Hut.",
+            "aktiv": true,
+            "stabilitaet": -1
+        },
+        "Extrakt: Retinatransplantat": {
+            "name": "Extrakt: Retinatransplantat",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –1. Wirkt 10 Minuten, im Kampf 2W6 Runden. Ignoriert Abzüge für schlechte Beleuchtung. Bei Tageslicht –1 auf Wahrnehmung und Fernkampf, außer mit Sonnenbrille oder breitkrempigem Hut.",
+            "aktiv": true
+        },
+        "Skelettverstärkung": {
+            "name": "Skelettverstärkung",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –2. Torso. Konstitution einen Würfeltyp höher (Robustheit eingerechnet, Würfel bitte selbst beachten). Mehrfach möglich.",
+            "aktiv": true,
+            "stabilitaet": -2,
+            "effekte": {
+                "robustheit": 1
+            }
+        },
+        "Extrakt: Skelettverstärkung": {
+            "name": "Extrakt: Skelettverstärkung",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –2. Wirkt 10 Minuten, im Kampf 2W6 Runden. Konstitution einen Würfeltyp höher.",
+            "aktiv": true
+        },
+        "Tränen der Hekate": {
+            "name": "Tränen der Hekate",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –1. Augen, einzigartig. Böser Blick: vergleichende Willenskraftprobe innerhalb von 12\". Erfolg: Ziel Angeschlagen; Steigerung: dazu 1W6 Stunden eine Stufe Erschöpfung.",
+            "aktiv": true,
+            "stabilitaet": -1
+        },
+        "Extrakt: Tränen der Hekate": {
+            "name": "Extrakt: Tränen der Hekate",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –1. Wirkt 10 Minuten, im Kampf 2W6 Runden. Böser Blick: vergleichende Willenskraftprobe innerhalb von 12\". Erfolg: Ziel Angeschlagen; Steigerung: dazu 1W6 Stunden eine Stufe Erschöpfung.",
+            "aktiv": true
+        },
+        "Übernatürliche Reflexe": {
+            "name": "Übernatürliche Reflexe",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –2. Torso. Geschicklichkeit einen Würfeltyp höher (Würfel bitte selbst beachten). Mehrfach möglich.",
+            "aktiv": true,
+            "stabilitaet": -2
+        },
+        "Extrakt: Übernatürliche Reflexe": {
+            "name": "Extrakt: Übernatürliche Reflexe",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –2. Wirkt 10 Minuten, im Kampf 2W6 Runden. Geschicklichkeit einen Würfeltyp höher.",
+            "aktiv": true
+        },
+        "Vampirische Membranen": {
+            "name": "Vampirische Membranen",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –2. Torso. Gleiten mit bis zu doppelter Bewegungsweite, je 4\" ein 1\" Höhenverlust. Zerreißt die Kleidung.",
+            "aktiv": true,
+            "stabilitaet": -2
+        },
+        "Verfügung der Vettel": {
+            "name": "Verfügung der Vettel",
+            "kategorie": "Rippertech",
+            "gewicht": 0,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Modifikator –3. Gehirn. Als Aktion mit Willenskraft einen kleinen Schwarm beschwören und lenken (mittlere Schablone bei einer Steigerung).",
+            "aktiv": true,
+            "stabilitaet": -3
+        },
+        "Extrakt: Verfügung der Vettel": {
+            "name": "Extrakt: Verfügung der Vettel",
+            "kategorie": "Rippertech-Extrakt",
+            "gewicht": 0.1,
+            "kosten": 0,
+            "setting": "Rippers",
+            "beschreibung": "Eine Dosis. Bereitmachen 1 Aktion, dann Konstitutionsprobe –3. Wirkt 10 Minuten, im Kampf 2W6 Runden. Als Aktion mit Willenskraft einen kleinen Schwarm beschwören und lenken (mittlere Schablone bei einer Steigerung).",
             "aktiv": true
         }
     },
     "settingregeln": {
         "erweiterte_furchteffekte": true,
-        "geistige_stabilitaet": true,
+        "geistige_stabilitaet": false,
         "ritualmagie": true,
         "bannkreise_und_bindungen": true,
         "schwierige_heilung": false,
@@ -5473,11 +8073,6 @@
         "helden_sterben_nie": false,
         "narrenglueck": false
     },
-    "waehrung": {
-        "name": "Britisches Pfund Sterling",
-        "symbol": "£",
-        "startkapital": 5,
-        "beschreibung": "Die übliche Währung in Rippers ist das britische Pfund Sterling (£). £1 entspricht etwa 00 in modernem Geld. £1 = 20 Schillinge, 1 Schilling = 12 Pennys. Preise sind auf den nächsten Schilling (£0,05) gerundet.",
-        "umrechnung": "£1 = ca.  US (1890er) = ca. 00 modern"
-    }
+    "waehrung": "£",
+    "startgeld": 5
 }

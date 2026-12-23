@@ -395,6 +395,7 @@ def _abgeleitete_werte(bogen: _Bogen, daten: dict, werte: dict, breite: float) -
         "Bennys": werte.get("bennys", 3),
         "Maximale Traglast": f"{werte.get('gesamtgewicht', 0):g} / {werte.get('traglast', 0):g} kg",
     }
+    anzeige.update(werte.get("zusatzwerte") or {})
     if daten.get("char_gen_completed") and werte.get("rang"):
         anzeige["Rang"] = f"{werte['rang']} ({daten.get('aufstiege_gesamt', 0)} Aufstiege)"
 
@@ -409,9 +410,11 @@ def _abgeleitete_werte(bogen: _Bogen, daten: dict, werte: dict, breite: float) -
         if installationen:
             paare.append(("Installationen", installationen))
 
+    # Zusatzwerte wie "2 (Arbeiterklasse)" brauchen mehr Platz
+    wert_breite = (40 if werte.get("zusatzwerte") else 26) * mm
     return [
         bogen.band_flow("Abgeleitete Werte", breite), Spacer(1, 3),
-        bogen.werte_tabelle(paare, breite, 26 * mm),
+        bogen.werte_tabelle(paare, breite, wert_breite),
     ]
 
 

@@ -11,7 +11,7 @@
             "besonderheiten": [
                 "Agil (Geschicklichkeit W6 statt W4, Maximum W12+1)",
                 "Athletisch (Athletik W6 statt W4, Maximum W12+1)",
-                "Gleiter (Können bei Abwärtsbewegung für je 1″ vertikaler Bewegung bis zu 2″ horizontal zurücklegen, ohne den Boden zu berühren. Athletikprobe für Manöver — Erfolg = Höhe halten, Steigerung = Höhe gewinnen (aber 2″ Vorwärtsbewegung pro 1″ Steigung eingebüßt). Bei vollständiger Windstille fallen sie wie ein Stein zu Boden.)"
+                "Gleiter (Kein echtes Fliegen: Sinkt gefahrlos mit Bewegungsweite 12 oder weniger, gesteuert mit Athletik. Bei normalem Wind sinkt er nur 1″ pro Runde, überladen deutlich schneller. Bei völliger Windstille fällt er wie ein Stein.)"
             ],
             "sprachen": [
                 "Masaquani",
@@ -85,7 +85,7 @@
                 "Stark (Stärke W8 statt W4, Maximum W12+2)",
                 "Robust (Konstitution W6 statt W4, Maximum W12+1)",
                 "Größe +1 (+1 Robustheit)",
-                "Speckschicht (+2 Panzerung, +4 auf Konstitutionsproben gegen Erschöpfung)",
+                "Speckschicht (+2 Panzerung, bereits eingerechnet; +4 auf Konstitutionsproben gegen Erschöpfung)",
                 "Halbaquatisch (Kann 15 Minuten den Atem anhalten, bevor Ertrinken droht)"
             ],
             "sprachen": [
@@ -115,7 +115,8 @@
                     "halbaquatisch": true
                 },
                 "wahlmoeglichkeiten": {},
-                "groesse_modifikator": 1
+                "groesse_modifikator": 1,
+                "panzerung_bonus": 2
             }
         },
         "Kehana": {
@@ -164,7 +165,7 @@
             "talente": [],
             "besonderheiten": [
                 "Aquatisch (Kann nicht ertrinken, volle Bewegungsweite beim Schwimmen, kann unter Wasser atmen und zaubern)",
-                "Natürliche Begabung (+10 Machtpunkte bei Arkanem Hintergrund, oder 2 freie Talente ohne Arkanen Hintergrund)"
+                "Natürliche Begabung (+10 Machtpunkte mit Arkanem Hintergrund, sonst zwei freie Talente)"
             ],
             "sprachen": [
                 "Masaquani",
@@ -187,7 +188,9 @@
                     "natuerliche_begabung": true,
                     "aussenseiter_leicht": true
                 },
-                "wahlmoeglichkeiten": {}
+                "wahlmoeglichkeiten": {
+                    "natuerliche_begabung": true
+                }
             }
         },
         "Masaquani": {
@@ -253,13 +256,10 @@
                 "Dumm (-2 auf Verstandsproben)",
                 "Zwei linke Hände (-2 auf Proben mit komplizierten Geräten)"
             ],
-            "talente": [
-                "Zäh wie Leder"
-            ],
+            "talente": [],
             "besonderheiten": [
                 "Stark (Stärke W6 statt W4, Maximum W12+1)",
                 "Zäh (Konstitution W6 statt W4, Maximum W12+1)",
-                "Zäh wie Leder (Talent kostenlos erhalten)",
                 "Kämpfer (Kämpfen W6 statt W4, Maximum W12+1)"
             ],
             "sprachen": [
@@ -281,16 +281,18 @@
                 "fertigkeits_startboni": {
                     "Kämpfen": 2
                 },
-                "auto_talente": [
-                    "Zäh wie Leder"
-                ],
+                "auto_talente": [],
                 "spezielle_effekte": {
                     "ahnungslos": true,
                     "aussenseiter_leicht": true,
                     "dumm": true,
                     "zwei_linke_haende": true
                 },
-                "wahlmoeglichkeiten": {}
+                "wahlmoeglichkeiten": {},
+                "fertigkeits_modifier_boni": {
+                    "Allgemeinwissen": -1,
+                    "Wahrnehmung": -1
+                }
             }
         },
         "Scurillian": {
@@ -304,8 +306,8 @@
             "talente": [],
             "besonderheiten": [
                 "Krabbenscheren (Stä+W6 Schaden, beidhändig ohne Mehrfachaktionsabzug, +2 auf Stärkeproben beim Ringkampf)",
-                "Panzergehäuse (+4 Panzerung)",
-                "Scharfer Verstand (+2 auf Allgemeinwissensproben zum Erinnern von Details und Mathematik)",
+                "Panzergehäuse (+4 Panzerung, bereits eingerechnet)",
+                "Scharfer Verstand (+2 auf Allgemeinwissen)",
                 "Teleskopaugen (+2 auf Wahrnehmung gegen Anschleichen, können über Deckung lugen)"
             ],
             "sprachen": [
@@ -329,11 +331,17 @@
                     "formlose_gestalt": true,
                     "sturheit": true,
                     "krabbenscheren": true,
-                    "panzerung_bonus": 4,
                     "scharfer_verstand": true,
-                    "teleskopaugen": true
+                    "teleskopaugen": true,
+                    "panzergehaeuse": true,
+                    "klauen": "W6"
                 },
-                "wahlmoeglichkeiten": {}
+                "wahlmoeglichkeiten": {},
+                "panzerung_bonus": 4,
+                "fertigkeits_modifier_boni": {
+                    "Überreden": -1,
+                    "Allgemeinwissen": 2
+                }
             }
         }
     },
@@ -765,7 +773,7 @@
             "name": "Chauvinistisch",
             "stufe": "leicht",
             "punkte": 1,
-            "beschreibung": "Der Charakter hat eine natürliche Voreingenommenheit gegenüber anderen Völkern und Kulturen. Er erleidet im Umgang einen Malus von -2 und sie dürfen nicht von seinen Anführertalenten profitieren.",
+            "beschreibung": "Der Charakter hält seine eigene Kultur für die beste und macht andere schlecht. –1 auf Überredenproben gegenüber anderen Völkern und Kulturen, und sie profitieren nicht von seinen Anführertalenten.",
             "ausgewaehlt": false,
             "aktiv": true,
             "custom": false
@@ -774,7 +782,7 @@
             "name": "Chauvinistisch",
             "stufe": "schwer",
             "punkte": 2,
-            "beschreibung": "Der Charakter hat eine natürliche Voreingenommenheit gegenüber anderen Völkern und Kulturen. Er erleidet im Umgang einen Malus von -4 und sie dürfen nicht von seinen Anführertalenten profitieren.",
+            "beschreibung": "Der Charakter hält seine eigene Kultur für die beste und macht andere schlecht. –2 auf Überredenproben gegenüber anderen Völkern und Kulturen, und sie profitieren nicht von seinen Anführertalenten.",
             "ausgewaehlt": false,
             "aktiv": true,
             "custom": false
@@ -1216,7 +1224,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Meisterlicher Alchemist": {
             "name": "Meisterlicher Alchemist",
@@ -1230,7 +1238,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Grabgesang": {
             "name": "Grabgesang",
@@ -1243,7 +1251,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Heldentum inspirieren": {
             "name": "Heldentum inspirieren",
@@ -1257,7 +1265,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Instrument": {
             "name": "Instrument",
@@ -1270,7 +1278,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Beschwörung": {
             "name": "Beschwörung",
@@ -1283,7 +1291,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Arkane Stärkung": {
             "name": "Arkane Stärkung",
@@ -1296,7 +1304,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Ungezügelte Beschwörung": {
             "name": "Ungezügelte Beschwörung",
@@ -1309,7 +1317,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Höhere Beschwörung": {
             "name": "Höhere Beschwörung",
@@ -1322,7 +1330,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Zorn der Hölle": {
             "name": "Zorn der Hölle",
@@ -1335,7 +1343,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Infernale Rüstung": {
             "name": "Infernale Rüstung",
@@ -1348,7 +1356,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Herzholzstab": {
             "name": "Herzholzstab",
@@ -1361,7 +1369,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Wahre Form": {
             "name": "Wahre Form",
@@ -1374,14 +1382,14 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Elementare Absorption": {
             "name": "Elementare Absorption",
             "kategorie": "Elementarmagier",
             "rang": "A",
             "voraussetzungen": [
-                "AH (Elementarmagier)"
+                "AH (Elementarmagie)"
             ],
             "beschreibung": "Erhöht Robustheit um +2 während der Nutzung von Elementarsynergie.",
             "neue_maechte": 0,
@@ -1400,7 +1408,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Böser Blick": {
             "name": "Böser Blick",
@@ -1413,7 +1421,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Hexenzeit": {
             "name": "Hexenzeit",
@@ -1426,7 +1434,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Tödliche Illusion": {
             "name": "Tödliche Illusion",
@@ -1440,7 +1448,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Meisterlicher Illusionist": {
             "name": "Meisterlicher Illusionist",
@@ -1454,7 +1462,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Untote zerstören": {
             "name": "Untote zerstören",
@@ -1467,7 +1475,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Gnade": {
             "name": "Gnade",
@@ -1481,7 +1489,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Unheimliche Inspiration": {
             "name": "Unheimliche Inspiration",
@@ -1494,7 +1502,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Zauberbücher": {
             "name": "Zauberbücher",
@@ -1507,7 +1515,7 @@
             "neue_maechte": 1,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "maechte_bonus_pro_talent": {
                 "Neue Mächte": 1
             }
@@ -1524,7 +1532,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Untoter Vertrauter": {
             "name": "Untoter Vertrauter",
@@ -1537,7 +1545,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Urtümliche Magie": {
             "name": "Urtümliche Magie",
@@ -1550,7 +1558,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Geweihter Fetisch": {
             "name": "Geweihter Fetisch",
@@ -1564,7 +1572,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Konstrukt-Vertrauter": {
             "name": "Konstrukt-Vertrauter",
@@ -1577,7 +1585,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Tüftlerrüstung": {
             "name": "Tüftlerrüstung",
@@ -1590,7 +1598,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Große Macht": {
             "name": "Große Macht",
@@ -1603,7 +1611,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Phänomenale Macht": {
             "name": "Phänomenale Macht",
@@ -1617,7 +1625,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Auserkoren": {
             "name": "Auserkoren",
@@ -2133,7 +2141,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Starke Arkane Resistenz": {
             "name": "Starke Arkane Resistenz",
@@ -2146,7 +2154,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Attraktiv": {
             "name": "Attraktiv",
@@ -3109,7 +3117,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Energieschub": {
             "name": "Energieschub",
@@ -3137,7 +3145,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Kanalisieren": {
             "name": "Kanalisieren",
@@ -3258,7 +3266,7 @@
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Akrobat": {
             "name": "Akrobat",
@@ -3835,13 +3843,37 @@
             "kategorie": "Hintergrund",
             "rang": "A",
             "voraussetzungen": [
-                "Verstand W6"
+                "Verstand W6",
+                "Volk: Kraken oder Masaquani oder Mensch oder Scurillian"
             ],
-            "beschreibung": "Elementarmagier – wähle ein Element: Erde, Feuer, Wasser oder Luft. Arkane Fertigkeit: Zauberei (Verstand). Nur für Kraken, Masaquani, Menschen oder Scurillians.",
+            "beschreibung": "Elementarmagier: Wähle ein Element (Erde, Feuer, Wasser oder Luft). Du kannst nur Mächte deines Elements lernen. Zum Zaubern brauchst du eine freie Hand und musst mindestens flüstern. Arkane Fertigkeit: Zaubern (Verstand)",
             "neue_maechte": 3,
             "machtpunkte": 10,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": true,
+            "wahl": {
+                "typ": "liste",
+                "anzahl": 1,
+                "bezeichnung": "Element",
+                "optionen": {
+                    "Erde": {
+                        "rang": "A",
+                        "beschreibung": "Mächte: Aufheben, Barriere, Beben, Blenden, Chaos, Elementar beschwören, Elementarmanipulation, Geschoss, Graben, Instandsetzen, Machtpunkte entziehen, Schutz, Schutz vor Naturgewalten, Strahl, Tierfreund, Verbannen, Verstricken, Wandkrabbler"
+                    },
+                    "Feuer": {
+                        "rang": "A",
+                        "beschreibung": "Mächte: Aufheben, Barriere, Blenden, Dunkelsicht, Elementar beschwören, Elementarmanipulation, Flächenschlag, Geschoss, Licht/Dunkelheit, Machtpunkte entziehen, Schadensfeld, Schutz vor Naturgewalten, Strahl, Tierfreund, Verbannen, Waffe verbessern"
+                    },
+                    "Wasser": {
+                        "rang": "A",
+                        "beschreibung": "Mächte: Aufheben, Besänftigen, Betäuben, Blenden, Elementar beschwören, Elementarmanipulation, Fernsicht, Geschoss, Heilung, Linderung, Machtpunkte entziehen, Schutz vor Naturgewalten, Strahl, Sturm, Sturm beruhigen, Tierfreund, Verbannen, Wasserwandeln"
+                    },
+                    "Luft": {
+                        "rang": "A",
+                        "beschreibung": "Mächte: Abwehren, Aufheben, Besänftigen, Chaos, Elementar beschwören, Elementarmanipulation, Fliegen, Geschoss, Licht/Dunkelheit, Machtpunkte entziehen, Schutz vor Naturgewalten, Sprachen sprechen, Strahl, Sturm, Sturm beruhigen, Telekinese, Tierfreund, Trägheit/Beschleunigung, Unberührbarkeit, Verbannen, Verwirrung, Zephir"
+                    }
+                }
+            }
         },
         "Beute!": {
             "name": "Beute!",
@@ -3852,7 +3884,7 @@
                 "Schießen W6",
                 "Seefahrt W6"
             ],
-            "beschreibung": "Der Charakter war als Pirat aktiv und besitzt noch einen Teil seiner Beute. Beginnt das Spiel mit einem Wurf auf die Beutetabelle (Königlicher Reichtum).",
+            "beschreibung": "Du warst Pirat und hast noch einen Teil deiner Beute. Du beginnst mit einem Wurf auf „Königlicher Reichtum“ der Beutetabelle; das Artefakt wird zufällig ermittelt.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -3862,8 +3894,10 @@
             "name": "Krakenknochenschwert und -rüstung",
             "kategorie": "Hintergrund",
             "rang": "A",
-            "voraussetzungen": [],
-            "beschreibung": "Der Krake besitzt ein Krakenknochenschwert (Stä+W10, 2 kg) und eine Krakenknochenrüstung (+3 Panzerung Torso/Arme/Kopf, 7,5 kg). Für Nichtkraken nur Stä+W6 und +1 Panzerung.",
+            "voraussetzungen": [
+                "Volk: Kraken"
+            ],
+            "beschreibung": "Du besitzt ein Krakenknochenschwert (Stä+W10, 2 kg) und eine Krakenknochenrüstung (+3 Panzerung an Torso, Armen und Kopf, 7,5 kg). Beides steht kostenlos in der Ausrüstungsliste. In den Händen anderer Völker nur Stä+W6 und +1 Panzerung, und nicht magisch.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -3873,8 +3907,10 @@
             "name": "Natürlicher Schwimmer",
             "kategorie": "Hintergrund",
             "rang": "A",
-            "voraussetzungen": [],
-            "beschreibung": "+2 auf Athletikproben (Schwimmen), +1 auf Schwimmbewegungsweite, kann 50% länger den Atem anhalten. Nicht für aquatische oder halbaquatische Rassen (Kehana, Grael, Scurillian, Kraken, Doreen).",
+            "voraussetzungen": [
+                "Volk: Atani oder Masaquani oder Mensch oder Rotvolk oder Scurillian"
+            ],
+            "beschreibung": "+2 auf Athletikproben (Schwimmen), +1 auf die Bewegungsweite beim Schwimmen, und du hältst den Atem 50 % länger an. Nicht für aquatische oder halbaquatische Völker.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -3918,7 +3954,7 @@
                 "Verstand W8",
                 "Reparieren W8"
             ],
-            "beschreibung": "Kann beschädigte Feuerwaffen reparieren (4 Stunden, halb bei Steigerung). Kann mit Formen Bleikugeln herstellen (12 pro Stunde). Kritische Wunden -2 Abzug, 1W6 Tage.",
+            "beschreibung": "Repariert beschädigte Feuerwaffen (Reparierenprobe, 4 Stunden pro Waffe, bei Steigerung die Hälfte). Stellt mit Büchsenmacherwerkzeug Munition und Schrapnellbomben her.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -4052,11 +4088,35 @@
             "voraussetzungen": [
                 "AH (Elementarmagie)"
             ],
-            "beschreibung": "Erlernt ein zusätzliches Element. Kumulativer Abzug von -1 auf alle Zauberproben pro zusätzlichem Element. Kann nur einmal pro Rang erworben werden. Erzmagier (alle 4 Elemente): Abzüge entfallen.",
+            "beschreibung": "Wähle ein weiteres Element, dessen Mächte du lernen kannst. Jedes zusätzliche Element gibt –1 auf alle Zaubernproben. Wer alle vier Elemente beherrscht, ist Erzmagier, und die Abzüge entfallen. Nur einmal pro Rang wählbar.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": true,
+            "mehrfach": true,
+            "wahl": {
+                "typ": "liste",
+                "anzahl": 1,
+                "bezeichnung": "Element",
+                "optionen": {
+                    "Erde": {
+                        "rang": "A",
+                        "beschreibung": "Mächte: Aufheben, Barriere, Beben, Blenden, Chaos, Elementar beschwören, Elementarmanipulation, Geschoss, Graben, Instandsetzen, Machtpunkte entziehen, Schutz, Schutz vor Naturgewalten, Strahl, Tierfreund, Verbannen, Verstricken, Wandkrabbler"
+                    },
+                    "Feuer": {
+                        "rang": "A",
+                        "beschreibung": "Mächte: Aufheben, Barriere, Blenden, Dunkelsicht, Elementar beschwören, Elementarmanipulation, Flächenschlag, Geschoss, Licht/Dunkelheit, Machtpunkte entziehen, Schadensfeld, Schutz vor Naturgewalten, Strahl, Tierfreund, Verbannen, Waffe verbessern"
+                    },
+                    "Wasser": {
+                        "rang": "A",
+                        "beschreibung": "Mächte: Aufheben, Besänftigen, Betäuben, Blenden, Elementar beschwören, Elementarmanipulation, Fernsicht, Geschoss, Heilung, Linderung, Machtpunkte entziehen, Schutz vor Naturgewalten, Strahl, Sturm, Sturm beruhigen, Tierfreund, Verbannen, Wasserwandeln"
+                    },
+                    "Luft": {
+                        "rang": "A",
+                        "beschreibung": "Mächte: Abwehren, Aufheben, Besänftigen, Chaos, Elementar beschwören, Elementarmanipulation, Fliegen, Geschoss, Licht/Dunkelheit, Machtpunkte entziehen, Schutz vor Naturgewalten, Sprachen sprechen, Strahl, Sturm, Sturm beruhigen, Telekinese, Tierfreund, Trägheit/Beschleunigung, Unberührbarkeit, Verbannen, Verwirrung, Zephir"
+                    }
+                }
+            }
         },
         "Sparsam": {
             "name": "Sparsam",
@@ -4118,7 +4178,7 @@
             "kategorie": "Hintergrund",
             "rang": "A",
             "voraussetzungen": [],
-            "beschreibung": "Erhält Stärkere Arkane Resistenz. Muss alle sechs Monate mindestens einen Magier einfangen und an Torquemada ausliefern.",
+            "beschreibung": "Du trägst das Brandzeichen der Inquisition: Arkane Fertigkeiten gegen dich erleiden –2 (auch die von Verbündeten), magischer Schaden wird um 4 verringert. Du musst alle sechs Monate mindestens einen Magier an Torquemada ausliefern.",
             "neue_maechte": 0,
             "maktpunkte": 0,
             "ausgewaehlt": false,
@@ -4133,7 +4193,7 @@
             "neue_maechte": 0,
             "maktpunkte": 0,
             "ausgewaehlt": false,
-            "aktiv": true
+            "aktiv": false
         },
         "Musketier": {
             "name": "Musketier",
@@ -4155,7 +4215,7 @@
             "voraussetzungen": [
                 "Kämpfen W6"
             ],
-            "beschreibung": "Erhält einen kostenlosen Wiederholwurf, wenn er mit Arkanen Fertigkeiten, Athletik, Kämpfen oder Schießen einen Wurf gegen einen Gegner ablegt (Test). Ersetzt das Trickmanöver.",
+            "beschreibung": "Kostenloser Wiederholungswurf, wenn du einen Gegner mit einer Arkanen Fertigkeit, Athletik, Kämpfen oder Schießen herausforderst (Test).",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -4169,7 +4229,7 @@
                 "Schmutziger Kämpfer",
                 "Kämpfen W8"
             ],
-            "beschreibung": "Ersetzt das Trickmanöver durch den Test: Kann mit Arkanen Fertigkeiten, Athletik, Kämpfen oder Schießen einen Wurf gegen einen Gegner ablegen, um diesen aus dem Gleichgewicht zu bringen oder anderweitig zu behindern.",
+            "beschreibung": "Beschreibe, wie du deinen Gegner herausforderst (Test), und gib einen Benny aus: Du überrumpelst diesen einen Gegner automatisch.",
             "neue_maechte": 0,
             "machtpunkte": 0,
             "ausgewaehlt": false,
@@ -4184,11 +4244,14 @@
             "reichweite": "VER 5",
             "dauer": "5",
             "effekt": "",
-            "beschreibung": "–2/–4 um Empfänger anzugreifen.",
+            "beschreibung": "–2/–4 um Empfänger anzugreifen. (Element: Luft)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Luft"
+            ]
         },
         "Arkaner Schutz": {
             "name": "Arkaner Schutz",
@@ -4200,7 +4263,7 @@
             "beschreibung": "Gegnerische Wirker ziehen –2 (–4 mit Steigerung) ab, wenn sie den Charakter mit Mächten angreifen; verringert Schaden um die gleiche Summe.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Arkanes entdecken/verbergen": {
@@ -4213,7 +4276,7 @@
             "beschreibung": "Entdeckt Magie für Wirkungsdauer 5 oder verbirgt sie für eine Stunde.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Aufheben": {
@@ -4223,11 +4286,17 @@
             "reichweite": "VER",
             "dauer": "Sofort",
             "effekt": "",
-            "beschreibung": "Negiert magische Effekte.",
+            "beschreibung": "Negiert magische Effekte. (Element: alle)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Erde",
+                "Feuer",
+                "Wasser",
+                "Luft"
+            ]
         },
         "Barriere": {
             "name": "Barriere",
@@ -4236,11 +4305,15 @@
             "reichweite": "VER 5",
             "dauer": "5",
             "effekt": "",
-            "beschreibung": "Erschafft Barriere mit 5\" (10 Meter) Länge, 1\" (2 Meter) Höhe und Härte 10.",
+            "beschreibung": "Erschafft Barriere mit 5\" (10 Meter) Länge, 1\" (2 Meter) Höhe und Härte 10. Caribdus: Aus dem Element des Magiers. Feuer hält niemanden auf, verursacht aber 2W6 Schaden beim Durchqueren. (Element: Erde, Feuer)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Erde",
+                "Feuer"
+            ]
         },
         "Betäuben": {
             "name": "Betäuben",
@@ -4249,11 +4322,14 @@
             "reichweite": "VER",
             "dauer": "Sofort",
             "effekt": "",
-            "beschreibung": "Ziel wird Betäubt.",
+            "beschreibung": "Ziel wird Betäubt. (Element: Wasser)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Wasser"
+            ]
         },
         "Blenden": {
             "name": "Blenden",
@@ -4262,11 +4338,16 @@
             "reichweite": "VER",
             "dauer": "Sofort",
             "effekt": "",
-            "beschreibung": "Verursacht bei Opfern Abzüge von –2/–4.",
+            "beschreibung": "Verursacht bei Opfern Abzüge von –2/–4. (Element: Erde, Feuer, Wasser)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Erde",
+                "Feuer",
+                "Wasser"
+            ]
         },
         "Chaos": {
             "name": "Chaos",
@@ -4275,11 +4356,15 @@
             "reichweite": "VER",
             "dauer": "Sofort",
             "effekt": "",
-            "beschreibung": "Ziele in MFS oder Kegel sind Abgelenkt und könnten geschleudert werden.",
+            "beschreibung": "Ziele in MFS oder Kegel sind Abgelenkt und könnten geschleudert werden. Caribdus: Erde: Der Zaubernde braucht Kontakt zu Erde oder Stein. (Element: Erde, Luft)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Erde",
+                "Luft"
+            ]
         },
         "Dunkelsicht": {
             "name": "Dunkelsicht",
@@ -4288,11 +4373,14 @@
             "reichweite": "VER",
             "dauer": "1 Stunde",
             "effekt": "",
-            "beschreibung": "Ignoriere bis zu 4 Punkte Beleuchtungsabzüge, 6 mit Steigerung.",
+            "beschreibung": "Ignoriere bis zu 4 Punkte Beleuchtungsabzüge, 6 mit Steigerung. (Element: Feuer)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Feuer"
+            ]
         },
         "Eigenschaft erhöhen/senken": {
             "name": "Eigenschaft erhöhen/senken",
@@ -4304,7 +4392,7 @@
             "beschreibung": "Erhöht oder senkt Attribut oder Fertigkeit.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Elementarmanipulation": {
@@ -4314,11 +4402,17 @@
             "reichweite": "VER 5",
             "dauer": "5",
             "effekt": "",
-            "beschreibung": "Erlaubt kleinere Manipulationen der Grundelemente.",
+            "beschreibung": "Erlaubt kleinere Manipulationen der Grundelemente. Caribdus: Nur das eigene Element. (Element: alle)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Erde",
+                "Feuer",
+                "Wasser",
+                "Luft"
+            ]
         },
         "Empathie": {
             "name": "Empathie",
@@ -4330,7 +4424,7 @@
             "beschreibung": "Vergleichender Wurf gegen Willenskraft für +1/+2 auf Darbietung, Einschüchtern, Provozieren und Überreden gegen das Ziel.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Fernsicht": {
@@ -4340,11 +4434,14 @@
             "reichweite": "VER 5",
             "dauer": "5",
             "effekt": "",
-            "beschreibung": "Sieht Details auf größere Entfernung; halbiert Entfernungsabzüge bei Steigerung.",
+            "beschreibung": "Sieht Details auf größere Entfernung; halbiert Entfernungsabzüge bei Steigerung. (Element: Wasser)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Wasser"
+            ]
         },
         "Flächenschlag": {
             "name": "Flächenschlag",
@@ -4353,11 +4450,14 @@
             "reichweite": "VER×2",
             "dauer": "Sofort",
             "effekt": "",
-            "beschreibung": "2W6 Schaden in mittlerer Flächenschablone.",
+            "beschreibung": "2W6 Schaden in mittlerer Flächenschablone. (Element: Feuer)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Feuer"
+            ]
         },
         "Fliegen": {
             "name": "Fliegen",
@@ -4366,11 +4466,14 @@
             "reichweite": "VER 5",
             "dauer": "5",
             "effekt": "",
-            "beschreibung": "Ziel fliegt mit Bewegungsweite 12\".",
+            "beschreibung": "Ziel fliegt mit Bewegungsweite 12\". (Element: Luft)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Luft"
+            ]
         },
         "Furcht": {
             "name": "Furcht",
@@ -4382,7 +4485,7 @@
             "beschreibung": "Verursacht Furchtproben.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Gedankenleere": {
@@ -4395,7 +4498,7 @@
             "beschreibung": "Entfernt oder verändert Erinnerungen.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Gedankenlesen": {
@@ -4408,7 +4511,7 @@
             "beschreibung": "Vergleichender Wurf gegen Verstand, um Gedanken zu lesen.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Gedankenverbindung": {
@@ -4421,7 +4524,7 @@
             "beschreibung": "Geistige Verbindung auf 1,5 Kilometer (8 mit Steigerung).",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Geräusch/Stille": {
@@ -4434,7 +4537,7 @@
             "beschreibung": "Erzeugt oder dämpft Geräusche.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Geschoss": {
@@ -4444,11 +4547,17 @@
             "reichweite": "VER×2",
             "dauer": "Sofort",
             "effekt": "",
-            "beschreibung": "Fernkampfangriff mit 2W6.",
+            "beschreibung": "Fernkampfangriff mit 2W6. Caribdus: Für doppelte Machtpunkte zählt das Geschoss als Schwere Waffe. (Element: alle)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Erde",
+                "Feuer",
+                "Wasser",
+                "Luft"
+            ]
         },
         "Gestaltwandeln": {
             "name": "Gestaltwandeln",
@@ -4460,7 +4569,7 @@
             "beschreibung": "Wirker nimmt die Gestalt verschiedener Wesen an.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Graben": {
@@ -4470,11 +4579,14 @@
             "reichweite": "VER 5",
             "dauer": "5",
             "effekt": "",
-            "beschreibung": "Ziel gräbt sich durch die Erde.",
+            "beschreibung": "Ziel gräbt sich durch die Erde. Caribdus: Du verschmilzt mit der Erde und tauchst am Ziel wieder auf. (Element: Erde)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Erde"
+            ]
         },
         "Heilung": {
             "name": "Heilung",
@@ -4483,11 +4595,14 @@
             "reichweite": "B",
             "dauer": "Sofort",
             "effekt": "",
-            "beschreibung": "Stellt Wunden wieder her, die weniger als eine Stunde alt sind.",
+            "beschreibung": "Stellt Wunden wieder her, die weniger als eine Stunde alt sind. (Element: Wasser)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Wasser"
+            ]
         },
         "Illusion": {
             "name": "Illusion",
@@ -4499,7 +4614,7 @@
             "beschreibung": "Erzeugt illusionäre Bilder.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Kriegersegen": {
@@ -4512,7 +4627,7 @@
             "beschreibung": "Gewährt Ziel ein Kampftalent.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Licht/Dunkelheit": {
@@ -4522,11 +4637,15 @@
             "reichweite": "VER 10m",
             "dauer": "10 Minuten",
             "effekt": "",
-            "beschreibung": "Erschafft oder verbannt Beleuchtung.",
+            "beschreibung": "Erschafft oder verbannt Beleuchtung. Caribdus: Feuer: nur Licht (eine Fackel ohne Hitze). Luft: nur Dunkelheit (Nebelbank oder Staub). (Element: Feuer, Luft)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Feuer",
+                "Luft"
+            ]
         },
         "Linderung": {
             "name": "Linderung",
@@ -4535,11 +4654,14 @@
             "reichweite": "VER",
             "dauer": "Sofort",
             "effekt": "",
-            "beschreibung": "Entfernt Erschöpfung und Angeschlagen; Betäubt mit Steigerung.",
+            "beschreibung": "Entfernt Erschöpfung und Angeschlagen; Betäubt mit Steigerung. (Element: Wasser)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Wasser"
+            ]
         },
         "Machtpunkte entziehen": {
             "name": "Machtpunkte entziehen",
@@ -4548,11 +4670,17 @@
             "reichweite": "VER",
             "dauer": "Sofort",
             "effekt": "",
-            "beschreibung": "Entzieht Gegner W6 Machtpunkte bei erfolgreichem vergleichenden Wurf.",
+            "beschreibung": "Entzieht Gegner W6 Machtpunkte bei erfolgreichem vergleichenden Wurf. (Element: alle)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Erde",
+                "Feuer",
+                "Wasser",
+                "Luft"
+            ]
         },
         "Marionette": {
             "name": "Marionette",
@@ -4564,7 +4692,7 @@
             "beschreibung": "Vergleichender Wurf gegen Willenskraft, um Ziel zu kontrollieren.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Objekt auslesen": {
@@ -4577,7 +4705,7 @@
             "beschreibung": "Offenbart die letzten fünf Jahre der Geschichte eines Gegenstands (100 Jahre mit Steigerung).",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Schadensfeld": {
@@ -4587,11 +4715,14 @@
             "reichweite": "VER 5",
             "dauer": "5",
             "effekt": "",
-            "beschreibung": "Erschafft Aura, die 2W4 Schaden verursacht.",
+            "beschreibung": "Erschafft Aura, die 2W4 Schaden verursacht. (Element: Feuer)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Feuer"
+            ]
         },
         "Schlummer": {
             "name": "Schlummer",
@@ -4603,7 +4734,7 @@
             "beschreibung": "Schläfert Opfer ein.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Schutz": {
@@ -4613,11 +4744,14 @@
             "reichweite": "VER 5",
             "dauer": "5",
             "effekt": "",
-            "beschreibung": "Gewährt Panzerung +2; mit Steigerung stattdessen Robustheit +2.",
+            "beschreibung": "Gewährt Panzerung +2; mit Steigerung stattdessen Robustheit +2. (Element: Erde)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Erde"
+            ]
         },
         "Schutz vor Naturgewalten": {
             "name": "Schutz vor Naturgewalten",
@@ -4626,11 +4760,17 @@
             "reichweite": "VER",
             "dauer": "1 Stunde",
             "effekt": "",
-            "beschreibung": "Beschützt Ziel vor schädlichen Umwelteinflüssen.",
+            "beschreibung": "Beschützt Ziel vor schädlichen Umwelteinflüssen. Caribdus: Nur gegen das eigene Element: Wasser atmet unter Wasser, Feuer übersteht Flammen, Erde wird nicht erdrückt, Luft atmet auch in Giftgas. (Element: alle)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Erde",
+                "Feuer",
+                "Wasser",
+                "Luft"
+            ]
         },
         "Sprachen sprechen": {
             "name": "Sprachen sprechen",
@@ -4639,11 +4779,14 @@
             "reichweite": "VER 10m",
             "dauer": "10 Minuten",
             "effekt": "",
-            "beschreibung": "Wirker kann Sprachen sprechen und verstehen.",
+            "beschreibung": "Wirker kann Sprachen sprechen und verstehen. Caribdus: Nur gesprochene Sprache. (Element: Luft)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Luft"
+            ]
         },
         "Strahl": {
             "name": "Strahl",
@@ -4652,11 +4795,17 @@
             "reichweite": "Kegel",
             "dauer": "Sofort",
             "effekt": "",
-            "beschreibung": "Kegelförmiger Angriff mit 2W6 Schaden.",
+            "beschreibung": "Kegelförmiger Angriff mit 2W6 Schaden. (Element: alle)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Erde",
+                "Feuer",
+                "Wasser",
+                "Luft"
+            ]
         },
         "Telekinese": {
             "name": "Telekinese",
@@ -4665,11 +4814,14 @@
             "reichweite": "VER×2",
             "dauer": "5",
             "effekt": "",
-            "beschreibung": "Bewegt Gegenstände mit Stärke W10 (W12 mit Steigerung).",
+            "beschreibung": "Bewegt Gegenstände mit Stärke W10 (W12 mit Steigerung). Caribdus: Ein Windstoß; keine feinen Handgriffe, keine Waffenangriffe. (Element: Luft)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Luft"
+            ]
         },
         "Teleportation": {
             "name": "Teleportation",
@@ -4681,7 +4833,7 @@
             "beschreibung": "Charakter teleportiert sich bis zu 12\" weit.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Tierfreund": {
@@ -4691,11 +4843,17 @@
             "reichweite": "VER 10m",
             "dauer": "10 Minuten",
             "effekt": "",
-            "beschreibung": "Kontrolliert Tiere.",
+            "beschreibung": "Kontrolliert Tiere. Caribdus: Nur Tiere des eigenen Elements: Vögel (Luft), Erdbewohner (Erde), Feuerwesen (Feuer), Fische und Meeressäuger (Wasser). (Element: alle)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Erde",
+                "Feuer",
+                "Wasser",
+                "Luft"
+            ]
         },
         "Trägheit/Beschleunigung": {
             "name": "Trägheit/Beschleunigung",
@@ -4704,11 +4862,14 @@
             "reichweite": "VER",
             "dauer": "Sofort/5",
             "effekt": "",
-            "beschreibung": "Erhöht oder verlangsamt Bewegung.",
+            "beschreibung": "Erhöht oder verlangsamt Bewegung. Caribdus: Auf Caribdus nur Beschleunigung. (Element: Luft)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Luft"
+            ]
         },
         "Unberührbarkeit": {
             "name": "Unberührbarkeit",
@@ -4717,11 +4878,14 @@
             "reichweite": "VER 5",
             "dauer": "5",
             "effekt": "",
-            "beschreibung": "Ziel wird körperlos.",
+            "beschreibung": "Ziel wird körperlos. Caribdus: Du kannst nur luftdurchlässige Hindernisse durchschreiten. (Element: Luft)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Luft"
+            ]
         },
         "Unsichtbarkeit": {
             "name": "Unsichtbarkeit",
@@ -4733,7 +4897,7 @@
             "beschreibung": "Ziel wird unsichtbar (–4/–6 um es zu beeinflussen).",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Verbannen": {
@@ -4743,11 +4907,17 @@
             "reichweite": "VER",
             "dauer": "Sofort",
             "effekt": "",
-            "beschreibung": "Vergleichender Wurf gegen Willenskraft, um Wesenheiten zu verbannen.",
+            "beschreibung": "Vergleichender Wurf gegen Willenskraft, um Wesenheiten zu verbannen. Caribdus: Nur Elementare des eigenen Elements. (Element: alle)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Erde",
+                "Feuer",
+                "Wasser",
+                "Luft"
+            ]
         },
         "Verbündeten beschwören": {
             "name": "Verbündeten beschwören",
@@ -4759,7 +4929,7 @@
             "beschreibung": "Beschwört verschiedene Verbündete.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Verkleiden": {
@@ -4772,7 +4942,7 @@
             "beschreibung": "Ziel sieht aus wie jemand anderes.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Verstricken": {
@@ -4782,11 +4952,14 @@
             "reichweite": "VER",
             "dauer": "Sofort",
             "effekt": "",
-            "beschreibung": "Feind wird Gebunden oder Festgehalten.",
+            "beschreibung": "Feind wird Gebunden oder Festgehalten. Caribdus: Nur wo Pflanzen wachsen. (Element: Erde)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Erde"
+            ]
         },
         "Verwirrung": {
             "name": "Verwirrung",
@@ -4795,11 +4968,14 @@
             "reichweite": "VER",
             "dauer": "S",
             "effekt": "",
-            "beschreibung": "Ziel wird Abgelenkt und Verwundbar.",
+            "beschreibung": "Ziel wird Abgelenkt und Verwundbar. (Element: Luft)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Luft"
+            ]
         },
         "Wachsen/Schrumpfen": {
             "name": "Wachsen/Schrumpfen",
@@ -4811,7 +4987,7 @@
             "beschreibung": "Erhöht oder verringert Größe.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Waffe verbessern": {
@@ -4821,11 +4997,14 @@
             "reichweite": "VER 5",
             "dauer": "5",
             "effekt": "",
-            "beschreibung": "Erhöht Schaden einer Waffe um +2/+4.",
+            "beschreibung": "Erhöht Schaden einer Waffe um +2/+4. Caribdus: Nur Waffen und Geschosse aus Metall. (Element: Feuer)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Feuer"
+            ]
         },
         "Wandkrabbler": {
             "name": "Wandkrabbler",
@@ -4834,11 +5013,14 @@
             "reichweite": "VER 5",
             "dauer": "5",
             "effekt": "",
-            "beschreibung": "Charakter kann mit halber Bewegungsweite an Wänden laufen (volle Bewegungsweite bei einer Steigerung).",
+            "beschreibung": "Charakter kann mit halber Bewegungsweite an Wänden laufen (volle Bewegungsweite bei einer Steigerung). Caribdus: Nur an Stein und Erde. (Element: Erde)",
             "voraussetzungen": [],
             "ausgewaehlt": false,
             "aktiv": true,
-            "custom": false
+            "custom": false,
+            "elemente": [
+                "Erde"
+            ]
         },
         "Wiederauferstehung": {
             "name": "Wiederauferstehung",
@@ -4850,7 +5032,7 @@
             "beschreibung": "Erweckt Tote zum Leben.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Zombie": {
@@ -4863,7 +5045,7 @@
             "beschreibung": "Erhebt und kontrolliert Untote.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
         },
         "Zwiesprache": {
@@ -4876,8 +5058,142 @@
             "beschreibung": "Wirker kann andersweltlichen Wesenheit Fragen stellen.",
             "voraussetzungen": [],
             "ausgewaehlt": false,
-            "aktiv": true,
+            "aktiv": false,
             "custom": false
+        },
+        "Beben": {
+            "name": "Beben",
+            "rang": "V",
+            "machtpunkte": 5,
+            "reichweite": "VER×3",
+            "dauer": "Sofort",
+            "effekt": "",
+            "beschreibung": "Ein Erdriss von der Größe einer Großen Flächenschablone, nur auf natürlichem Erd- oder Felsboden. Opfer legen eine Geschicklichkeitsprobe ab: Fehlschlag 2W10 Schaden, Erfolg hängt am Rand, Steigerung springt in Sicherheit. Mauern im Bereich stürzen ein. Gegen Gebäude Schwere Waffe. (Element: Erde)",
+            "voraussetzungen": [],
+            "ausgewaehlt": false,
+            "aktiv": true,
+            "custom": false,
+            "elemente": [
+                "Erde"
+            ]
+        },
+        "Besänftigen": {
+            "name": "Besänftigen",
+            "rang": "A",
+            "machtpunkte": "Speziell",
+            "reichweite": "Sicht",
+            "dauer": "10 Minuten",
+            "effekt": "",
+            "beschreibung": "Halbiert die Höchstgeschwindigkeit eines Segelschiffs (mindestens 1) und gibt ihm im Sturm +2 auf Seefahrtsproben. Kosten: ein Fünftel der Robustheit ohne Panzerung. Für ein Wesen gilt das Wasser als ruhig (1 MP, groß 2, riesig 4). Aufrechterhalten: 1 MP je 10 Minuten. (Element: Wasser, Luft)",
+            "voraussetzungen": [],
+            "ausgewaehlt": false,
+            "aktiv": true,
+            "custom": false,
+            "elemente": [
+                "Wasser",
+                "Luft"
+            ]
+        },
+        "Elementar beschwören": {
+            "name": "Elementar beschwören",
+            "rang": "V",
+            "machtpunkte": 5,
+            "reichweite": "VER",
+            "dauer": "5",
+            "effekt": "",
+            "beschreibung": "Ruft ein Elementar des eigenen Elements, das dir völlig ergeben ist. Du befiehlst es in Gedanken; antworten kann es nicht. Du brauchst etwas von deinem Element bei dir. (Element: alle)",
+            "voraussetzungen": [],
+            "ausgewaehlt": false,
+            "aktiv": true,
+            "custom": false,
+            "elemente": [
+                "Erde",
+                "Feuer",
+                "Wasser",
+                "Luft"
+            ]
+        },
+        "Instandsetzen": {
+            "name": "Instandsetzen",
+            "rang": "V",
+            "machtpunkte": "Speziell",
+            "reichweite": "Berührung",
+            "dauer": "Sofort",
+            "effekt": "",
+            "beschreibung": "Repariert Schiffsschaden der letzten Stunde: eine Wunde, mit Steigerung zwei. Abzug auf die Probe in Höhe der Wunden. Kosten: halbe Robustheit ohne Panzerung. Hilft nicht gegen Kritische Treffer. Du musst an Deck stehen. (Element: Erde)",
+            "voraussetzungen": [],
+            "ausgewaehlt": false,
+            "aktiv": true,
+            "custom": false,
+            "elemente": [
+                "Erde"
+            ]
+        },
+        "Sturm": {
+            "name": "Sturm",
+            "rang": "F",
+            "machtpunkte": 8,
+            "reichweite": "5×5 Leugen (1 Kartenfeld)",
+            "dauer": "2W6 Stunden",
+            "effekt": "",
+            "beschreibung": "Ruft eine Sturmfront herbei. Der Spielleiter zieht eine Karte für die Heftigkeit, bei Steigerung eine zweite. Für dich und dein Schiff ist der Sturm eine Stufe schwächer. (Element: Wasser, Luft)",
+            "voraussetzungen": [],
+            "ausgewaehlt": false,
+            "aktiv": true,
+            "custom": false,
+            "elemente": [
+                "Wasser",
+                "Luft"
+            ]
+        },
+        "Sturm beruhigen": {
+            "name": "Sturm beruhigen",
+            "rang": "H",
+            "machtpunkte": 10,
+            "reichweite": "5×5 Leugen (1 Kartenfeld)",
+            "dauer": "1 Stunde",
+            "effekt": "",
+            "beschreibung": "Besänftigt einen Sturm. –4 auf die Probe, um 1 verringert je Runde reiner Konzentration (bis 0). Wirst du dabei Angeschlagen oder verletzt, brauchst du eine Verstandprobe. Mit Steigerung kostet das Aufrechterhalten nur 5 MP je Stunde. (Element: Wasser, Luft)",
+            "voraussetzungen": [],
+            "ausgewaehlt": false,
+            "aktiv": true,
+            "custom": false,
+            "elemente": [
+                "Wasser",
+                "Luft"
+            ]
+        },
+        "Wasserwandeln": {
+            "name": "Wasserwandeln",
+            "rang": "A",
+            "machtpunkte": 1,
+            "reichweite": "Berührung",
+            "dauer": "1 Minute",
+            "effekt": "",
+            "beschreibung": "Das Ziel geht auf ruhigem Wasser wie auf festem Boden; raue See ist Schwieriges Gelände. Es kann dabei nicht untertauchen. Bis zu fünf Ziele für je 1 weiteren MP. Aufrechterhalten: 1 MP je Minute. (Element: Wasser)",
+            "voraussetzungen": [],
+            "ausgewaehlt": false,
+            "aktiv": true,
+            "custom": false,
+            "elemente": [
+                "Wasser"
+            ]
+        },
+        "Zephir": {
+            "name": "Zephir",
+            "rang": "A",
+            "machtpunkte": 5,
+            "reichweite": "VER×2",
+            "dauer": "1 Runde",
+            "effekt": "",
+            "beschreibung": "Ein stetiger Wind in den Segeln. Auf Reisen +1 Reisegeschwindigkeit (Steigerung +2), auch bei Flaute. Im Kampf Manövrierfähigkeit +1 und Höchstgeschwindigkeit +25 %, höchstens das Doppelte. Hebt Besänftigen auf und zerstreut Schwärme kleiner Flugwesen. Aufrechterhalten kostet nichts. (Element: Luft)",
+            "voraussetzungen": [],
+            "ausgewaehlt": false,
+            "aktiv": true,
+            "custom": false,
+            "elemente": [
+                "Luft"
+            ]
         }
     },
     "ausruestung": {
@@ -5645,7 +5961,7 @@
             "kosten": 30,
             "setting": "fantasy",
             "beschreibung": "-2 auf Diebeskunst ohne Werkzeuge.",
-            "aktiv": true
+            "aktiv": false
         },
         "Fackel": {
             "name": "Fackel",
@@ -5699,7 +6015,7 @@
             "kosten": 1000,
             "setting": "fantasy",
             "beschreibung": "Wahrnehmung +2, um entfernte Objekte zu erkennen.",
-            "aktiv": true
+            "aktiv": false
         },
         "Feuerstein und Stahl": {
             "name": "Feuerstein und Stahl",
@@ -5853,7 +6169,7 @@
             "kosten": 0.25,
             "setting": "fantasy",
             "beschreibung": "Brennstoff, kann als Wurfwaffe verwendet werden.",
-            "aktiv": true
+            "aktiv": false
         },
         "Pergament (pro Blatt)": {
             "name": "Pergament (pro Blatt)",
@@ -5899,7 +6215,7 @@
             "kosten": 0.25,
             "setting": "fantasy",
             "beschreibung": "",
-            "aktiv": true
+            "aktiv": false
         },
         "Seil, Hanf (20 Meter)": {
             "name": "Seil, Hanf (20 Meter)",
@@ -5908,15 +6224,15 @@
             "kosten": 1,
             "setting": "fantasy",
             "beschreibung": "Trägt 150 kg, bricht bei Überbelastung.",
-            "aktiv": true
+            "aktiv": false
         },
         "Spitzhacke": {
             "name": "Spitzhacke",
             "kategorie": "Allgemein",
-            "gewicht": 2.5,
-            "kosten": 5,
-            "setting": "fantasy",
-            "beschreibung": "Stä+W6, -1 Parade.",
+            "gewicht": 3,
+            "kosten": 10,
+            "setting": "50 Fathoms",
+            "beschreibung": "Als Waffe Stä+W6, –1 auf Parade und Kämpfen.",
             "aktiv": true
         },
         "Stab (3,5 m)": {
@@ -5953,23 +6269,23 @@
             "kosten": 0.25,
             "setting": "fantasy",
             "beschreibung": "",
-            "aktiv": true
+            "aktiv": false
         },
         "Seife": {
             "name": "Seife",
             "kategorie": "Allgemein",
-            "gewicht": 0.5,
-            "kosten": 0.25,
-            "setting": "fantasy",
+            "gewicht": 0.1,
+            "kosten": 1,
+            "setting": "50 Fathoms",
             "beschreibung": "",
             "aktiv": true
         },
         "Schleifstein": {
             "name": "Schleifstein",
             "kategorie": "Allgemein",
-            "gewicht": 0,
-            "kosten": 0.25,
-            "setting": "fantasy",
+            "gewicht": 0.5,
+            "kosten": 5,
+            "setting": "50 Fathoms",
             "beschreibung": "",
             "aktiv": true
         },
@@ -5980,7 +6296,7 @@
             "kosten": 15,
             "setting": "fantasy",
             "beschreibung": "",
-            "aktiv": true
+            "aktiv": false
         },
         "Heiliges Symbol, Gold": {
             "name": "Heiliges Symbol, Gold",
@@ -6007,7 +6323,7 @@
             "kosten": 1,
             "setting": "fantasy",
             "beschreibung": "Trägt 150 kg, bricht bei Überbelastung.",
-            "aktiv": true
+            "aktiv": false
         },
         "Schwertscheide": {
             "name": "Schwertscheide",
@@ -6043,7 +6359,7 @@
             "kosten": 1,
             "setting": "fantasy",
             "beschreibung": "",
-            "aktiv": true
+            "aktiv": false
         },
         "Reitbedarf": {
             "name": "Reitbedarf",
@@ -6071,7 +6387,7 @@
             "kosten": 2,
             "setting": "fantasy",
             "beschreibung": "",
-            "aktiv": true
+            "aktiv": false
         },
         "Steigeisen/Kletterhaken (10)": {
             "name": "Steigeisen/Kletterhaken (10)",
@@ -6125,7 +6441,7 @@
             "kosten": 0.25,
             "setting": "fantasy",
             "beschreibung": "",
-            "aktiv": true
+            "aktiv": false
         },
         "Mahlzeit, durchschnittlich": {
             "name": "Mahlzeit, durchschnittlich",
@@ -6134,7 +6450,7 @@
             "kosten": 0.5,
             "setting": "fantasy",
             "beschreibung": "",
-            "aktiv": true
+            "aktiv": false
         },
         "Mahlzeit, gut": {
             "name": "Mahlzeit, gut",
@@ -6143,7 +6459,7 @@
             "kosten": 1,
             "setting": "fantasy",
             "beschreibung": "",
-            "aktiv": true
+            "aktiv": false
         },
         "Rationen, edel (1 Tag)": {
             "name": "Rationen, edel (1 Tag)",
@@ -6170,7 +6486,7 @@
             "kosten": 5,
             "setting": "fantasy",
             "beschreibung": "",
-            "aktiv": true
+            "aktiv": false
         },
         "Wein, Glas": {
             "name": "Wein, Glas",
@@ -6206,7 +6522,7 @@
             "kosten": 1,
             "setting": "fantasy",
             "beschreibung": "",
-            "aktiv": true
+            "aktiv": false
         },
         "Stiefel, schwer": {
             "name": "Stiefel, schwer",
@@ -6332,7 +6648,7 @@
             "kosten": 1,
             "setting": "fantasy",
             "beschreibung": "Für alle Arten von Armbrüsten. Enthält 10 Bolzen.",
-            "aktiv": true
+            "aktiv": false
         },
         "Brandpfeile (20)": {
             "name": "Brandpfeile/-bolzen (20)",
@@ -6350,7 +6666,7 @@
             "kosten": 1,
             "setting": "fantasy",
             "beschreibung": "Für alle Arten von Bögen. Enthält 20 Pfeile.",
-            "aktiv": true
+            "aktiv": false
         },
         "Schießpulver (10)": {
             "name": "Schießpulver (10)",
@@ -6359,7 +6675,7 @@
             "kosten": 1,
             "setting": "fantasy",
             "beschreibung": "Für Schwarzpulverwaffen. Enthält 10 Schuss.",
-            "aktiv": true
+            "aktiv": false
         },
         "Schleudersteine (20)": {
             "name": "Schleudersteine (20)",
@@ -6368,7 +6684,7 @@
             "kosten": 1,
             "setting": "fantasy",
             "beschreibung": "Polierte Steine für Schleudern. Enthält 20 Steine.",
-            "aktiv": true
+            "aktiv": false
         },
         "Beinlinge": {
             "name": "Beinlinge",
@@ -6737,7 +7053,7 @@
                 "Reichweite": "nah",
                 "FR": "-",
                 "Schuss": "-",
-                "PB": "-1"
+                "PB": "1"
             }
         },
         "Chakram": {
@@ -6899,7 +7215,7 @@
                 "Reichweite": "nah",
                 "FR": "-",
                 "Schuss": "-",
-                "PB": "1"
+                "PB": "-"
             }
         },
         "Bastardschwert": {
@@ -6953,7 +7269,7 @@
                 "Reichweite": "nah",
                 "FR": "-",
                 "Schuss": "-",
-                "PB": "-1"
+                "PB": "-"
             }
         },
         "Sense": {
@@ -7007,7 +7323,7 @@
                 "Reichweite": "1",
                 "FR": "-",
                 "Schuss": "-",
-                "PB": "1"
+                "PB": "-"
             }
         },
         "Entermesser": {
@@ -7017,7 +7333,7 @@
             "kosten": 15,
             "setting": "mittelalterlich",
             "beschreibung": "-",
-            "aktiv": true,
+            "aktiv": false,
             "typ": "Nahkampf",
             "mindeststaerke": "W4",
             "eigenschaften": {
@@ -7107,7 +7423,7 @@
             "kosten": 15,
             "setting": "mittelalterlich",
             "beschreibung": "-",
-            "aktiv": true,
+            "aktiv": false,
             "typ": "Nahkampf",
             "mindeststaerke": "W6",
             "eigenschaften": {
@@ -7233,7 +7549,7 @@
             "kosten": 2,
             "setting": "mittelalterlich",
             "beschreibung": "Reichweite 1, Parade +1, wenn mit zwei Händen verwendet",
-            "aktiv": true,
+            "aktiv": false,
             "typ": "Nahkampf",
             "mindeststaerke": "W6",
             "eigenschaften": {
@@ -7413,7 +7729,7 @@
             "kosten": 35,
             "setting": "mittelalterlich",
             "beschreibung": "Handgespannt, Nachladen 1.",
-            "aktiv": true,
+            "aktiv": false,
             "typ": "Fernkampf",
             "mindeststaerke": "W6",
             "eigenschaften": {
@@ -7485,7 +7801,7 @@
             "kosten": 75,
             "setting": "mittelalterlich",
             "beschreibung": "",
-            "aktiv": true,
+            "aktiv": false,
             "typ": "Fernkampf",
             "mindeststaerke": "W8",
             "eigenschaften": {
@@ -7503,7 +7819,7 @@
             "kosten": 300,
             "setting": "schwarzpulver",
             "beschreibung": "Regeln wie Schrotflinte (SWAE S. 106). Nachladen 2.",
-            "aktiv": true,
+            "aktiv": false,
             "typ": "Fernkampf",
             "mindeststaerke": "W6",
             "eigenschaften": {
@@ -7575,7 +7891,7 @@
             "kosten": 6,
             "setting": "mittelalterlich",
             "beschreibung": "-",
-            "aktiv": true,
+            "aktiv": false,
             "typ": "Fernkampf",
             "mindeststaerke": "W6",
             "eigenschaften": {
@@ -7611,7 +7927,7 @@
             "kosten": 30,
             "setting": "mittelalterlich",
             "beschreibung": "-",
-            "aktiv": true,
+            "aktiv": false,
             "typ": "Fernkampf",
             "mindeststaerke": "W6",
             "eigenschaften": {
@@ -7773,7 +8089,7 @@
             "kosten": 2,
             "setting": "mittelalterlich",
             "beschreibung": "-",
-            "aktiv": true,
+            "aktiv": false,
             "typ": "Fernkampf",
             "mindeststaerke": "W6",
             "eigenschaften": {
@@ -8091,7 +8407,7 @@
                 "Reichweite": "1",
                 "FR": "-",
                 "Schuss": "-",
-                "PB": "-1"
+                "PB": "-"
             }
         },
         "Keule": {
@@ -8109,7 +8425,7 @@
                 "Reichweite": "nah",
                 "FR": "-",
                 "Schuss": "-",
-                "PB": "-1"
+                "PB": "-"
             }
         },
         "Haken": {
@@ -8181,7 +8497,7 @@
                 "Reichweite": "nah",
                 "FR": "-",
                 "Schuss": "-",
-                "PB": "-"
+                "PB": "1"
             }
         },
         "Knüppel": {
@@ -8307,7 +8623,7 @@
                 "Reichweite": "1",
                 "FR": "-",
                 "Schuss": "-",
-                "PB": "1"
+                "PB": "-"
             }
         },
         "Armbrust": {
@@ -8396,7 +8712,7 @@
                 "Schaden": "2W6+1",
                 "Reichweite": "5/10/20",
                 "FR": 1,
-                "Schuss": "-",
+                "Schuss": "2",
                 "PB": "-"
             }
         },
@@ -8605,7 +8921,7 @@
         "Krakenknochenrüstung": {
             "name": "Krakenknochenrüstung",
             "kategorie": "Rüstung",
-            "gewicht": 10,
+            "gewicht": 7.5,
             "kosten": 0,
             "setting": "50 Fathoms",
             "beschreibung": "Nur für Kraken (mit Talent). Schützt Torso, Arme, Kopf. Für Nichtkraken nur +1.",
@@ -8615,6 +8931,420 @@
             "beine": 0,
             "kopf": 3,
             "mindeststaerke": "W6"
+        },
+        "Gefäß (Keramik)": {
+            "name": "Gefäß (Keramik)",
+            "kategorie": "Allgemein",
+            "gewicht": 0.5,
+            "kosten": 5,
+            "setting": "50 Fathoms",
+            "beschreibung": "Mit Laternenöl und Zündschnur eine Brandwaffe (3/6/12).",
+            "aktiv": true
+        },
+        "Lederbeutel": {
+            "name": "Lederbeutel",
+            "kategorie": "Allgemein",
+            "gewicht": 1,
+            "kosten": 10,
+            "setting": "50 Fathoms",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Pfeife": {
+            "name": "Pfeife",
+            "kategorie": "Allgemein",
+            "gewicht": 0,
+            "kosten": 2,
+            "setting": "50 Fathoms",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Segeltuch (1 Meter)": {
+            "name": "Segeltuch (1 Meter)",
+            "kategorie": "Allgemein",
+            "gewicht": 1.5,
+            "kosten": 5,
+            "setting": "50 Fathoms",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Winterstiefel": {
+            "name": "Winterstiefel",
+            "kategorie": "Allgemein",
+            "gewicht": 0.5,
+            "kosten": 100,
+            "setting": "50 Fathoms",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Proviant (1 Tag)": {
+            "name": "Proviant (1 Tag)",
+            "kategorie": "Allgemein",
+            "gewicht": 0.5,
+            "kosten": 1,
+            "setting": "50 Fathoms",
+            "beschreibung": "Tagesration auf einem Schiff.",
+            "aktiv": true
+        },
+        "Schnelle Mahlzeit (billig)": {
+            "name": "Schnelle Mahlzeit (billig)",
+            "kategorie": "Allgemein",
+            "gewicht": 0.5,
+            "kosten": 5,
+            "setting": "50 Fathoms",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Gute Mahlzeit (Restaurant)": {
+            "name": "Gute Mahlzeit (Restaurant)",
+            "kategorie": "Allgemein",
+            "gewicht": 0,
+            "kosten": 15,
+            "setting": "50 Fathoms",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Reiseproviant (5 Mahlzeiten)": {
+            "name": "Reiseproviant (5 Mahlzeiten)",
+            "kategorie": "Allgemein",
+            "gewicht": 2.5,
+            "kosten": 10,
+            "setting": "50 Fathoms",
+            "beschreibung": "Eine Woche haltbar.",
+            "aktiv": true
+        },
+        "Flasche Grog": {
+            "name": "Flasche Grog",
+            "kategorie": "Allgemein",
+            "gewicht": 0.5,
+            "kosten": 1,
+            "setting": "50 Fathoms",
+            "beschreibung": "Billiger Fusel.",
+            "aktiv": true
+        },
+        "Flasche Wein": {
+            "name": "Flasche Wein",
+            "kategorie": "Allgemein",
+            "gewicht": 0.5,
+            "kosten": 10,
+            "setting": "50 Fathoms",
+            "beschreibung": "Guter Stoff.",
+            "aktiv": true
+        },
+        "Bolzen": {
+            "name": "Bolzen",
+            "kategorie": "Allgemein",
+            "gewicht": 0.1,
+            "kosten": 0.2,
+            "setting": "50 Fathoms",
+            "beschreibung": "PB 2. Für Armbrüste.",
+            "aktiv": true
+        },
+        "Pfeil": {
+            "name": "Pfeil",
+            "kategorie": "Allgemein",
+            "gewicht": 0.1,
+            "kosten": 0.5,
+            "setting": "50 Fathoms",
+            "beschreibung": "Für Bögen.",
+            "aktiv": true
+        },
+        "Schleuderstein": {
+            "name": "Schleuderstein",
+            "kategorie": "Allgemein",
+            "gewicht": 0.05,
+            "kosten": 0.05,
+            "setting": "50 Fathoms",
+            "beschreibung": "",
+            "aktiv": true
+        },
+        "Schuss (mit Pulver)": {
+            "name": "Schuss (mit Pulver)",
+            "kategorie": "Allgemein",
+            "gewicht": 0.05,
+            "kosten": 2,
+            "setting": "50 Fathoms",
+            "beschreibung": "Kugel und Pulver für eine Schwarzpulverwaffe.",
+            "aktiv": true
+        },
+        "Kanonenkugel": {
+            "name": "Kanonenkugel",
+            "kategorie": "Allgemein",
+            "gewicht": 6,
+            "kosten": 5,
+            "setting": "50 Fathoms",
+            "beschreibung": "Auch als Feuermunition: –4 Schaden, setzt bei 5–6 auf W6 in Brand.",
+            "aktiv": true
+        },
+        "Kartätschenschuss": {
+            "name": "Kartätschenschuss",
+            "kategorie": "Allgemein",
+            "gewicht": 6,
+            "kosten": 5,
+            "setting": "50 Fathoms",
+            "beschreibung": "Gegen Besatzungen auf kurze Distanz.",
+            "aktiv": true
+        },
+        "Kettenschuss": {
+            "name": "Kettenschuss",
+            "kategorie": "Allgemein",
+            "gewicht": 6,
+            "kosten": 5,
+            "setting": "50 Fathoms",
+            "beschreibung": "Mit Steigerung sinkt die Höchstgeschwindigkeit des Schiffs um 1.",
+            "aktiv": true
+        },
+        "Krakenknochenschwert": {
+            "name": "Krakenknochenschwert",
+            "kategorie": "Waffe",
+            "gewicht": 2,
+            "kosten": 0,
+            "setting": "50 Fathoms",
+            "beschreibung": "Nur für Kraken mit dem Talent Krakenknochenschwert und -rüstung. Magisch. Für andere Völker nur Stä+W6.",
+            "aktiv": true,
+            "typ": "Nahkampf",
+            "mindeststaerke": "W8",
+            "eigenschaften": {
+                "Schaden": "Stä+W10",
+                "Reichweite": "nah",
+                "FR": "-",
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Speer (Wurfwaffe)": {
+            "name": "Speer (Wurfwaffe)",
+            "kategorie": "Waffe",
+            "gewicht": 2.5,
+            "kosten": 25,
+            "setting": "50 Fathoms",
+            "beschreibung": "",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "W6",
+            "eigenschaften": {
+                "Schaden": "Stä+W6",
+                "Reichweite": "3/6/12",
+                "FR": 1,
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Wurfaxt": {
+            "name": "Wurfaxt",
+            "kategorie": "Waffe",
+            "gewicht": 1,
+            "kosten": 50,
+            "setting": "50 Fathoms",
+            "beschreibung": "",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "W6",
+            "eigenschaften": {
+                "Schaden": "Stä+W6",
+                "Reichweite": "3/6/12",
+                "FR": 1,
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Buggeschütz": {
+            "name": "Buggeschütz",
+            "kategorie": "Belagerungswaffe",
+            "gewicht": 0,
+            "kosten": 300,
+            "setting": "50 Fathoms",
+            "beschreibung": "Kleine Schablone, Kartätschenregeln.",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "-",
+            "eigenschaften": {
+                "Schaden": "2W6",
+                "Reichweite": "24″-Pfad",
+                "FR": 1,
+                "Schuss": "-",
+                "PB": "-"
+            }
+        },
+        "Kanone, Vierpfünder": {
+            "name": "Kanone, Vierpfünder",
+            "kategorie": "Belagerungswaffe",
+            "gewicht": 0,
+            "kosten": 150,
+            "setting": "50 Fathoms",
+            "beschreibung": "Schwere Waffe, zwei Kanoniere. Kartätsche 18″-Pfad, 2W6–1. Kettenschuss 25/50/100, 2W6–1.",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "-",
+            "eigenschaften": {
+                "Schaden": "2W6+2",
+                "Reichweite": "40/80/160",
+                "FR": 1,
+                "Schuss": "-",
+                "PB": "2"
+            }
+        },
+        "Kanone, Achtpfünder": {
+            "name": "Kanone, Achtpfünder",
+            "kategorie": "Belagerungswaffe",
+            "gewicht": 0,
+            "kosten": 200,
+            "setting": "50 Fathoms",
+            "beschreibung": "Schwere Waffe, zwei Kanoniere. Kartätsche 24″-Pfad, 2W6. Kettenschuss 40/80/160, 2W6.",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "-",
+            "eigenschaften": {
+                "Schaden": "3W6+1",
+                "Reichweite": "50/100/200",
+                "FR": 1,
+                "Schuss": "-",
+                "PB": "4"
+            }
+        },
+        "Kanone, Sechzehnpfünder": {
+            "name": "Kanone, Sechzehnpfünder",
+            "kategorie": "Belagerungswaffe",
+            "gewicht": 0,
+            "kosten": 1000,
+            "setting": "50 Fathoms",
+            "beschreibung": "Schwere Waffe, vier Kanoniere. Kartätsche 30″-Pfad, 2W6+1. Kettenschuss 60/120/240, 2W6+1.",
+            "aktiv": true,
+            "typ": "Fernkampf",
+            "mindeststaerke": "-",
+            "eigenschaften": {
+                "Schaden": "3W8+1",
+                "Reichweite": "100/200/400",
+                "FR": 1,
+                "Schuss": "-",
+                "PB": "6"
+            }
+        },
+        "Brigantine": {
+            "name": "Brigantine",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 30000,
+            "setting": "50 Fathoms",
+            "beschreibung": "Größe 12, Handhabung 0, Höchstgeschwindigkeit 8 mph, Reisegeschwindigkeit 3, Robustheit 19 (4), Kanonen 12, Masten 2, Fracht 6, Besatzung 12+20.",
+            "aktiv": true
+        },
+        "Krummsteven": {
+            "name": "Krummsteven",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 25000,
+            "setting": "50 Fathoms",
+            "beschreibung": "Größe 9, Handhabung –1, Höchstgeschwindigkeit 7 mph, Reisegeschwindigkeit 3, Robustheit 16 (3), Kanonen 8, Masten 2, Fracht 6, Besatzung 8+12.",
+            "aktiv": true
+        },
+        "Dschunke": {
+            "name": "Dschunke",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 35000,
+            "setting": "50 Fathoms",
+            "beschreibung": "Größe 10, Handhabung –1, Höchstgeschwindigkeit 8 mph, Reisegeschwindigkeit 3, Robustheit 17 (3), Kanonen 8, Masten 2, Fracht 8, Besatzung 12+36.",
+            "aktiv": true
+        },
+        "Fregatte": {
+            "name": "Fregatte",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 30000,
+            "setting": "50 Fathoms",
+            "beschreibung": "Größe 9, Handhabung 0, Höchstgeschwindigkeit 8 mph, Reisegeschwindigkeit 3, Robustheit 16 (3), Kanonen 8, Masten 2, Fracht 10, Besatzung 12+24.",
+            "aktiv": true
+        },
+        "Galeere": {
+            "name": "Galeere",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 25000,
+            "setting": "50 Fathoms",
+            "beschreibung": "Größe 12, Handhabung –1, Höchstgeschwindigkeit 15 mph, Reisegeschwindigkeit 3, Robustheit 20 (4), Kanonen 8, Masten 1, Fracht 4, Besatzung 120+16. Unter Segeln nur 5 mph. Rammsporn: PB 4, eigener Rammschaden halbiert.",
+            "aktiv": true
+        },
+        "Galeone": {
+            "name": "Galeone",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 125000,
+            "setting": "50 Fathoms",
+            "beschreibung": "Größe 13, Handhabung –3, Höchstgeschwindigkeit 9 mph, Reisegeschwindigkeit 3, Robustheit 21 (4), Kanonen 16, Masten 3, Fracht 8, Besatzung 30+40.",
+            "aktiv": true
+        },
+        "Hoey": {
+            "name": "Hoey",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 20000,
+            "setting": "50 Fathoms",
+            "beschreibung": "Größe 7, Handhabung +2, Höchstgeschwindigkeit 7 mph, Reisegeschwindigkeit 1, Robustheit 14 (2), Kanonen 4, Masten 2, Fracht 4, Besatzung 8+6.",
+            "aktiv": true
+        },
+        "Jolle": {
+            "name": "Jolle",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 500,
+            "setting": "50 Fathoms",
+            "beschreibung": "Größe 2, Handhabung 0, Höchstgeschwindigkeit 5 mph, Reisegeschwindigkeit 1, Robustheit 8 (1), Kanonen 0, Masten 0, Fracht 1, Besatzung 1+3. Für $ 1.000 als Langboot: 8 mph, Besatzung 9+4.",
+            "aktiv": true
+        },
+        "Kieranische Karavelle": {
+            "name": "Kieranische Karavelle",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 80000,
+            "setting": "50 Fathoms",
+            "beschreibung": "Größe 11, Handhabung +1, Höchstgeschwindigkeit 9 mph, Reisegeschwindigkeit 2, Robustheit 21 (6), Kanonen 16, Masten 2, Fracht 2, Besatzung 12+20.",
+            "aktiv": true
+        },
+        "Schlachtschiff": {
+            "name": "Schlachtschiff",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 500000,
+            "setting": "50 Fathoms",
+            "beschreibung": "Größe 15, Handhabung –3, Höchstgeschwindigkeit 9 mph, Reisegeschwindigkeit 3, Robustheit 23 (4), Kanonen 32, Masten 4, Fracht 6, Besatzung 120+40.",
+            "aktiv": true
+        },
+        "Schoner": {
+            "name": "Schoner",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 20000,
+            "setting": "50 Fathoms",
+            "beschreibung": "Größe 9, Handhabung +1, Höchstgeschwindigkeit 9 mph, Reisegeschwindigkeit 2, Robustheit 15 (2), Kanonen 4, Masten 2, Fracht 6, Besatzung 6+10. Weitere +1 Handhabung, um nicht auf Grund zu laufen.",
+            "aktiv": true
+        },
+        "Skiff": {
+            "name": "Skiff",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 10000,
+            "setting": "50 Fathoms",
+            "beschreibung": "Größe 5, Handhabung +1, Höchstgeschwindigkeit 6 mph, Reisegeschwindigkeit 2, Robustheit 12 (2), Kanonen 2, Masten 1, Fracht 3, Besatzung 1+7.",
+            "aktiv": true
+        },
+        "Schaluppe": {
+            "name": "Schaluppe",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 20000,
+            "setting": "50 Fathoms",
+            "beschreibung": "Größe 7, Handhabung +1, Höchstgeschwindigkeit 7 mph, Reisegeschwindigkeit 2, Robustheit 14 (2), Kanonen 4, Masten 2, Fracht 4, Besatzung 1+11.",
+            "aktiv": true
+        },
+        "Wellenreiter": {
+            "name": "Wellenreiter",
+            "kategorie": "Fahrzeug",
+            "gewicht": 0,
+            "kosten": 1000,
+            "setting": "50 Fathoms",
+            "beschreibung": "Größe 1, Handhabung +3, Höchstgeschwindigkeit 6 mph, Reisegeschwindigkeit 1, Robustheit 7 (1), Kanonen 0, Masten 1, Fracht 0, Besatzung 1.",
+            "aktiv": true
         }
     },
     "settingregeln": {
@@ -8719,5 +9449,7 @@
         "Alchemie": [
             "Verstand"
         ]
-    }
+    },
+    "startgeld": 500,
+    "waehrung": "$"
 }

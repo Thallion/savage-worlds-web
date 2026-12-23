@@ -418,7 +418,13 @@ const katalog = computed<Record<string, any>>(() =>
 )
 
 const kategorien = computed(() =>
-  [...new Set(Object.values(katalog.value).map((i: any) => i.kategorie as string))].sort(),
+  [
+    ...new Set(
+      Object.values(katalog.value)
+        .filter((i: any) => i.aktiv !== false)
+        .map((i: any) => i.kategorie as string),
+    ),
+  ].sort(),
 )
 
 // Natürliche Waffen, die Abstammung und Talente kostenlos stellen

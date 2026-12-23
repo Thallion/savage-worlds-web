@@ -218,7 +218,7 @@ const aktuelleWahl = computed(() => daten.value.volk_effekte?.wahl ?? null)
 
 interface SpezialWahl {
   id: string
-  typ: 'fertigkeit' | 'magieaffin' | 'attribut_malus' | 'handicap_verzicht' | 'beschreibung'
+  typ: 'fertigkeit' | 'magieaffin' | 'attribut_malus' | 'handicap_verzicht' | 'natuerliche_begabung' | 'beschreibung'
   titel: string
   beschreibung: string
   optionen: string[]
@@ -313,6 +313,18 @@ const spezialWahlen = computed<SpezialWahl[]>(() => {
       beschreibung: '',
       optionen: [],
       handicap: 'Trennungsangst',
+    })
+  }
+  if (wm.natuerliche_begabung) {
+    wahlen.push({
+      id: 'natuerliche_begabung',
+      typ: 'natuerliche_begabung',
+      titel: 'Natürliche Begabung',
+      beschreibung: '',
+      optionen: [
+        '+10 Machtpunkte (mit Arkanem Hintergrund)',
+        'Zwei freie Talente (ohne Arkanen Hintergrund)',
+      ],
     })
   }
   if (wm.pflanzenerbe_auswahl) {

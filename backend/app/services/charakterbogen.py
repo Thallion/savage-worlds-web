@@ -475,6 +475,7 @@ def _abgeleitete_werte_sektion(daten: dict, werte: dict) -> str:
         "Bennys": werte.get("bennys", 3),
         "Maximale Traglast": f"{werte.get('gesamtgewicht', 0):g} / {werte.get('traglast', 0):g} kg",
     }
+    anzeige.update(werte.get("zusatzwerte") or {})
     if daten.get("char_gen_completed") and werte.get("rang"):
         anzeige["Rang"] = f"{werte['rang']} ({daten.get('aufstiege_gesamt', 0)} Aufstiege)"
 

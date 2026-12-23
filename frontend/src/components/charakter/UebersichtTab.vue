@@ -35,6 +35,18 @@
               <strong>{{ abgeleiteteWerte.bennys }}</strong>
             </div>
           </v-card>
+          <!-- Werte einzelner Settings, z. B. Stabilität und Status in Rippers -->
+          <v-card
+            v-for="(wert, name) in abgeleiteteWerte.zusatzwerte"
+            :key="name"
+            variant="outlined"
+            class="mb-2 pa-3"
+          >
+            <div class="d-flex justify-space-between">
+              <span>{{ name }}</span>
+              <strong class="text-right ml-2">{{ wert }}</strong>
+            </div>
+          </v-card>
         </v-col>
 
         <!-- Profil-Zusammenfassung -->
@@ -499,6 +511,7 @@ const abgeleiteteWerte = computed(
       panzerung: 0,
       machtpunkte: 0,
       gebundene_machtpunkte: {} as Record<string, number>,
+      zusatzwerte: {} as Record<string, string>,
     },
 )
 

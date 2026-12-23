@@ -11,6 +11,8 @@
         "Großes Glück",
         "Reich",
         "Stinkreich",
+        "Adelig",
+        "Ruhm",
         "Kräftig",
         "Riesenwuchs",
         "Klein",
@@ -49,11 +51,20 @@
         "Blattsegen",
         "Waffenbann",
         "Monsterjäger",
-        "Monsterschlächter"
+        "Monsterschlächter",
+        "Meister der Elemente",
+        "Neue Rune",
+        "Runenkenntnis",
+        "Stab verstärken"
     ],
 
     "einmal_pro_rang_talente": {
-        "Machtpunkte": {"machtpunkte_legendaer": 2}
+        "Machtpunkte": {"machtpunkte_legendaer": 2},
+        "Elementarmeisterschaft": {},
+        "Meister der Elemente": {},
+        "Neue Rune": {},
+        "Runenkenntnis": {},
+        "Stab verstärken": {}
     },
 
     "pathfinder_kostenlose_kategorien": [

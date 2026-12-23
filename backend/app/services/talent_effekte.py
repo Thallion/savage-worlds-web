@@ -126,6 +126,12 @@ def wende_talent_effekte_an(daten: dict, talent_name: str, talent_data: dict) ->
     if stufen:
         angewendet["attribut_stufen"] = stufen
 
+    # Freies Talent obendrauf (Rippers: Herausragendes Individuum)
+    freie_talente = effekt.get("freie_talente", 0) if isinstance(effekt, dict) else 0
+    if freie_talente:
+        daten["verbleibende_talente"] = daten.get("verbleibende_talente", 0) + freie_talente
+        angewendet["freie_talente"] = freie_talente
+
     links: dict[str, str] = {}
     for fert_name, neues_attr in TALENT_FERTIGKEITS_LINKS.get(talent_name, []):
         fert = daten.get("fertigkeiten", {}).get(fert_name)
@@ -165,6 +171,8 @@ def entferne_talent_effekte(daten: dict, talent_name: str) -> None:
             daten["selected_maechte"].remove(m)
 
     _nimm_attribut_stufen_zurueck(daten, angewendet.get("attribut_stufen", []))
+    if angewendet.get("freie_talente"):
+        daten["verbleibende_talente"] = max(0, daten.get("verbleibende_talente", 0) - angewendet["freie_talente"])
 
     for fert_name, altes_attr in angewendet.get("fertigkeit_links", {}).items():
         fert = daten.get("fertigkeiten", {}).get(fert_name)
@@ -175,6 +183,20 @@ def entferne_talent_effekte(daten: dict, talent_name: str) -> None:
 
     if not daten.get("talent_effekte"):
         daten.pop("talent_effekte", None)
+
+
+def geschenkte_maechte(daten: dict, setting_talente: dict) -> list[str]:
+    """Mächte der Abstammung (Frostblut) oder eines Talents ohne eigene Slots
+    (Waldhüter: Tierfreund). Sie belegen keinen Mächte-Slot."""
+    namen = [
+        macht
+        for volk in (daten.get("voelker_selected") or {}).values() if isinstance(volk, dict)
+        for macht in (volk.get("effects") or {}).get("auto_maechte") or []
+    ]
+    for talent, snapshots in (daten.get("talent_effekte") or {}).items():
+        if not (setting_talente.get(talent) or {}).get("neue_maechte"):
+            namen += [m for s in _snapshots(snapshots) for m in s.get("maechte") or []]
+    return list(dict.fromkeys(namen))
 
 
 def migriere_temporaere_attribut_effekte(daten: dict) -> bool:

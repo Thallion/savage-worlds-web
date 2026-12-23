@@ -41,6 +41,50 @@ def talent_wahlen(daten: dict, talent_name: str) -> list[list[str]]:
     return wahlen + [[] for _ in range(anzahl - len(wahlen))]
 
 
+def fehlendes_element(daten: dict, macht: dict, setting_talente: dict) -> list[str]:
+    """50 Fathoms: Elemente, von denen die Macht eines verlangt, wenn der
+    Charakter keines davon beherrscht; [] = erlaubt."""
+    elemente = macht.get("elemente") or []
+    eigene = {
+        wahl
+        for name in dict.fromkeys(daten.get("selected_talente") or [])
+        if ((setting_talente.get(name) or {}).get("wahl") or {}).get("bezeichnung") == "Element"
+        for kopie in talent_wahlen(daten, name)
+        for wahl in kopie
+    }
+    return [] if eigene & set(elemente) else list(elemente)
+
+
+def machtliste(daten: dict, setting_talente: dict) -> tuple[set[str] | None, set[str], str]:
+    """Hellfrost: welche Mächte dem Charakter offenstehen.
+
+    (erlaubte Mächte oder None = alle, davon ohne Rangvoraussetzung, Name der
+    noch offenen Wahl). Die Listen stehen als "machtliste" am AH oder an der
+    gewählten Option (Schutzgott, Element, Rune); "ohne_rang" nennt daraus die
+    charakteristische Macht bzw. die Zauber einer Rune."""
+    erlaubt: set[str] = set()
+    ohne_rang: set[str] = set()
+    begrenzt, offen = False, ""
+    for name in dict.fromkeys(daten.get("selected_talente") or []):
+        talent = setting_talente.get(name) or {}
+        if talent.get("alle_maechte"):
+            return None, ohne_rang, ""
+        regel = talent.get("wahl") or {}
+        optionen = regel.get("optionen") or {}
+        quellen = [talent] if "machtliste" in talent else []
+        if any("machtliste" in o for o in optionen.values()):
+            begrenzt = True
+            gewaehlt = [optionen[w] for kopie in talent_wahlen(daten, name) for w in kopie if w in optionen]
+            quellen += gewaehlt
+            if not gewaehlt:
+                offen = regel.get("bezeichnung", "Auswahl")
+        for quelle in quellen:
+            begrenzt = True
+            erlaubt |= set(quelle.get("machtliste") or [])
+            ohne_rang |= set(quelle.get("ohne_rang") or [])
+    return (erlaubt if begrenzt else None), ohne_rang, offen
+
+
 def _speichere(daten: dict, talent_name: str, wahlen: list[list[str]]) -> None:
     alle = daten.setdefault("talent_wahlen", {})
     if any(wahlen):

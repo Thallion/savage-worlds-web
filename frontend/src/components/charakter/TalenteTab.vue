@@ -308,6 +308,7 @@ const kategorien = computed(() => [
   'Alle Kategorien',
   ...[...new Set(
     Object.values(talente.value)
+      .filter((t: any) => t.aktiv !== false)
       .map((t: any) => t.kategorie as string)
       .filter(Boolean),
   )].sort(),
@@ -334,6 +335,7 @@ const gefilterteTalente = computed(() => {
   const result: Record<string, any> = {}
   for (const [key, val] of Object.entries(talente.value)) {
     const t = val as any
+    if (t.aktiv === false && !selectedTalente.value.includes(key)) continue
     if (suche.value) {
       const s = suche.value.toLowerCase()
       if (

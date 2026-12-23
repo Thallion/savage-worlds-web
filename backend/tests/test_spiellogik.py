@@ -1225,7 +1225,8 @@ def test_setting_wechseln_setzt_eigenschaften_zurueck(daten):
     assert neu["active_setting_name"] == "Hellfrost"
     assert neu["profil_daten"] == {"Name": "Testheld", "Konzept": "Söldner"}
     assert neu["attribute"]["Stärke"]["wert"] == 4
-    assert len(neu["fertigkeiten"]) == 41  # Hellfrost hat mehr Fertigkeiten als SWAE
+    assert {"Hrimmagie", "Umhören"} <= set(neu["fertigkeiten"])  # hat nur Hellfrost
+    assert "Fahren" not in neu["fertigkeiten"]
     assert neu["selected_handicaps"] == []
     assert neu["verbleibende_attributsteigerungen"] == 5
     assert neu["gesamt_handicap_punkte"] == 0

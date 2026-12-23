@@ -170,9 +170,9 @@
           <v-expansion-panel-text>
             <v-row>
               <v-col v-for="a in gruppe.archetypen" :key="a.id" cols="12" sm="6" md="4">
-                <v-card variant="tonal">
-                  <v-card-title class="text-body-1">{{ a.name }}</v-card-title>
-                  <v-card-subtitle>{{ a.setting }}</v-card-subtitle>
+                <v-card variant="tonal" class="d-flex flex-column h-100">
+                  <v-card-title class="text-body-1 pb-0">{{ a.name }}</v-card-title>
+                  <v-card-text class="flex-grow-1 pt-1 pb-0">{{ a.konzept }}</v-card-text>
                   <v-card-actions>
                     <v-spacer />
                     <v-btn

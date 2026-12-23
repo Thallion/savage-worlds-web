@@ -89,6 +89,14 @@
           hide-details
           color="primary"
         />
+        <v-switch
+          v-if="machtliste"
+          v-model="nurErlaubte"
+          label="Nur meine Zauberliste"
+          density="compact"
+          hide-details
+          color="primary"
+        />
       </div>
 
       <v-list density="compact">
@@ -105,7 +113,7 @@
           </template>
           <v-list-item-title>
             {{ macht.name || name }}
-            <v-chip size="x-small" class="ml-1">{{ macht.machtpunkte }} MP</v-chip>
+            <v-chip v-if="macht.machtpunkte" size="x-small" class="ml-1">{{ macht.machtpunkte }} MP</v-chip>
             <v-chip v-if="macht.reichweite" size="x-small" class="ml-1" variant="outlined">
               {{ macht.reichweite }}
             </v-chip>
@@ -182,12 +190,14 @@ const suche = ref('')
 const sortOption = ref('Name')
 const sortAbsteigend = ref(false)
 const nurGewaehlte = ref(false)
+const nurErlaubte = ref(true)
 
 const daten = computed(() => store.aktuellerCharakter!.charakter_daten)
 const selectedMaechte = computed(() => daten.value.selected_maechte || [])
 
 const machtpunkte = computed(() => store.abgeleiteteWerte?.machtpunkte ?? 0)
 const gebundeneMachtpunkte = computed(() => store.abgeleiteteWerte?.gebundene_machtpunkte ?? {})
+const machtliste = computed(() => store.abgeleiteteWerte?.machtliste)
 const verbleibendeMaechte = computed(() => store.abgeleiteteWerte?.verbleibende_maechte ?? 0)
 const hatArkanenHintergrund = computed(
   () =>
@@ -214,6 +224,7 @@ const gefilterteMaechte = computed(() => {
   const result: Record<string, any> = {}
   for (const [key, val] of Object.entries(maechte.value)) {
     const m = val as any
+    if (m.aktiv === false && !selectedMaechte.value.includes(key)) continue
     if (
       s &&
       !key.toLowerCase().includes(s) &&
@@ -223,6 +234,8 @@ const gefilterteMaechte = computed(() => {
     )
       continue
     if (nurGewaehlte.value && !selectedMaechte.value.includes(key)) continue
+    // Noch nichts gewählt (Schutzgott, Element, Rune): alles zeigen
+    if (nurErlaubte.value && machtliste.value?.length && !machtliste.value.includes(key) && !selectedMaechte.value.includes(key)) continue
     result[key] = val
   }
   const schluessel =

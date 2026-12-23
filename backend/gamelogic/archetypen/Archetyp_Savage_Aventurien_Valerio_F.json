@@ -436,24 +436,36 @@
     }
   },
   "ausruestung_selected": {
-    "Rapier": {
+    "Mondamulett": {
       "anzahl": 1,
       "angelegt": false
+    },
+    "Rapier": {
+      "anzahl": 1,
+      "angelegt": true
     },
     "Dolch": {
       "anzahl": 1,
       "angelegt": false
     },
-    "Ledertunika": {
+    "Gambeson (Wattierter Waffenrock)": {
       "anzahl": 1,
       "angelegt": true
     },
-    "Dietrich": {
+    "Feine Kleidung": {
+      "anzahl": 1,
+      "angelegt": false
+    },
+    "Reisekleidung": {
+      "anzahl": 1,
+      "angelegt": false
+    },
+    "Diebespaket": {
       "anzahl": 1,
       "angelegt": false
     }
   },
-  "ausruestung_ausgegeben": 265.5,
+  "ausruestung_ausgegeben": 690,
   "startgeld_bonus_punkte": 0,
   "geld_angepasst": 0,
   "cyberware_installationen": {},
@@ -473,8 +485,7 @@
     "Amorös_leicht": 1
   },
   "handicap_einloesungen": {
-    "attribut": 1,
-    "talent": 1
+    "attribut": 1
   },
   "verbleibende_talente": 0,
   "pathfinder_kostenlose_talente_gewaehlt": 0,
@@ -494,7 +505,7 @@
       "slot"
     ],
     "Attraktiv": [
-      "slot"
+      "handicap_punkte"
     ],
     "Charismatisch": [
       "aufstieg"
@@ -519,10 +530,23 @@
       }
     ]
   },
+  "macht_auspraegungen": {
+    "Verriegeln/Entriegeln": [
+      "Phexens Meisterschlüssel"
+    ],
+    "Empathie": [
+      "Mondsilberzunge",
+      "Ehrliche Geschäfte (Mondamulett)"
+    ],
+    "Dunkelsicht": [
+      "Auge des Mondes"
+    ]
+  },
   "steigerungs_journal": {
     "entries": [
       {
-        "timestamp": "2026-10-03 19:41:02",
+        "id": "000000000001",
+        "timestamp": "2026-12-23 12:00:00",
         "type": "talent_hinzugefuegt",
         "rang": "Anfänger",
         "details": {
@@ -532,7 +556,8 @@
         }
       },
       {
-        "timestamp": "2026-10-03 19:41:02",
+        "id": "000000000002",
+        "timestamp": "2026-12-23 12:00:00",
         "type": "talent_hinzugefuegt",
         "rang": "Anfänger",
         "details": {
@@ -542,7 +567,8 @@
         }
       },
       {
-        "timestamp": "2026-10-03 19:41:02",
+        "id": "000000000003",
+        "timestamp": "2026-12-23 12:00:00",
         "type": "fertigkeit_steigerung",
         "rang": "Anfänger",
         "details": {
@@ -554,7 +580,8 @@
         }
       },
       {
-        "timestamp": "2026-10-03 19:41:02",
+        "id": "000000000004",
+        "timestamp": "2026-12-23 12:00:00",
         "type": "talent_hinzugefuegt",
         "rang": "Fortgeschritten",
         "details": {
@@ -563,17 +590,6 @@
           "kosten_typ": "Aufstieg"
         }
       }
-    ]
-  },
-  "macht_auspraegungen": {
-    "Verriegeln/Entriegeln": [
-      "Phexens Meisterschlüssel"
-    ],
-    "Empathie": [
-      "Mondsilberzunge"
-    ],
-    "Dunkelsicht": [
-      "Auge des Mondes"
     ]
   }
 }

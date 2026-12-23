@@ -1,0 +1,586 @@
+{
+  "profil_daten": {
+    "Name": "Alari Sternenlied",
+    "Konzept": "Auelfische Zauberweberin – Sängerin und Bogenschützin, der die Menschen ein Rätsel bleiben",
+    "Alter": "124",
+    "Geschlecht": "weiblich",
+    "Sprachen": "Isdira, Garethi"
+  },
+  "active_setting_name": "Savage Aventurien",
+  "char_gen_completed": true,
+  "attribute": {
+    "Geschicklichkeit": {
+      "attribut_name": "Geschicklichkeit",
+      "wert": 6,
+      "modifier": 0
+    },
+    "Verstand": {
+      "attribut_name": "Verstand",
+      "wert": 6,
+      "modifier": 0
+    },
+    "Stärke": {
+      "attribut_name": "Stärke",
+      "wert": 6,
+      "modifier": 0
+    },
+    "Konstitution": {
+      "attribut_name": "Konstitution",
+      "wert": 6,
+      "modifier": 0
+    },
+    "Willenskraft": {
+      "attribut_name": "Willenskraft",
+      "wert": 8,
+      "modifier": 0
+    }
+  },
+  "fertigkeiten": {
+    "Allgemeinwissen": {
+      "fertigkeit_name": "Allgemeinwissen",
+      "grundfertigkeit": true,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Athletik": {
+      "fertigkeit_name": "Athletik",
+      "grundfertigkeit": true,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 6,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Heimlichkeit": {
+      "fertigkeit_name": "Heimlichkeit",
+      "grundfertigkeit": true,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 6,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Überreden": {
+      "fertigkeit_name": "Überreden",
+      "grundfertigkeit": true,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Willenskraft"
+    },
+    "Wahrnehmung": {
+      "fertigkeit_name": "Wahrnehmung",
+      "grundfertigkeit": true,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 6,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Kämpfen": {
+      "fertigkeit_name": "Kämpfen",
+      "grundfertigkeit": false,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Schießen": {
+      "fertigkeit_name": "Schießen",
+      "grundfertigkeit": false,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 6,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Diebeskunst": {
+      "fertigkeit_name": "Diebeskunst",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Überleben": {
+      "fertigkeit_name": "Überleben",
+      "grundfertigkeit": false,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Reiten": {
+      "fertigkeit_name": "Reiten",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Fahren": {
+      "fertigkeit_name": "Fahren",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Seefahrt": {
+      "fertigkeit_name": "Seefahrt",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Fliegen": {
+      "fertigkeit_name": "Fliegen",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Darbietung": {
+      "fertigkeit_name": "Darbietung",
+      "grundfertigkeit": false,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 8,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Willenskraft"
+    },
+    "Einschüchtern": {
+      "fertigkeit_name": "Einschüchtern",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Willenskraft"
+    },
+    "Glaube": {
+      "fertigkeit_name": "Glaube",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Willenskraft"
+    },
+    "Heilen": {
+      "fertigkeit_name": "Heilen",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Provozieren": {
+      "fertigkeit_name": "Provozieren",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Reparieren": {
+      "fertigkeit_name": "Reparieren",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Kriegskunst": {
+      "fertigkeit_name": "Kriegskunst",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Zaubern (VER)": {
+      "fertigkeit_name": "Zaubern (VER)",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Zaubern (WIL)": {
+      "fertigkeit_name": "Zaubern (WIL)",
+      "grundfertigkeit": false,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 8,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Willenskraft"
+    },
+    "Alchemie": {
+      "fertigkeit_name": "Alchemie",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Recherche": {
+      "fertigkeit_name": "Recherche",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Sprache": {
+      "fertigkeit_name": "Sprache",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Geschichtswissen & Geographie": {
+      "fertigkeit_name": "Geschichtswissen & Geographie",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Götter & Kulte": {
+      "fertigkeit_name": "Götter & Kulte",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Sagen & Legenden": {
+      "fertigkeit_name": "Sagen & Legenden",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Magie & Sphärenkunde": {
+      "fertigkeit_name": "Magie & Sphärenkunde",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    }
+  },
+  "selected_handicaps": [
+    "Schlank",
+    "Zwei linke Hände",
+    "Anspruchsvoll",
+    "Phobie_leicht",
+    "Idealistisch",
+    "Neugierig",
+    "Sanftmütig",
+    "Vorsichtig",
+    "Behindernde_Rüstung_leicht"
+  ],
+  "selected_talente": [
+    "Nachtsicht",
+    "AH (Fey)",
+    "Magische Handlung"
+  ],
+  "selected_maechte": [
+    "Heilung",
+    "Empathie",
+    "Blenden",
+    "Schutz"
+  ],
+  "voelker_selected": {
+    "Elf": {
+      "name": "Elf",
+      "handicaps": [
+        "Schlank (-1 Robustheit)",
+        "Zwei linke Hände (Abneigung gegen mechanische Gegenstände)",
+        "Anspruchsvoll (Elfische Nahrungsgewohnheiten: verschmäht alles Vergorene – Alkohol, Käse, Brot)",
+        "Phobie (leicht: empfindlicher Geruchssinn – -1 bei üblem Gestank)",
+        "Idealistisch (leicht: weltfremd – vereinfachte, schwarz-weiße Sicht auf die Welt der Sterblichen)"
+      ],
+      "talente": [],
+      "besonderheiten": [
+        "Geschickt (Geschicklichkeit W6 statt W4, Maximum W12+1)",
+        "Nachtsicht (Ignoriert Abzüge für Düstere und Dunkle Beleuchtung)",
+        "Geschärfte Sinne (Wahrnehmung W6 statt W4, Maximum W12+1)",
+        "Nichtschläfer (Benötigt keinen Schlaf, nur eine ruhige Trance/Meditation)",
+        "Zweistimmiger Gesang (+1 auf Darbietung beim Singen)"
+      ],
+      "sprachen": [
+        "Gemeinsprache",
+        "Elfisch"
+      ],
+      "altersspanne": "Erwachsen mit 115, Alt mit 263, maximales Alter 350-750",
+      "groesse_maennlich": "1,65-2,05m, 52-72kg (Durchschnitt 1,85m, 58kg)",
+      "groesse_weiblich": "1,65-1,95m, 44-57kg (Durchschnitt 1,85m, 53kg)",
+      "aktiv": true,
+      "custom": false,
+      "effects": {
+        "attribute_bonuses": {
+          "Geschicklichkeit": 2
+        },
+        "robustheit_bonus": 0,
+        "bewegungsweite_bonus": 0,
+        "fertigkeits_startboni": {
+          "Wahrnehmung": 2
+        },
+        "auto_talente": [
+          "Nachtsicht"
+        ],
+        "auto_handicaps": [
+          "Schlank",
+          "Zwei linke Hände",
+          "Anspruchsvoll",
+          "Phobie_leicht",
+          "Idealistisch"
+        ],
+        "spezielle_effekte": {
+          "nachtsicht": true,
+          "geschaerfte_sinne": true,
+          "zwei_linke_haende": true,
+          "nichtschlaefer": true,
+          "zweistimmiger_gesang": true
+        },
+        "wahlmoeglichkeiten": {}
+      }
+    }
+  },
+  "ausruestung_selected": {
+    "Seeleninstrument": {
+      "anzahl": 1,
+      "angelegt": false
+    },
+    "Kurzbogen": {
+      "anzahl": 1,
+      "angelegt": false
+    },
+    "Pfeile (20)": {
+      "anzahl": 2,
+      "angelegt": false
+    },
+    "Wolfsmesser": {
+      "anzahl": 1,
+      "angelegt": true
+    },
+    "Ledertunika": {
+      "anzahl": 1,
+      "angelegt": true
+    },
+    "Lederbeinlinge": {
+      "anzahl": 1,
+      "angelegt": true
+    },
+    "Wildnispaket": {
+      "anzahl": 1,
+      "angelegt": false
+    },
+    "Reisekleidung": {
+      "anzahl": 1,
+      "angelegt": false
+    }
+  },
+  "ausruestung_ausgegeben": 428,
+  "startgeld_bonus_punkte": 0,
+  "geld_angepasst": 0,
+  "cyberware_installationen": {},
+  "cyberware_inaktiv": [],
+  "cyberware_ausgegeben": 0,
+  "cyberware_nebenwirkungen": [],
+  "selected_superkraefte": {},
+  "verbleibende_attributsteigerungen": 0,
+  "maximale_attributsteigerungen": 5,
+  "verbleibende_fertigkeitssteigerungen": 0,
+  "maximale_fertigkeitssteigerungen": 12,
+  "gesamt_handicap_punkte": 4,
+  "verbleibende_handicap_punkte": 0,
+  "handicap_punkte_gewaehrt": {
+    "Neugierig": 2,
+    "Sanftmütig": 1,
+    "Vorsichtig": 1
+  },
+  "handicap_einloesungen": {},
+  "verbleibende_talente": 0,
+  "pathfinder_kostenlose_talente_gewaehlt": 0,
+  "aufstiege_gesamt": 0,
+  "verbleibende_aufstiege": 0,
+  "volk_effekte": {
+    "attribute": {
+      "Geschicklichkeit": 2
+    },
+    "fertigkeiten": {
+      "Wahrnehmung": {
+        "war_untrainiert": false,
+        "delta": 2
+      }
+    },
+    "talente": [
+      "Nachtsicht"
+    ],
+    "handicaps": [
+      "Schlank",
+      "Zwei linke Hände",
+      "Anspruchsvoll",
+      "Phobie_leicht",
+      "Idealistisch"
+    ]
+  },
+  "talent_zahlungen": {
+    "AH (Fey)": [
+      "handicap_punkte"
+    ],
+    "Magische Handlung": [
+      "handicap_punkte"
+    ]
+  },
+  "talent_effekte": {
+    "AH (Fey)": [
+      {
+        "handicaps": [
+          "Behindernde_Rüstung_leicht"
+        ]
+      }
+    ]
+  },
+  "macht_auspraegungen": {
+    "Heilung": [
+      "Balsam Salabunde"
+    ],
+    "Empathie": [
+      "Bannbaladin",
+      "Sensibar"
+    ],
+    "Blenden": [
+      "Blitz dich find"
+    ],
+    "Schutz": [
+      "Armatrutz"
+    ]
+  },
+  "talent_wahlen": {
+    "Magische Handlung": [
+      [
+        "Melodie der Kunstfertigkeit",
+        "Lied der Erholung"
+      ]
+    ]
+  }
+}

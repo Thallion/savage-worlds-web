@@ -403,7 +403,7 @@
     "Schutz",
     "Eigenschaft erhöhen/senken",
     "Einfluss",
-    "Empathie"
+    "Linderung"
   ],
   "voelker_selected": {
     "Mensch": {
@@ -438,7 +438,7 @@
   "ausruestung_selected": {
     "Zweihandschwert": {
       "anzahl": 1,
-      "angelegt": false
+      "angelegt": true
     },
     "Dolch": {
       "anzahl": 1,
@@ -455,9 +455,17 @@
     "Kettenbeinlinge": {
       "anzahl": 1,
       "angelegt": true
+    },
+    "Geweihtenpaket": {
+      "anzahl": 1,
+      "angelegt": false
+    },
+    "Reisekleidung": {
+      "anzahl": 1,
+      "angelegt": false
     }
   },
-  "ausruestung_ausgegeben": 655,
+  "ausruestung_ausgegeben": 760,
   "startgeld_bonus_punkte": 0,
   "geld_angepasst": 0,
   "cyberware_installationen": {},
@@ -477,8 +485,7 @@
     "Idealistisch": 1
   },
   "handicap_einloesungen": {
-    "attribut": 1,
-    "talent": 1
+    "attribut": 1
   },
   "verbleibende_talente": 0,
   "pathfinder_kostenlose_talente_gewaehlt": 0,
@@ -498,7 +505,7 @@
       "slot"
     ],
     "Rundumschlag": [
-      "slot"
+      "handicap_punkte"
     ],
     "Neue Mächte": [
       "aufstieg"
@@ -517,84 +524,6 @@
       }
     ]
   },
-  "steigerungs_journal": {
-    "entries": [
-      {
-        "timestamp": "2026-10-03 19:41:02",
-        "type": "attribut_steigerung",
-        "rang": "Anfänger",
-        "details": {
-          "name": "Willenskraft",
-          "von": "6",
-          "nach": "8",
-          "kosten": 1,
-          "kosten_typ": "Aufstieg"
-        }
-      },
-      {
-        "timestamp": "2026-10-03 19:41:02",
-        "type": "talent_hinzugefuegt",
-        "rang": "Anfänger",
-        "details": {
-          "name": "Neue Mächte",
-          "kosten": 1,
-          "kosten_typ": "Aufstieg"
-        }
-      },
-      {
-        "timestamp": "2026-10-03 19:41:02",
-        "type": "macht_hinzugefuegt",
-        "rang": "Anfänger",
-        "details": {
-          "name": "Einfluss"
-        }
-      },
-      {
-        "timestamp": "2026-10-03 19:41:02",
-        "type": "macht_hinzugefuegt",
-        "rang": "Anfänger",
-        "details": {
-          "name": "Empathie"
-        }
-      },
-      {
-        "timestamp": "2026-10-03 19:41:02",
-        "type": "fertigkeit_steigerung",
-        "rang": "Anfänger",
-        "details": {
-          "name": "Kämpfen",
-          "von": "8",
-          "nach": "10",
-          "kosten": 1.0,
-          "kosten_typ": "Aufstieg"
-        }
-      },
-      {
-        "timestamp": "2026-10-03 19:41:02",
-        "type": "fertigkeit_steigerung",
-        "rang": "Anfänger",
-        "details": {
-          "name": "Glaube",
-          "von": "6",
-          "nach": "8",
-          "kosten": 0.5,
-          "kosten_typ": "Aufstieg"
-        }
-      },
-      {
-        "timestamp": "2026-10-03 19:41:02",
-        "type": "fertigkeit_steigerung",
-        "rang": "Fortgeschritten",
-        "details": {
-          "name": "Einschüchtern",
-          "von": "6",
-          "nach": "8",
-          "kosten": 0.5,
-          "kosten_typ": "Aufstieg"
-        }
-      }
-    ]
-  },
   "macht_auspraegungen": {
     "Waffe verbessern": [
       "Göttliche Klinge"
@@ -608,8 +537,106 @@
     "Einfluss": [
       "Ehrenhafter Zweikampf"
     ],
-    "Empathie": [
+    "Linderung": [
       "Bann der Furcht"
+    ]
+  },
+  "steigerungs_journal": {
+    "entries": [
+      {
+        "id": "000000000001",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "attribut_steigerung",
+        "rang": "Anfänger",
+        "details": {
+          "name": "Willenskraft",
+          "von": "6",
+          "nach": "8",
+          "kosten": 1,
+          "kosten_typ": "Aufstieg"
+        }
+      },
+      {
+        "id": "000000000002",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "talent_hinzugefuegt",
+        "rang": "Anfänger",
+        "details": {
+          "name": "Neue Mächte",
+          "kosten": 1,
+          "kosten_typ": "Aufstieg"
+        }
+      },
+      {
+        "id": "000000000003",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "macht_hinzugefuegt",
+        "rang": "Anfänger",
+        "details": {
+          "name": "Einfluss"
+        }
+      },
+      {
+        "id": "000000000004",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "macht_hinzugefuegt",
+        "rang": "Anfänger",
+        "details": {
+          "name": "Linderung"
+        }
+      },
+      {
+        "id": "000000000005",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "fertigkeit_steigerung",
+        "rang": "Anfänger",
+        "details": {
+          "name": "Glaube",
+          "von": "6",
+          "nach": "8",
+          "kosten": 0.5,
+          "kosten_typ": "Aufstieg"
+        }
+      },
+      {
+        "id": "000000000006",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "fertigkeit_steigerung",
+        "rang": "Anfänger",
+        "details": {
+          "name": "Einschüchtern",
+          "von": "6",
+          "nach": "8",
+          "kosten": 0.5,
+          "kosten_typ": "Aufstieg"
+        }
+      },
+      {
+        "id": "000000000007",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "fertigkeit_steigerung",
+        "rang": "Anfänger",
+        "details": {
+          "name": "Heilen",
+          "von": "4-2",
+          "nach": "4",
+          "kosten": 0.5,
+          "kosten_typ": "Aufstieg"
+        }
+      },
+      {
+        "id": "000000000008",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "fertigkeit_steigerung",
+        "rang": "Fortgeschritten",
+        "details": {
+          "name": "Götter & Kulte",
+          "von": "4-2",
+          "nach": "4",
+          "kosten": 0.5,
+          "kosten_typ": "Aufstieg"
+        }
+      }
     ]
   }
 }

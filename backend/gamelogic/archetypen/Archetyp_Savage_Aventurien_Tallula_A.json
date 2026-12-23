@@ -1,850 +1,719 @@
 {
-    "profil_daten": {
-        "Name": "Tallula",
-        "Alter": "",
-        "Geschlecht": "",
-        "Konzept": "",
-        "Sprachen": ""
+  "profil_daten": {
+    "Name": "Tallula",
+    "Konzept": "Tsageweihte – quirlige Heilerin, die Streit lieber wegtanzt als austrägt",
+    "Alter": "20",
+    "Geschlecht": "weiblich",
+    "Sprachen": "Garethi"
+  },
+  "active_setting_name": "Savage Aventurien",
+  "char_gen_completed": true,
+  "attribute": {
+    "Geschicklichkeit": {
+      "attribut_name": "Geschicklichkeit",
+      "wert": 10,
+      "modifier": 0
     },
-    "active_setting_name": "Savage Aventurien",
-    "char_gen_completed": true,
-    "settingregeln": {
-        "dynamischer_rueckschlag": false,
-        "entschlossenheit": false,
-        "fanatiker": false,
-        "fertigkeitsspezialisierungen": false,
-        "fieser_schaden": false,
-        "geborener_held": false,
-        "grosse_abenteuer": false,
-        "helden_sterben_nie": false,
-        "keine_machtpunkte": false,
-        "kreativer_kampf": false,
-        "mehr_fertigkeitspunkte": false,
-        "mehr_sprachen": false,
-        "narrenglueck": false,
-        "schnelle_genesung": false,
-        "schwere_entscheidungen": false,
-        "ungepanzerter_held": false,
-        "wundobergrenze": false,
-        "strahlschablone": false,
-        "große_hoehen": false,
-        "verrat": false,
-        "schwierige_heilung": false,
-        "freizeit": false,
-        "riesige_feinde,": false,
-        "schurkische_entschlossenheit": false
+    "Verstand": {
+      "attribut_name": "Verstand",
+      "wert": 6,
+      "modifier": 0
     },
-    "attribute": {
-        "Geschicklichkeit": {
-            "attribut_name": "Geschicklichkeit",
-            "wert": 10,
-            "modifier": 0
-        },
-        "Verstand": {
-            "attribut_name": "Verstand",
-            "wert": 6,
-            "modifier": 0
-        },
-        "Stärke": {
-            "attribut_name": "Stärke",
-            "wert": 4,
-            "modifier": 0
-        },
-        "Konstitution": {
-            "attribut_name": "Konstitution",
-            "wert": 6,
-            "modifier": 0
-        },
-        "Willenskraft": {
-            "attribut_name": "Willenskraft",
-            "wert": 8,
-            "modifier": 0
-        }
+    "Stärke": {
+      "attribut_name": "Stärke",
+      "wert": 4,
+      "modifier": 0
     },
-    "fertigkeiten": {
-        "Allgemeinwissen": {
-            "fertigkeit_name": "Allgemeinwissen",
-            "grundfertigkeit": true,
-            "ausgewaehlt": true,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": 0,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Verstand",
-            "custom": false
-        },
-        "Athletik": {
-            "fertigkeit_name": "Athletik",
-            "grundfertigkeit": true,
-            "ausgewaehlt": true,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 8,
-                "modifier": 0,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Geschicklichkeit",
-            "custom": false
-        },
-        "Heimlichkeit": {
-            "fertigkeit_name": "Heimlichkeit",
-            "grundfertigkeit": true,
-            "ausgewaehlt": true,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": 0,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Geschicklichkeit",
-            "custom": false
-        },
-        "Überreden": {
-            "fertigkeit_name": "Überreden",
-            "grundfertigkeit": true,
-            "ausgewaehlt": true,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 6,
-                "modifier": 0,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Willenskraft",
-            "custom": false
-        },
-        "Wahrnehmung": {
-            "fertigkeit_name": "Wahrnehmung",
-            "grundfertigkeit": true,
-            "ausgewaehlt": true,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 6,
-                "modifier": 0,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Verstand",
-            "custom": false
-        },
-        "Kämpfen": {
-            "fertigkeit_name": "Kämpfen",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 8,
-                "modifier": 0,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Geschicklichkeit",
-            "custom": false
-        },
-        "Schießen": {
-            "fertigkeit_name": "Schießen",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Geschicklichkeit",
-            "custom": false
-        },
-        "Diebeskunst": {
-            "fertigkeit_name": "Diebeskunst",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Geschicklichkeit",
-            "custom": false
-        },
-        "Überleben": {
-            "fertigkeit_name": "Überleben",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Verstand",
-            "custom": false
-        },
-        "Reiten": {
-            "fertigkeit_name": "Reiten",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Geschicklichkeit",
-            "custom": false
-        },
-        "Fahren": {
-            "fertigkeit_name": "Fahren",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Geschicklichkeit",
-            "custom": false
-        },
-        "Seefahrt": {
-            "fertigkeit_name": "Seefahrt",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Geschicklichkeit",
-            "custom": false
-        },
-        "Pilot": {
-            "fertigkeit_name": "Pilot",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Geschicklichkeit",
-            "custom": false
-        },
-        "Darbietung": {
-            "fertigkeit_name": "Darbietung",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Willenskraft",
-            "custom": false
-        },
-        "Einschüchtern": {
-            "fertigkeit_name": "Einschüchtern",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Willenskraft",
-            "custom": false
-        },
-        "Glaube": {
-            "fertigkeit_name": "Glaube",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 8,
-                "modifier": 0,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Willenskraft",
-            "custom": false
-        },
-        "Heilen": {
-            "fertigkeit_name": "Heilen",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": 0,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Verstand",
-            "custom": false
-        },
-        "Provozieren": {
-            "fertigkeit_name": "Provozieren",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Verstand",
-            "custom": false
-        },
-        "Reparieren": {
-            "fertigkeit_name": "Reparieren",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Verstand",
-            "custom": false
-        },
-        "Glücksspiel": {
-            "fertigkeit_name": "Glücksspiel",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Verstand",
-            "custom": false
-        },
-        "Kriegskunst": {
-            "fertigkeit_name": "Kriegskunst",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Verstand",
-            "custom": false
-        },
-        "Zaubern": {
-            "fertigkeit_name": "Zaubern",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Verstand",
-            "custom": false
-        },
-        "Alchemie": {
-            "fertigkeit_name": "Alchemie",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Verstand",
-            "custom": false
-        },
-        "Recherche": {
-            "fertigkeit_name": "Recherche",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Verstand",
-            "custom": false
-        },
-        "Sprache": {
-            "fertigkeit_name": "Sprache",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Verstand",
-            "custom": false
-        },
-        "Magie": {
-            "fertigkeit_name": "Magie",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Willenskraft",
-            "custom": false
-        },
-        "Wissen (Geschichtswissen)": {
-            "fertigkeit_name": "Wissen (Geschichtswissen)",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Verstand",
-            "custom": false
-        },
-        "Wissen (Götter & Kulte)": {
-            "fertigkeit_name": "Wissen (Götter & Kulte)",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Verstand",
-            "custom": false
-        },
-        "Wissen (Sagen & Legenden)": {
-            "fertigkeit_name": "Wissen (Sagen & Legenden)",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Verstand",
-            "custom": false
-        },
-        "Wissen (Magie & Sphärenkunde)": {
-            "fertigkeit_name": "Wissen (Magie & Sphärenkunde)",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Verstand",
-            "custom": false
-        },
-        "Wissen (Rechtskunde)": {
-            "fertigkeit_name": "Wissen (Rechtskunde)",
-            "grundfertigkeit": false,
-            "ausgewaehlt": false,
-            "aktiv": true,
-            "wuerfel": {
-                "value": 4,
-                "modifier": -2,
-                "typ": "fertigkeit"
-            },
-            "attribut": "Verstand",
-            "custom": false
-        }
+    "Konstitution": {
+      "attribut_name": "Konstitution",
+      "wert": 6,
+      "modifier": 0
     },
-    "selected_elements": {
-        "voelker": {
-            "Mensch": {
-                "ausgewaehlt": true
-            }
-        },
-        "handicaps": {
-            "Neugierig": {
-                "ausgewaehlt": true,
-                "stufe": "schwer",
-                "punkte": 2
-            },
-            "Pazifist_leicht": {
-                "ausgewaehlt": true,
-                "stufe": "leicht",
-                "punkte": 1
-            },
-            "Schwur_leicht": {
-                "ausgewaehlt": true,
-                "stufe": "leicht",
-                "punkte": 1
-            },
-            "Schwur_schwer": {
-                "ausgewaehlt": true,
-                "stufe": "schwer",
-                "punkte": 2
-            }
-        },
-        "talente": {
-            "Aufmerksamkeit": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "neue_maechte": 0,
-                "machtpunkte": 0
-            },
-            "AH (Wunder: Tsa)": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "neue_maechte": 3,
-                "machtpunkte": 10
-            },
-            "Schnelle Heilung": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "neue_maechte": 0,
-                "machtpunkte": 0
-            },
-            "Flexible Wunder (Tsa)": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "neue_maechte": 0,
-                "machtpunkte": 0
-            },
-            "Gnade": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "neue_maechte": 0,
-                "machtpunkte": 0
-            },
-            "Neue Mächte": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "neue_maechte": 2,
-                "machtpunkte": 0
-            },
-            "Beziehungen": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "neue_maechte": 0,
-                "machtpunkte": 0
-            },
-            "Tierempathie": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "neue_maechte": 0,
-                "machtpunkte": 0
-            },
-            "Neue Mächte_2": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "neue_maechte": 2,
-                "machtpunkte": 0
-            },
-            "Neue Mächte_3": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "neue_maechte": 2,
-                "machtpunkte": 0
-            }
-        },
-        "maechte": {
-            "Heilung": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "machtpunkte": 3,
-                "reichweite": "B",
-                "dauer": "Sofort"
-            },
-            "Dunkelsicht": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "machtpunkte": 1,
-                "reichweite": "VER",
-                "dauer": "1 Stunde"
-            },
-            "Schutz vor Naturgewalten": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "machtpunkte": 2,
-                "reichweite": "VER",
-                "dauer": "1 Stunde"
-            },
-            "Linderung": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "machtpunkte": 1,
-                "reichweite": "VER",
-                "dauer": "Sofort"
-            },
-            "Arkaner Schutz": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "machtpunkte": 1,
-                "reichweite": "VER 5",
-                "dauer": "—"
-            },
-            "Aufspüren": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "machtpunkte": 3,
-                "reichweite": "Selbst",
-                "dauer": "10 Minuten"
-            },
-            "Gedankenlesen": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "machtpunkte": 2,
-                "reichweite": "VER",
-                "dauer": "Sofort"
-            }
-        },
-        "superkraefte": {},
-        "cyberware": {},
-        "ausruestung": {}
-    },
-    "selected_handicaps": [
-        "Neugierig",
-        "Pazifist_leicht",
-        "Schwur_leicht",
-        "Schwur_schwer"
-    ],
-    "selected_talente": [
-        "Aufmerksamkeit",
-        "AH (Wunder: Tsa)",
-        "Schnelle Heilung",
-        "Flexible Wunder (Tsa)",
-        "Gnade",
-        "Neue Mächte",
-        "Beziehungen",
-        "Tierempathie",
-        "Neue Mächte_2",
-        "Neue Mächte_3"
-    ],
-    "selected_maechte": [
-        "Heilung",
-        "Dunkelsicht",
-        "Schutz vor Naturgewalten",
-        "Linderung",
-        "Arkaner Schutz",
-        "Aufspüren",
-        "Gedankenlesen"
-    ],
-    "selected_superkraefte": [],
-    "selected_cyberware": [],
-    "voelker_selected": {
-        "Elf": false,
-        "Halbelf": false,
-        "Halbork": false,
-        "Mensch": true,
-        "Zwerg": false,
-        "Goblin": false,
-        "Ork": false,
-        "Achaz": false,
-        "Holberker": false
-    },
-    "voelker_auswahlen": {},
-    "selected_allgemeine_ausruestung": [],
-    "selected_waffen": [],
-    "selected_ruestungen": [],
-    "selected_schilde": [],
-    "ausruestung_mengen": {},
-    "rang": "Fortgeschritten",
-    "verbleibende_aufstiege": 0,
-    "aufstiege_gesamt": 7.0,
-    "verbleibende_attributsteigerungen": 0,
-    "verbleibende_fertigkeitssteigerungen": 0,
-    "verfuegbare_maechte": 2,
-    "anzahl_maechte": 9,
-    "machtpunkte": 10,
-    "machtstufe": "III",
-    "superkraft_punkte_gesamt": 0,
-    "superkraft_punkte_verbraucht": 0,
-    "kraftobergrenze": 15,
-    "vermoegen": 1000,
-    "erschoepfung": 0,
-    "zusaetzliche_talente": 0,
-    "gesamt_handicap_punkte": 4,
-    "verbleibende_handicap_punkte": 0,
-    "pathfinder_kostenlose_talente_gewaehlt": 0,
-    "steigerungs_journal": {
-        "cost_entries": [
-            {
-                "typ": "attribut",
-                "name": "Geschicklichkeit",
-                "wert": 6,
-                "zahlungsquelle": "Attributspunkte",
-                "kosten": 1
-            },
-            {
-                "typ": "attribut",
-                "name": "Geschicklichkeit",
-                "wert": 8,
-                "zahlungsquelle": "Attributspunkte",
-                "kosten": 1
-            },
-            {
-                "typ": "attribut",
-                "name": "Willenskraft",
-                "wert": 6,
-                "zahlungsquelle": "Attributspunkte",
-                "kosten": 1
-            },
-            {
-                "typ": "attribut",
-                "name": "Verstand",
-                "wert": 6,
-                "zahlungsquelle": "Attributspunkte",
-                "kosten": 1
-            },
-            {
-                "typ": "attribut",
-                "name": "Konstitution",
-                "wert": 6,
-                "zahlungsquelle": "Attributspunkte",
-                "kosten": 1
-            },
-            {
-                "typ": "fertigkeit",
-                "name": "Kämpfen",
-                "wert": 4,
-                "zahlungsquelle": "Fertigkeitspunkte",
-                "kosten": 1
-            },
-            {
-                "typ": "fertigkeit",
-                "name": "Glaube",
-                "wert": 4,
-                "zahlungsquelle": "Fertigkeitspunkte",
-                "kosten": 1
-            },
-            {
-                "typ": "fertigkeit",
-                "name": "Heilen",
-                "wert": 4,
-                "zahlungsquelle": "Fertigkeitspunkte",
-                "kosten": 1
-            },
-            {
-                "typ": "fertigkeit",
-                "name": "Kämpfen",
-                "wert": 6,
-                "zahlungsquelle": "Fertigkeitspunkte",
-                "kosten": 1
-            },
-            {
-                "typ": "fertigkeit",
-                "name": "Kämpfen",
-                "wert": 8,
-                "zahlungsquelle": "Fertigkeitspunkte",
-                "kosten": 1
-            },
-            {
-                "typ": "fertigkeit",
-                "name": "Athletik",
-                "wert": 6,
-                "zahlungsquelle": "Fertigkeitspunkte",
-                "kosten": 1
-            },
-            {
-                "typ": "fertigkeit",
-                "name": "Athletik",
-                "wert": 8,
-                "zahlungsquelle": "Fertigkeitspunkte",
-                "kosten": 1
-            },
-            {
-                "typ": "fertigkeit",
-                "name": "Glaube",
-                "wert": 6,
-                "zahlungsquelle": "Fertigkeitspunkte",
-                "kosten": 1
-            },
-            {
-                "typ": "fertigkeit",
-                "name": "Glaube",
-                "wert": 8,
-                "zahlungsquelle": "Fertigkeitspunkte",
-                "kosten": 2
-            },
-            {
-                "typ": "fertigkeit",
-                "name": "Wahrnehmung",
-                "wert": 6,
-                "zahlungsquelle": "Fertigkeitspunkte",
-                "kosten": 1
-            },
-            {
-                "typ": "fertigkeit",
-                "name": "Überreden",
-                "wert": 6,
-                "zahlungsquelle": "Fertigkeitspunkte",
-                "kosten": 1
-            },
-            {
-                "typ": "attribut",
-                "name": "Geschicklichkeit",
-                "wert": 10,
-                "zahlungsquelle": "Handicap-Punkte",
-                "kosten": 2
-            },
-            {
-                "typ": "attribut",
-                "name": "Willenskraft",
-                "wert": 8,
-                "zahlungsquelle": "Handicap-Punkte",
-                "kosten": 2
-            },
-            {
-                "typ": "talent",
-                "name": "AH (Wunder: Tsa)",
-                "zahlungsquelle": "Aufstiege",
-                "kosten": 1
-            },
-            {
-                "typ": "talent",
-                "name": "Gnade",
-                "zahlungsquelle": "Aufstiege",
-                "kosten": 1
-            },
-            {
-                "typ": "talent",
-                "name": "Neue Mächte",
-                "zahlungsquelle": "Aufstiege",
-                "kosten": 1
-            },
-            {
-                "typ": "talent",
-                "name": "Beziehungen",
-                "zahlungsquelle": "Aufstiege",
-                "kosten": 1
-            },
-            {
-                "typ": "talent",
-                "name": "Tierempathie",
-                "zahlungsquelle": "Aufstiege",
-                "kosten": 1
-            },
-            {
-                "typ": "talent",
-                "name": "Neue Mächte_2",
-                "zahlungsquelle": "Aufstiege",
-                "kosten": 1
-            },
-            {
-                "typ": "talent",
-                "name": "Neue Mächte_3",
-                "zahlungsquelle": "Aufstiege",
-                "kosten": 1
-            }
-        ]
+    "Willenskraft": {
+      "attribut_name": "Willenskraft",
+      "wert": 8,
+      "modifier": 0
     }
+  },
+  "fertigkeiten": {
+    "Allgemeinwissen": {
+      "fertigkeit_name": "Allgemeinwissen",
+      "grundfertigkeit": true,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Athletik": {
+      "fertigkeit_name": "Athletik",
+      "grundfertigkeit": true,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 8,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Heimlichkeit": {
+      "fertigkeit_name": "Heimlichkeit",
+      "grundfertigkeit": true,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Überreden": {
+      "fertigkeit_name": "Überreden",
+      "grundfertigkeit": true,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 6,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Willenskraft"
+    },
+    "Wahrnehmung": {
+      "fertigkeit_name": "Wahrnehmung",
+      "grundfertigkeit": true,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 6,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Kämpfen": {
+      "fertigkeit_name": "Kämpfen",
+      "grundfertigkeit": false,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 6,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Schießen": {
+      "fertigkeit_name": "Schießen",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Diebeskunst": {
+      "fertigkeit_name": "Diebeskunst",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Überleben": {
+      "fertigkeit_name": "Überleben",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Reiten": {
+      "fertigkeit_name": "Reiten",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Fahren": {
+      "fertigkeit_name": "Fahren",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Seefahrt": {
+      "fertigkeit_name": "Seefahrt",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Fliegen": {
+      "fertigkeit_name": "Fliegen",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Geschicklichkeit"
+    },
+    "Darbietung": {
+      "fertigkeit_name": "Darbietung",
+      "grundfertigkeit": false,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Willenskraft"
+    },
+    "Einschüchtern": {
+      "fertigkeit_name": "Einschüchtern",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Willenskraft"
+    },
+    "Glaube": {
+      "fertigkeit_name": "Glaube",
+      "grundfertigkeit": false,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 8,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Willenskraft"
+    },
+    "Heilen": {
+      "fertigkeit_name": "Heilen",
+      "grundfertigkeit": false,
+      "ausgewaehlt": true,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 6,
+        "modifier": 0,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Provozieren": {
+      "fertigkeit_name": "Provozieren",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Reparieren": {
+      "fertigkeit_name": "Reparieren",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Kriegskunst": {
+      "fertigkeit_name": "Kriegskunst",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Zaubern (VER)": {
+      "fertigkeit_name": "Zaubern (VER)",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Zaubern (WIL)": {
+      "fertigkeit_name": "Zaubern (WIL)",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Willenskraft"
+    },
+    "Alchemie": {
+      "fertigkeit_name": "Alchemie",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Recherche": {
+      "fertigkeit_name": "Recherche",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Sprache": {
+      "fertigkeit_name": "Sprache",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Geschichtswissen & Geographie": {
+      "fertigkeit_name": "Geschichtswissen & Geographie",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Götter & Kulte": {
+      "fertigkeit_name": "Götter & Kulte",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Sagen & Legenden": {
+      "fertigkeit_name": "Sagen & Legenden",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    },
+    "Magie & Sphärenkunde": {
+      "fertigkeit_name": "Magie & Sphärenkunde",
+      "grundfertigkeit": false,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "wuerfel": {
+        "value": 4,
+        "modifier": -2,
+        "typ": "fertigkeit"
+      },
+      "attribut": "Verstand"
+    }
+  },
+  "selected_handicaps": [
+    "Neugierig",
+    "Pazifist_leicht",
+    "Schwur_leicht",
+    "Schwur_schwer"
+  ],
+  "selected_talente": [
+    "AH (Wunder: Tsa)",
+    "Schnelle Heilung",
+    "Flexible Wunder (Tsa)",
+    "Aufmerksamkeit",
+    "Neue Mächte",
+    "Gnade",
+    "Tierempathie",
+    "Neue Mächte",
+    "Beziehungen",
+    "Neue Mächte"
+  ],
+  "selected_maechte": [
+    "Heilung",
+    "Schutz",
+    "Abwehren",
+    "Linderung",
+    "Schutz vor Naturgewalten",
+    "Heiligtum",
+    "Gestaltwandeln",
+    "Arkaner Schutz",
+    "Aufspüren"
+  ],
+  "voelker_selected": {
+    "Mensch": {
+      "name": "Mensch",
+      "handicaps": [],
+      "talente": [],
+      "besonderheiten": [
+        "Anpassungsfähig (Freies Anfängertalent nach Wahl)"
+      ],
+      "sprachen": [
+        "Gemeinsprache"
+      ],
+      "altersspanne": "Erwachsen mit 18, Alt mit 55, maximales Alter 70-110",
+      "groesse_maennlich": "1,60-1,95m, 60-100kg (Durchschnitt 1,77m, 80kg)",
+      "groesse_weiblich": "1,50-1,85m, 45-85kg (Durchschnitt 1,67m, 65kg)",
+      "aktiv": true,
+      "custom": false,
+      "effects": {
+        "attribute_bonuses": {},
+        "robustheit_bonus": 0,
+        "bewegungsweite_bonus": 0,
+        "fertigkeits_startboni": {},
+        "auto_talente": [],
+        "auto_handicaps": [],
+        "spezielle_effekte": {},
+        "wahlmoeglichkeiten": {
+          "freies_talent": true
+        }
+      }
+    }
+  },
+  "ausruestung_selected": {
+    "Prisma": {
+      "anzahl": 1,
+      "angelegt": false
+    },
+    "Kampfstab": {
+      "anzahl": 1,
+      "angelegt": true
+    },
+    "Feine Kleidung": {
+      "anzahl": 1,
+      "angelegt": false
+    },
+    "Reisekleidung": {
+      "anzahl": 1,
+      "angelegt": false
+    },
+    "Geweihtenpaket": {
+      "anzahl": 1,
+      "angelegt": false
+    },
+    "Heilertasche": {
+      "anzahl": 1,
+      "angelegt": false
+    },
+    "Schleuder": {
+      "anzahl": 1,
+      "angelegt": false
+    },
+    "Schleudersteine (20)": {
+      "anzahl": 1,
+      "angelegt": false
+    }
+  },
+  "ausruestung_ausgegeben": 301,
+  "startgeld_bonus_punkte": 0,
+  "geld_angepasst": 0,
+  "cyberware_installationen": {},
+  "cyberware_inaktiv": [],
+  "cyberware_ausgegeben": 0,
+  "cyberware_nebenwirkungen": [],
+  "selected_superkraefte": {},
+  "verbleibende_attributsteigerungen": 0,
+  "maximale_attributsteigerungen": 6,
+  "verbleibende_fertigkeitssteigerungen": 0,
+  "maximale_fertigkeitssteigerungen": 12,
+  "gesamt_handicap_punkte": 4,
+  "verbleibende_handicap_punkte": 0,
+  "handicap_punkte_gewaehrt": {
+    "Neugierig": 2,
+    "Pazifist_leicht": 1,
+    "Schwur_leicht": 1
+  },
+  "handicap_einloesungen": {
+    "attribut": 1
+  },
+  "verbleibende_talente": 0,
+  "pathfinder_kostenlose_talente_gewaehlt": 0,
+  "aufstiege_gesamt": 7,
+  "verbleibende_aufstiege": 0,
+  "volk_effekte": {
+    "attribute": {},
+    "fertigkeiten": {},
+    "talente": [],
+    "handicaps": [],
+    "wahl": {
+      "typ": "talent"
+    }
+  },
+  "talent_zahlungen": {
+    "AH (Wunder: Tsa)": [
+      "slot"
+    ],
+    "Aufmerksamkeit": [
+      "handicap_punkte"
+    ],
+    "Neue Mächte": [
+      "aufstieg",
+      "aufstieg",
+      "aufstieg"
+    ],
+    "Gnade": [
+      "aufstieg"
+    ],
+    "Tierempathie": [
+      "aufstieg"
+    ],
+    "Beziehungen": [
+      "aufstieg"
+    ]
+  },
+  "talent_effekte": {
+    "AH (Wunder: Tsa)": [
+      {
+        "handicaps": [
+          "Schwur_schwer"
+        ],
+        "talente": [
+          "Schnelle Heilung",
+          "Flexible Wunder (Tsa)"
+        ]
+      }
+    ]
+  },
+  "macht_auspraegungen": {
+    "Heilung": [
+      "Eidechsenregeneration",
+      "Tsas Lebensschutz"
+    ],
+    "Schutz": [
+      "Eidechsenhaut"
+    ],
+    "Abwehren": [
+      "Friedvolle Aura",
+      "Aura der Friedfertigkeit (Prisma, Eidechsenkleidung)"
+    ],
+    "Linderung": [
+      "Freiheit des Lichts (Prisma)"
+    ],
+    "Schutz vor Naturgewalten": [
+      "Zuflucht finden"
+    ],
+    "Heiligtum": [
+      "Aura des Regenbogens"
+    ],
+    "Gestaltwandeln": [
+      "Eidechsengestalt"
+    ],
+    "Arkaner Schutz": [
+      "Magieschutz"
+    ],
+    "Aufspüren": [
+      "Göttlicher Fingerzeig"
+    ]
+  },
+  "steigerungs_journal": {
+    "entries": [
+      {
+        "id": "000000000001",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "talent_hinzugefuegt",
+        "rang": "Anfänger",
+        "details": {
+          "name": "Neue Mächte",
+          "kosten": 1,
+          "kosten_typ": "Aufstieg"
+        }
+      },
+      {
+        "id": "000000000002",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "macht_hinzugefuegt",
+        "rang": "Anfänger",
+        "details": {
+          "name": "Linderung"
+        }
+      },
+      {
+        "id": "000000000003",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "macht_hinzugefuegt",
+        "rang": "Anfänger",
+        "details": {
+          "name": "Schutz vor Naturgewalten"
+        }
+      },
+      {
+        "id": "000000000004",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "talent_hinzugefuegt",
+        "rang": "Anfänger",
+        "details": {
+          "name": "Gnade",
+          "kosten": 1,
+          "kosten_typ": "Aufstieg"
+        }
+      },
+      {
+        "id": "000000000005",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "talent_hinzugefuegt",
+        "rang": "Anfänger",
+        "details": {
+          "name": "Tierempathie",
+          "kosten": 1,
+          "kosten_typ": "Aufstieg"
+        }
+      },
+      {
+        "id": "000000000006",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "talent_hinzugefuegt",
+        "rang": "Fortgeschritten",
+        "details": {
+          "name": "Neue Mächte",
+          "kosten": 1,
+          "kosten_typ": "Aufstieg"
+        }
+      },
+      {
+        "id": "000000000007",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "macht_hinzugefuegt",
+        "rang": "Fortgeschritten",
+        "details": {
+          "name": "Heiligtum"
+        }
+      },
+      {
+        "id": "000000000008",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "macht_hinzugefuegt",
+        "rang": "Fortgeschritten",
+        "details": {
+          "name": "Gestaltwandeln"
+        }
+      },
+      {
+        "id": "000000000009",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "talent_hinzugefuegt",
+        "rang": "Fortgeschritten",
+        "details": {
+          "name": "Beziehungen",
+          "kosten": 1,
+          "kosten_typ": "Aufstieg"
+        }
+      },
+      {
+        "id": "00000000000a",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "attribut_steigerung",
+        "rang": "Fortgeschritten",
+        "details": {
+          "name": "Geschicklichkeit",
+          "von": "8",
+          "nach": "10",
+          "kosten": 1,
+          "kosten_typ": "Aufstieg"
+        }
+      },
+      {
+        "id": "00000000000b",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "talent_hinzugefuegt",
+        "rang": "Fortgeschritten",
+        "details": {
+          "name": "Neue Mächte",
+          "kosten": 1,
+          "kosten_typ": "Aufstieg"
+        }
+      },
+      {
+        "id": "00000000000c",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "macht_hinzugefuegt",
+        "rang": "Fortgeschritten",
+        "details": {
+          "name": "Arkaner Schutz"
+        }
+      },
+      {
+        "id": "00000000000d",
+        "timestamp": "2026-12-23 12:00:00",
+        "type": "macht_hinzugefuegt",
+        "rang": "Fortgeschritten",
+        "details": {
+          "name": "Aufspüren"
+        }
+      }
+    ]
+  }
 }

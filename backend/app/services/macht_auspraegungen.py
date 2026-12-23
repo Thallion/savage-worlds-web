@@ -87,6 +87,14 @@ def entferne_auspraegungen(daten: dict, macht_name: str) -> None:
     (daten.get("eigene_auspraegungen") or {}).pop(macht_name, None)
 
 
+def mit_artefaktnamen(name: str, macht: dict) -> str:
+    """Name eines Ringzaubers, wie ihn das Setting führt: Die Ausprägungen des
+    Lebensrings tragen inzwischen den Zusatz „(Lebensring)“."""
+    namen = {a["name"] for a in verfuegbare_auspraegungen(macht)}
+    neu = f"{name} (Lebensring)"
+    return neu if name not in namen and neu in namen else name
+
+
 def migriere_verschobene_auspraegungen(daten: dict, setting: dict) -> bool:
     """Zieht gewählte Ausprägungen um, die das Setting inzwischen einer anderen
     Macht zuordnet. Beherrscht der Charakter die neue Macht, wandert die Wahl
@@ -104,6 +112,10 @@ def migriere_verschobene_auspraegungen(daten: dict, setting: dict) -> bool:
         if macht is None:
             continue
         bekannt = {a["name"] for a in alle_auspraegungen(daten, macht, macht_name)}
+        umbenannt = [n if n in bekannt else mit_artefaktnamen(n, macht) for n in gewaehlt or []]
+        if umbenannt != (gewaehlt or []):
+            auswahl[macht_name] = gewaehlt = list(dict.fromkeys(umbenannt))
+            geaendert = True
         for name in [n for n in gewaehlt or [] if n not in bekannt]:
             geaendert = True
             ziel = next(

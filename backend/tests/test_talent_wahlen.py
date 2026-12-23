@@ -181,7 +181,24 @@ def test_ringzauber_verweisen_auf_vorhandene_auspraegungen():
     setting = load_setting("Savage Aventurien")
     assert not [t for t in setting["talente"].values() if t["kategorie"] == "Lebensring"]
     for macht, auspraegung in filter(None, RINGZAUBER.values()):
-        assert auspraegung in {a["name"] for a in setting["maechte"][macht]["auspraegungen"]}
+        assert f"{auspraegung} (Lebensring)" in {a["name"] for a in setting["maechte"][macht]["auspraegungen"]}
+
+
+def test_gewaehlte_ringzauber_bekommen_den_artefaktnamen():
+    from app.services.macht_auspraegungen import migriere_verschobene_auspraegungen
+
+    setting = load_setting("Savage Aventurien")
+    d = {
+        "selected_maechte": ["Geschoss", "Heilung"],
+        "macht_auspraegungen": {"Geschoss": ["Eispfeil", "Eiskristalle"], "Heilung": ["Heilkräfte der Natur"]},
+    }
+    assert migriere_verschobene_auspraegungen(d, setting)
+    assert d["macht_auspraegungen"] == {
+        "Geschoss": ["Eispfeil", "Eiskristalle (Lebensring)"],
+        "Heilung": ["Heilkräfte der Natur (Lebensring)"],
+    }
+    assert "eigene_auspraegungen" not in d
+    assert not migriere_verschobene_auspraegungen(d, setting)
 
 
 def test_migration_erstattet_ringzauber():
@@ -204,7 +221,7 @@ def test_migration_erstattet_ringzauber():
     assert d["selected_talente"] == ["AH (Geode)"]
     assert d["verbleibende_aufstiege"] == 3  # Heilkräfte, Eiskristalle (Quelle unbekannt)
     assert d["verbleibende_handicap_punkte"] == 2
-    assert d["macht_auspraegungen"] == {"Heilung": ["Heilkräfte der Natur"]}
+    assert d["macht_auspraegungen"] == {"Heilung": ["Heilkräfte der Natur (Lebensring)"]}
     assert [e["details"]["name"] for e in d["steigerungs_journal"]["entries"]] == ["Mutig"]
     assert not migriere_ringzauber(d, setting)
 
@@ -329,9 +346,9 @@ def test_artefaktkraefte_verweisen_auf_vorhandene_auspraegungen():
     setting = load_setting("Savage Aventurien")
     artefakte = {
         n: a["beschreibung"] for n, a in setting["ausruestung"].items()
-        if a["kategorie"] == "Traditionsartefakt" and " -> " in a["beschreibung"] and n != "Lebensring"
+        if a["kategorie"] == "Traditionsartefakt" and " -> " in a["beschreibung"]
     }
-    assert len(artefakte) == 57
+    assert len(artefakte) == 58
     for name, text in artefakte.items():
         for eintrag in text.split("beherrschen: ")[1].split(" · "):
             kraft, macht = eintrag.split(" -> ")

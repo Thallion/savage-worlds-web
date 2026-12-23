@@ -184,7 +184,8 @@ Spezialisten verwässert. Das gilt für DSA-Zauber erst recht. *Volles Rohr!* se
 
 **4.10 Traditionsartefakte sind Fluff (umgesetzt).** Wie beim Lebensring gibt ein Artefakt keine Mächte, es zeigt nur, wie der
 Zauber aussieht: Wer *Strahl* beherrscht, wirkt ihn als *Energiestrahl* aus dem Magierstab, mit normalen Kosten und normaler
-Probe. 337 Fähigkeiten wurden so zu 257 neuen Ausprägungen mit dem Artefakt im Namen.
+Probe. 337 Fähigkeiten wurden so zu 257 neuen Ausprägungen mit dem Artefakt im Namen; auch die zwölf Ringzauber tragen
+jetzt den Zusatz „(Lebensring)“.
 
 - Die Bindung ist keine Ausprägung mehr: Jedes Artefakt ist an seinen Träger gebunden und im normalen Gebrauch unzerbrechlich.
 - Gleiche Kräfte stehen nur einmal da, stärkere Stufen derselben Kraft sind zusammengelegt. Tägliche Gratiseffekte und

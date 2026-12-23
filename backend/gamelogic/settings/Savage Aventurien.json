@@ -8553,7 +8553,7 @@
           "beschreibung": "Um das Ziel der Liturgie anzugreifen, ist eine Probe auf Willenskraft (Bedrohungen standhalten) des Gegners notwendig, bei der er mehr haben muss, als der Geweihte mit dieser Liturgie erzielt hat."
         },
         {
-          "name": "Wirbelnder Luftschild",
+          "name": "Wirbelnder Luftschild (Lebensring)",
           "beschreibung": "Wirbelnde Luft lenkt Geschosse ab. Wirkt nur gegen Fernkampf. Mit Zusätzlichen Empfängern schützt sie auch Gefährten (DSA: Machtvoller Luftschild)."
         },
         {
@@ -9914,11 +9914,11 @@
           "beschreibung": "Es manifestiert sich eine Handvoll eines bestimmten Elements nach Wahl des Zaubernden."
         },
         {
-          "name": "Beherrscher der Flammen",
+          "name": "Beherrscher der Flammen (Lebensring)",
           "beschreibung": "Der Geode facht natürliche Flammen bis Lagerfeuergröße an, dämpft oder löscht sie."
         },
         {
-          "name": "Macht über Regen",
+          "name": "Macht über Regen (Lebensring)",
           "beschreibung": "Vorhandene Wolken regnen ab, neue entstehen nicht. Nutzt den Modifikator Wetter."
         },
         {
@@ -10240,7 +10240,7 @@
           "beschreibung": "Es entsteht ein gewaltiger Schneesturm in der Nähe des Geweihten."
         },
         {
-          "name": "Frostwelle",
+          "name": "Frostwelle (Lebensring)",
           "beschreibung": "Eine Welle eisiger Kälte trifft alle Lebewesen im Bereich. Bei Dienern Sumus verpönt."
         },
         {
@@ -10303,7 +10303,7 @@
           "beschreibung": "Das verzauberte Fluggerät, meist ein Besen, trägt die Hexe durch die Luft. (Auch als Artefaktkraft: Fluggerät.)"
         },
         {
-          "name": "Launen des Windes",
+          "name": "Launen des Windes (Lebensring)",
           "beschreibung": "Der Geode wird schwerelos und lässt sich vom Wind tragen."
         },
         {
@@ -10853,7 +10853,7 @@
           "beschreibung": "Diese Liturgie ruft einen der Wurfsterne des Phex herbei, einen Talisman der Phexkirche."
         },
         {
-          "name": "Eiskristalle",
+          "name": "Eiskristalle (Lebensring)",
           "beschreibung": "Scharfe Eiskristalle schießen auf das Ziel zu. Bei Dienern Sumus verpönt."
         },
         {
@@ -11206,7 +11206,7 @@
           "beschreibung": "Die Liturgie wirkt wie ein Schutzsegen gegen charyptide Wesenheiten auf das Wasser, das damit als einfach geweihter Boden gilt."
         },
         {
-          "name": "Schutzzone vor Bösem",
+          "name": "Schutzzone vor Bösem (Lebensring)",
           "beschreibung": "Geister, Untote und Dämonen scheuen davor zurück, den Geschützten anzugreifen."
         },
         {
@@ -11377,7 +11377,7 @@
           "beschreibung": "Der Segen verschließt Wunden und verhindert Wundbrand."
         },
         {
-          "name": "Heilkräfte der Natur",
+          "name": "Heilkräfte der Natur (Lebensring)",
           "beschreibung": "Das Ziel ruht 30 Minuten unter Laub oder auf Humus, während sich seine Wunden schließen. Mit dem Modifikator Neutralisieren heilt der Geode auch Gift und Krankheit (DSA: Machtvolle Heilkräfte)."
         },
         {
@@ -12089,7 +12089,7 @@
           "beschreibung": "Alle Lebewesen in der Zone werden von Schmerzwellen erfasst und Angeschlagen, solange ihre Robustheit nicht ausreicht."
         },
         {
-          "name": "Seelenfeuer",
+          "name": "Seelenfeuer (Lebensring)",
           "beschreibung": "Flammen, die nur Lebewesen verbrennen und totes Material unversehrt lassen."
         },
         {
@@ -12350,7 +12350,7 @@
           "beschreibung": "Durch diese Liturgie füllt sich der bezeichnete Raum mit Atemluft."
         },
         {
-          "name": "Wasserbann",
+          "name": "Wasserbann (Lebensring)",
           "beschreibung": "Eine Luftblase hält das Wasser fern und spendet Atemluft. Der Geschützte sinkt und kann nicht schwimmen. Mit Zusätzlichen Empfängern umschließt sie mehrere Personen (DSA: Machtvoller Wasserbann)."
         },
         {
@@ -12567,7 +12567,7 @@
           "beschreibung": "Largorax’ Hammer erscheint hinter der geöffneten Tür."
         },
         {
-          "name": "Magnetismus",
+          "name": "Magnetismus (Lebensring)",
           "beschreibung": "Der Geode bewegt mit magnetischer Kraft Gegenstände aus Metall und entreißt Gegnern ihre Waffen."
         },
         {
@@ -12630,7 +12630,7 @@
           "beschreibung": "Mittels dieses Zaubers kann ein Held sich und maximal Stein Gegenstände (Kleidung, Waffen usw.) an einen anderen Ort teleportieren."
         },
         {
-          "name": "Weg durch Sumus Leib",
+          "name": "Weg durch Sumus Leib (Lebensring)",
           "beschreibung": "Der Geode reist durch Erde oder Fels an eine verbundene Stelle, ohne Metall außer dem Ring. Mit Zusätzlichen Empfängern nimmt er Gefährten mit (DSA: Pforte durch Sumus Leib)."
         }
       ]
@@ -20227,7 +20227,7 @@
       "gewicht": 0.1,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Geoden: goldener Halsreif in Gestalt einer Schlange, die sich in den Schwanz beißt. Nach der Bindung unzerbrechlich (nur Feuer heißer als Drachenodem zerstört ihn) und nicht mehr ablegbar. Seine Zauber sind Ausprägungen: Heilkräfte der Natur: Ringzauber -> Heilung Beherrscher der Flammen: Ringzauber -> Elementarmanipulation Macht über Regen: Ringzauber -> Elementarmanipulation Seelenfeuer: Ringzauber -> Schadensfeld Wasserbann: Ringzauber -> Schutz vor Naturgewalten Wirbelnder Luftschild: Ringzauber -> Abwehren Launen des Windes: Ringzauber -> Fliegen Magnetismus: Ringzauber -> Telekinese Eiskristalle: Ringzauber -> Geschoss Frostwelle: Ringzauber -> Flächenschlag Schutzzone vor Bösem: Ringzauber -> Heiligtum Weg durch Sumus Leib: Ringzauber -> Teleportation",
+      "beschreibung": "Traditionsartefakt der Geoden: goldener Halsreif in Gestalt einer Schlange, die sich in den Schwanz beißt. Nach der Bindung unzerbrechlich (nur Feuer heißer als Drachenodem zerstört ihn) und nicht mehr ablegbar. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Heilkräfte der Natur -> Heilung · Beherrscher der Flammen -> Elementarmanipulation · Macht über Regen -> Elementarmanipulation · Seelenfeuer -> Schadensfeld · Wasserbann -> Schutz vor Naturgewalten · Wirbelnder Luftschild -> Abwehren · Launen des Windes -> Fliegen · Magnetismus -> Telekinese · Eiskristalle -> Geschoss · Frostwelle -> Flächenschlag · Schutzzone vor Bösem -> Heiligtum · Weg durch Sumus Leib -> Teleportation",
       "aktiv": true
     },
     "Magierstab": {

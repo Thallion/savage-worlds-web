@@ -22,6 +22,7 @@ Eine unvollständige Wahl ist erlaubt und blockiert nichts.
 from __future__ import annotations
 
 from app.services.aufstiege import rang_erlaubt
+from app.services.macht_auspraegungen import mit_artefaktnamen
 from app.services.talent_effekte import ist_auto_element, wende_talent_effekte_an
 
 BEVORZUGTE_MAECHTE = "Bevorzugte Mächte"
@@ -339,6 +340,7 @@ def migriere_ringzauber(daten: dict, setting: dict) -> bool:
     for name in gewaehlt:
         macht, auspraegung = RINGZAUBER.get(name) or (None, None)
         if macht in (daten.get("selected_maechte") or []):
+            auspraegung = mit_artefaktnamen(auspraegung, (setting.get("maechte") or {}).get(macht) or {})
             liste = daten.setdefault("macht_auspraegungen", {}).setdefault(macht, [])
             if auspraegung not in liste:
                 liste.append(auspraegung)

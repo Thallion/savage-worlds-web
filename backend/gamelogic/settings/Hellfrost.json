@@ -5745,7 +5745,7 @@
         },
         "Aufheben": {
             "name": "Aufheben",
-            "rang": "F",
+            "rang": "A",
             "machtpunkte": 1,
             "reichweite": "VER",
             "dauer": "Sofort",
@@ -5771,7 +5771,7 @@
         },
         "Betäuben": {
             "name": "Betäuben",
-            "rang": "F",
+            "rang": "A",
             "machtpunkte": 2,
             "reichweite": "VER",
             "dauer": "Sofort",
@@ -6369,7 +6369,7 @@
         },
         "Zwiesprache": {
             "name": "Zwiesprache",
-            "rang": "H",
+            "rang": "F",
             "machtpunkte": 5,
             "reichweite": "Selbst",
             "dauer": "5m",

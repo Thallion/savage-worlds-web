@@ -3279,3 +3279,18 @@ def test_eigenes_reittier_zaehlt_nicht_zur_traglast(daten):
     d = aktion("ausruestung/kaufen", r["charakter_daten"], "Pferdegolem Bessie")["charakter_daten"]
     d = aktion("ausruestung/kaufen", d, "Fackel")["charakter_daten"]
     assert berechne(d)["gesamtgewicht"] == 0.5
+
+
+def test_macht_werte_wie_in_den_buechern():
+    """Übersichtstabellen: SWADE S. 172 f., Fantasy-Kompendium S. 129-131."""
+    from app.config import settings
+    from app.services.charakter_init import load_setting
+
+    for pfad in (settings.gamelogic_path / "settings").glob("*.json"):
+        maechte = load_setting(pfad.stem).get("maechte") or {}
+        for name, rang in (("Aufheben", "A"), ("Betäuben", "A"), ("Zwiesprache", "F")):
+            if name in maechte:
+                assert maechte[name]["rang"] == rang, (pfad.stem, name)
+    for name in ("Savage Aventurien", "Fantasy Kompendium", "Savage Pathfinder"):
+        maechte = load_setting(name)["maechte"]
+        assert maechte["Abwehren"]["machtpunkte"] == maechte["Verwirrung"]["machtpunkte"] == 2

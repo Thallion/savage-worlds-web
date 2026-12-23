@@ -1225,10 +1225,10 @@ const macht = reactive({
 const machtOptionen = computed(() =>
   (aktueller.value?.maechte ?? [])
     .filter((n) => machtDefinition(n))
-    .map((n) => ({ value: n, title: `${n} (${machtDefinition(n)!.kosten} MP)` })),
+    .map((n) => ({ value: n, title: `${n} (${machtDefinition(n, aktueller.value?.machtKosten)!.kosten} MP)` })),
 )
 
-const gewaehlteMacht = computed(() => (macht.name ? machtDefinition(macht.name) : null))
+const gewaehlteMacht = computed(() => (macht.name ? machtDefinition(macht.name, aktueller.value?.machtKosten) : null))
 
 const machtGesamtkosten = computed(() =>
   gewaehlteMacht.value ? machtKosten(gewaehlteMacht.value, macht.modifikatoren, macht.zielIds.length || 1) : 0,

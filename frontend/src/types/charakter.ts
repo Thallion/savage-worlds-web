@@ -273,6 +273,8 @@ export interface Kampfprofil {
   arkane_fertigkeit?: string
   machtpunkte?: number
   maechte?: string[]
+  // Grundkosten der Mächte im Setting des Charakters
+  macht_kosten?: Record<string, number>
 }
 
 // Bestiarium (/api/bestiarium): schreibgeschützte Kreaturen-Bibliothek.

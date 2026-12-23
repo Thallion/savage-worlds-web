@@ -8628,7 +8628,7 @@
     "Abwehren": {
       "name": "Abwehren",
       "rang": "A",
-      "machtpunkte": 3,
+      "machtpunkte": 2,
       "reichweite": "VER 5",
       "dauer": "5",
       "beschreibung": "–2/–4 um Empfänger anzugreifen.\n\nModifikatoren:\n  Zusätzliche Empfänger (+1): Ein zusätzliches Ziel pro Punkt.",
@@ -8796,7 +8796,7 @@
     },
     "Aufheben": {
       "name": "Aufheben",
-      "rang": "F",
+      "rang": "A",
       "machtpunkte": 1,
       "reichweite": "VER",
       "dauer": "Sofort",
@@ -9046,7 +9046,7 @@
     },
     "Betäuben": {
       "name": "Betäuben",
-      "rang": "F",
+      "rang": "A",
       "machtpunkte": 2,
       "reichweite": "VER",
       "dauer": "Sofort",
@@ -11997,7 +11997,7 @@
     "Verwirrung": {
       "name": "Verwirrung",
       "rang": "A",
-      "machtpunkte": 1,
+      "machtpunkte": 2,
       "reichweite": "VER",
       "dauer": "Sofort",
       "beschreibung": "Ziel wird Abgelenkt und Verwundbar.\n\nModifikatoren:\n  Flächeneffekt (+0/+1): KFS ohne Kosten (+0) oder GFS (+1).\n  Verbessert (FK) (+2): Ziele neben Abgelenkt/Verwundbar auch Angeschlagen.",
@@ -12209,7 +12209,7 @@
     },
     "Zwiesprache": {
       "name": "Zwiesprache",
-      "rang": "H",
+      "rang": "F",
       "machtpunkte": 5,
       "reichweite": "Selbst",
       "dauer": "5m",
@@ -17988,9 +17988,9 @@
       "name": "Schriftrolle: Abwehren",
       "kategorie": "Schriftrolle",
       "gewicht": 0,
-      "kosten": 150,
+      "kosten": 100,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Abwehren (Rang A, 3 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×3×50 S = 150 S.",
+      "beschreibung": "Enthält die Macht Abwehren (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 S = 100 S.",
       "aktiv": true
     },
     "Schriftrolle: Unsichtbarkeit": {
@@ -18033,9 +18033,9 @@
       "name": "Schriftrolle: Aufheben",
       "kategorie": "Schriftrolle",
       "gewicht": 0,
-      "kosten": 100,
+      "kosten": 50,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Aufheben (Rang F, 1 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×1×50 S = 100 S.",
+      "beschreibung": "Enthält die Macht Aufheben (Rang A, 1 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 S = 50 S.",
       "aktiv": true
     },
     "Schriftrolle: Teleportation": {
@@ -18087,9 +18087,9 @@
       "name": "Schriftrolle: Betäuben",
       "kategorie": "Schriftrolle",
       "gewicht": 0,
-      "kosten": 200,
+      "kosten": 100,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Betäuben (Rang F, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 S = 200 S.",
+      "beschreibung": "Enthält die Macht Betäuben (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 S = 100 S.",
       "aktiv": true
     },
     "Schriftrolle: Zombie": {
@@ -18159,9 +18159,9 @@
       "name": "Schriftrolle: Verwirrung",
       "kategorie": "Schriftrolle",
       "gewicht": 0,
-      "kosten": 50,
+      "kosten": 100,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Verwirrung (Rang A, 1 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 S = 50 S.",
+      "beschreibung": "Enthält die Macht Verwirrung (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 S = 100 S.",
       "aktiv": true
     },
     "Schriftrolle: Dunkelsicht": {
@@ -18411,9 +18411,9 @@
       "name": "Schriftrolle: Zwiesprache",
       "kategorie": "Schriftrolle",
       "gewicht": 0,
-      "kosten": 1000,
+      "kosten": 500,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Zwiesprache (Rang H, 5 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: H×5×50 S = 1000 S.",
+      "beschreibung": "Enthält die Macht Zwiesprache (Rang F, 5 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: F×5×50 S = 500 S.",
       "aktiv": true
     },
     "Schriftrolle: Unberührbarkeit": {

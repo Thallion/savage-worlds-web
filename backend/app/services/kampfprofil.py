@@ -173,6 +173,14 @@ def _arkane_fertigkeit(daten: dict, setting: dict) -> str:
     return ""
 
 
+def _macht_kosten(daten: dict, setting: dict) -> dict[str, int]:
+    katalog = setting.get("maechte") or {}
+    kosten = {
+        _basisname(m): (katalog.get(m) or {}).get("machtpunkte") for m in daten.get("selected_maechte", [])
+    }
+    return {name: mp for name, mp in kosten.items() if isinstance(mp, int)}
+
+
 def generiere_kampfprofil(daten: dict, setting: dict, werte: dict) -> dict:
     """werte: das Ergebnis von /spiellogik/berechne für dieselben daten."""
     panzerung = werte.get("panzerung", 0)
@@ -196,4 +204,6 @@ def generiere_kampfprofil(daten: dict, setting: dict, werte: dict) -> dict:
         "arkane_fertigkeit": _arkane_fertigkeit(daten, setting),
         "machtpunkte": werte.get("machtpunkte", 0),
         "maechte": [_basisname(m) for m in daten.get("selected_maechte", [])],
+        # Grundkosten unterscheiden sich je Setting (Abwehren: SWADE 3, FK 2 MP)
+        "macht_kosten": _macht_kosten(daten, setting),
     }

@@ -384,8 +384,11 @@ export const MAECHTE: Record<string, MachtDefinition> = {
 
 export const MACHT_NAMEN: readonly string[] = Object.keys(MAECHTE)
 
-export function machtDefinition(name: string): MachtDefinition | null {
-  return MAECHTE[name] ?? null
+/** kosten: Grundkosten im Setting des Wirkers, sonst gelten die der SWADE. */
+export function machtDefinition(name: string, kosten?: Record<string, number>): MachtDefinition | null {
+  const macht = MAECHTE[name]
+  if (!macht) return null
+  return { ...macht, kosten: kosten?.[name] ?? macht.kosten }
 }
 
 /** Wie viele Ziele die Macht mit den gewählten Modifikatoren erfassen darf. */

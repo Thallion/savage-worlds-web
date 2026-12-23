@@ -81,6 +81,7 @@ def test_maechte_landen_im_profil(daten):
     profil = kampfprofil(daten)
     assert profil["arkane_fertigkeit"] == "Zaubern"
     assert profil["maechte"] == ["Geschoss", "Schutz"]
+    assert profil["macht_kosten"] == {"Geschoss": 1, "Schutz": 1}
     assert profil["machtpunkte"] >= 0
 
 

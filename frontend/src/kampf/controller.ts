@@ -1229,7 +1229,7 @@ export class KampfController {
     const ziele = (Array.isArray(zielIds) ? zielIds : [zielIds])
       .map((id) => this.finde(id))
       .filter((k): k is Kaempfer => Boolean(k))
-    const macht = machtDefinition(machtName)
+    const macht = machtDefinition(machtName, wirker?.machtKosten)
     const gewaehlt = optionen.modifikatoren ?? []
     const fehler = this.pruefeMacht(wirker, ziele, macht, gewaehlt, optionen)
     if (fehler || !wirker || !macht) {

@@ -892,6 +892,8 @@ export interface KaempferDaten {
   machtpunkte?: number
   /** Namen der beherrschten Mächte (siehe kampf/maechte.ts). */
   maechte?: string[]
+  /** Grundkosten dieser Mächte laut Setting. */
+  macht_kosten?: Record<string, number>
   /** Porträt eigener Charaktere (nur Anzeige, siehe utils/charakterBild.ts). */
   bild_id?: string | null
 }
@@ -938,6 +940,7 @@ export class Kaempfer {
   arkaneFertigkeit: string
   maxMachtpunkte: number
   maechte: string[]
+  machtKosten: Record<string, number>
   /** Nur Anzeige: Porträt-ID eigener Charaktere. */
   bildId: string | null
 
@@ -992,6 +995,7 @@ export class Kaempfer {
     arkaneFertigkeit?: string
     machtpunkte?: number
     maechte?: string[]
+    machtKosten?: Record<string, number>
     bildId?: string | null
   }) {
     this.id = `k${naechsteId++}`
@@ -1015,6 +1019,7 @@ export class Kaempfer {
     this.maxMachtpunkte = Math.max(0, d.machtpunkte ?? 0)
     this.machtpunkte = this.maxMachtpunkte
     this.maechte = [...(d.maechte ?? [])]
+    this.machtKosten = { ...d.machtKosten }
     this.bildId = d.bildId ?? null
   }
 
@@ -1366,6 +1371,7 @@ export class Kaempfer {
       arkane_fertigkeit: this.arkaneFertigkeit,
       machtpunkte: this.maxMachtpunkte,
       maechte: [...this.maechte],
+      macht_kosten: { ...this.machtKosten },
       bild_id: this.bildId,
     }
   }
@@ -1392,6 +1398,7 @@ export class Kaempfer {
       fertigkeiten: wuerfelMap(d.fertigkeiten),
       waffen,
       arkaneFertigkeit: d.arkane_fertigkeit,
+      machtKosten: d.macht_kosten,
       bildId: d.bild_id,
     })
   }

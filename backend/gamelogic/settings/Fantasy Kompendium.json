@@ -5567,7 +5567,7 @@
     "Abwehren": {
       "name": "Abwehren",
       "rang": "A",
-      "machtpunkte": 3,
+      "machtpunkte": 2,
       "reichweite": "VER 5",
       "dauer": "5",
       "effekt": "",
@@ -5605,7 +5605,7 @@
     },
     "Aufheben": {
       "name": "Aufheben",
-      "rang": "F",
+      "rang": "A",
       "machtpunkte": 1,
       "reichweite": "VER",
       "dauer": "Sofort",
@@ -5631,7 +5631,7 @@
     },
     "Betäuben": {
       "name": "Betäuben",
-      "rang": "F",
+      "rang": "A",
       "machtpunkte": 2,
       "reichweite": "VER",
       "dauer": "Sofort",
@@ -6152,7 +6152,7 @@
     "Verwirrung": {
       "name": "Verwirrung",
       "rang": "A",
-      "machtpunkte": 1,
+      "machtpunkte": 2,
       "reichweite": "VER",
       "dauer": "S",
       "effekt": "",
@@ -6229,7 +6229,7 @@
     },
     "Zwiesprache": {
       "name": "Zwiesprache",
-      "rang": "H",
+      "rang": "F",
       "machtpunkte": 5,
       "reichweite": "Selbst",
       "dauer": "5m",
@@ -9338,9 +9338,9 @@
       "name": "Schriftrolle: Verwirrung",
       "kategorie": "Schriftrolle",
       "gewicht": 0,
-      "kosten": 50,
+      "kosten": 100,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Verwirrung (Rang A, 1 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 GM = 50 GM.",
+      "beschreibung": "Enthält die Macht Verwirrung (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 GM = 100 GM.",
       "aktiv": true
     },
     "Schriftrolle: Dunkelsicht": {
@@ -9356,9 +9356,9 @@
       "name": "Schriftrolle: Abwehren",
       "kategorie": "Schriftrolle",
       "gewicht": 0,
-      "kosten": 150,
+      "kosten": 100,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Abwehren (Rang A, 3 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×3×50 GM = 150 GM.",
+      "beschreibung": "Enthält die Macht Abwehren (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 GM = 100 GM.",
       "aktiv": true
     },
     "Schriftrolle: Verstricken": {
@@ -9473,9 +9473,9 @@
       "name": "Schriftrolle: Betäuben",
       "kategorie": "Schriftrolle",
       "gewicht": 0,
-      "kosten": 200,
+      "kosten": 100,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Betäuben (Rang F, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: F×2×50 GM = 200 GM.",
+      "beschreibung": "Enthält die Macht Betäuben (Rang A, 2 MP). Tabelle H-1 Gewöhnlich. Einmaliger Gebrauch. Preis: A×2×50 GM = 100 GM.",
       "aktiv": true
     },
     "Schriftrolle: Kriegersegen": {
@@ -9554,9 +9554,9 @@
       "name": "Schriftrolle: Aufheben",
       "kategorie": "Schriftrolle",
       "gewicht": 0,
-      "kosten": 100,
+      "kosten": 50,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Aufheben (Rang F, 1 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: F×1×50 GM = 100 GM.",
+      "beschreibung": "Enthält die Macht Aufheben (Rang A, 1 MP). Tabelle H-2 Ungewöhnlich. Einmaliger Gebrauch. Preis: A×1×50 GM = 50 GM.",
       "aktiv": true
     },
     "Schriftrolle: Elementarmanipulation": {
@@ -9680,9 +9680,9 @@
       "name": "Schriftrolle: Zwiesprache",
       "kategorie": "Schriftrolle",
       "gewicht": 0,
-      "kosten": 1000,
+      "kosten": 500,
       "setting": "fantasy",
-      "beschreibung": "Enthält die Macht Zwiesprache (Rang H, 5 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: H×5×50 GM = 1000 GM.",
+      "beschreibung": "Enthält die Macht Zwiesprache (Rang F, 5 MP). Tabelle H-3 Selten. Einmaliger Gebrauch. Preis: F×5×50 GM = 500 GM.",
       "aktiv": true
     },
     "Schriftrolle: Unberührbarkeit": {

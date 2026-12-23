@@ -916,7 +916,7 @@ export class KampfController {
         this.protokolliere(`${ziel.name} schläft weiter: ${Eigenschaftsprobe.beschreibe(probe)}.`, 'fehlschlag')
       }
     }
-    if (ziel.hatTalent(TALENT.BERSERKER) && !ziel.berserker) {
+    if ((ziel.hatTalent(TALENT.BERSERKER) || ziel.hatTalent(TALENT.KAMPFRAUSCH)) && !ziel.berserker) {
       const probe = this.wuerfleProbe(ziel, ATTRIBUT.VERSTAND, [])
       if (probe.erfolg) {
         this.protokolliere(

@@ -104,8 +104,8 @@
         <v-col cols="12" md="4">
           <h3 class="text-h6 mb-3">Talente</h3>
           <v-chip
-            v-for="t in daten.selected_talente"
-            :key="t"
+            v-for="(t, i) in talentAnzeigenamen(daten)"
+            :key="i"
             class="mr-1 mb-1"
             color="secondary"
           >
@@ -183,6 +183,13 @@
           <p v-if="!daten.selected_maechte?.length" class="text-grey">Keine</p>
           <p v-else-if="abgeleiteteWerte.machtpunkte" class="text-caption mt-1">
             {{ abgeleiteteWerte.machtpunkte }} Machtpunkte
+          </p>
+          <p
+            v-for="(mp, name) in abgeleiteteWerte.gebundene_machtpunkte"
+            :key="name"
+            class="text-caption"
+          >
+            {{ name }}: {{ mp }} gebundene Machtpunkte
           </p>
         </v-col>
 
@@ -368,6 +375,7 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
 import { useCharakterStore } from '@/stores/charakter'
+import { talentAnzeigenamen } from '@/utils/talentWahl'
 import { useEinstellungenStore } from '@/stores/einstellungen'
 import { mergeKatalog } from '@/utils/settingElemente'
 import { api } from '@/api/client'
@@ -490,6 +498,7 @@ const abgeleiteteWerte = computed(
       bennys: 3,
       panzerung: 0,
       machtpunkte: 0,
+      gebundene_machtpunkte: {} as Record<string, number>,
     },
 )
 

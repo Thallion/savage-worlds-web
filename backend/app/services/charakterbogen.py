@@ -30,6 +30,8 @@ from app.services.macht_auspraegungen import (
     macht_anzeigename,
 )
 from app.services.statblock import ATTRIBUT_REIHENFOLGE
+from app.services.talent_voraussetzungen import machtpunkte_text
+from app.services.talent_wahlen import talent_anzeigenamen, talent_beschreibungen
 from app.services.volk_effekte import gewaehltes_volk, volk_handicap_status
 
 ANLEGBARE_KATEGORIEN = ("Rüstung", "Schild")
@@ -469,7 +471,7 @@ def _abgeleitete_werte_sektion(daten: dict, werte: dict) -> str:
         "Parade": werte.get("parade", 2),
         "Größe": f"{groesse:+d}" if groesse != 0 else "0",
         "Robustheit": robustheit,
-        "Machtpunkte": werte.get("machtpunkte", 0),
+        "Machtpunkte": machtpunkte_text(werte),
         "Bennys": werte.get("bennys", 3),
         "Maximale Traglast": f"{werte.get('gesamtgewicht', 0):g} / {werte.get('traglast', 0):g} kg",
     }
@@ -512,11 +514,16 @@ def _handicaps_sektion(daten: dict, setting: dict) -> str:
 def _talente_sektion(daten: dict, setting: dict) -> str:
     setting_talente = setting.get("talente", {})
     rows = ""
-    for name in daten.get("selected_talente", []):
+    for name, anzeige, beschreibung in zip(
+        daten.get("selected_talente", []),
+        talent_anzeigenamen(daten),
+        talent_beschreibungen(daten, setting_talente),
+    ):
         eintrag = setting_talente.get(name) or {}
-        rows += f"<tr><td>{_esc(name)}</td><td>{_esc(eintrag.get('rang', ''))}</td></tr>\n"
-        if eintrag.get("beschreibung"):
-            rows += f'<tr><td colspan="2" class="beschreibung">{_esc(eintrag["beschreibung"])}</td></tr>\n'
+        rows += f"<tr><td>{_esc(anzeige)}</td><td>{_esc(eintrag.get('rang', ''))}</td></tr>\n"
+        if beschreibung:
+            text = _esc(beschreibung).replace("\n", "<br>")
+            rows += f'<tr><td colspan="2" class="beschreibung">{text}</td></tr>\n'
 
     return "<h2>Talente</h2>\n" + _tabelle(["Talent", "Rang"], rows)
 

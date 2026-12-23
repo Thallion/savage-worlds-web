@@ -45,6 +45,17 @@
           @click:close="entferneTalent(name)"
         >
           {{ name }}{{ anzahl > 1 ? ` ×${anzahl}` : '' }}
+          <template v-if="hatWahl(name)">
+            <span class="ml-1">({{ wahlText(name) }})</span>
+            <v-btn
+              icon="mdi-pencil"
+              size="x-small"
+              variant="text"
+              density="comfortable"
+              title="Auswahl ändern"
+              @click.stop="oeffneWahl(name)"
+            />
+          </template>
         </v-chip>
       </div>
 
@@ -195,6 +206,7 @@
       </v-list>
 
       <BeschreibungDialog ref="beschreibungDialog" />
+      <TalentWahlDialog ref="talentWahlDialog" />
     </v-card-text>
   </v-card>
 </template>
@@ -206,6 +218,8 @@ import { useEinstellungenStore } from '@/stores/einstellungen'
 import { api } from '@/api/client'
 import ElementEditor from '@/components/charakter/ElementEditor.vue'
 import BeschreibungDialog from '@/components/charakter/BeschreibungDialog.vue'
+import TalentWahlDialog from '@/components/charakter/TalentWahlDialog.vue'
+import { talentWahl } from '@/utils/talentWahl'
 import { mergeKatalog } from '@/utils/settingElemente'
 import { RANG_ORDNUNG, sortiertesObjekt } from '@/utils/sortierung'
 
@@ -213,6 +227,7 @@ const store = useCharakterStore()
 const einstellungenStore = useEinstellungenStore()
 const elementEditor = ref<InstanceType<typeof ElementEditor> | null>(null)
 const beschreibungDialog = ref<InstanceType<typeof BeschreibungDialog> | null>(null)
+const talentWahlDialog = ref<InstanceType<typeof TalentWahlDialog> | null>(null)
 const suche = ref('')
 const rangFilter = ref('Alle')
 const kategorieFilter = ref('Alle Kategorien')
@@ -244,7 +259,26 @@ api
   .then((r) => (mehrfachWaehlbar.value = new Set(r.mehrfach_waehlbar)))
   .catch(() => {})
 function istMehrfach(name: string) {
-  return mehrfachWaehlbar.value.has(name) || mehrfachWaehlbar.value.has(talente.value[name]?.name)
+  // Das Setting kann die allgemeine Liste überstimmen
+  if (talente.value[name]?.mehrfach === false) return false
+  return (
+    !!talente.value[name]?.mehrfach ||
+    mehrfachWaehlbar.value.has(name) ||
+    mehrfachWaehlbar.value.has(talente.value[name]?.name)
+  )
+}
+// Talente mit eigener Auswahl (Savage Aventurien: z. B. Bevorzugte Mächte, Magische Handlung)
+function hatWahl(name: string) {
+  return !!talente.value[name]?.wahl
+}
+function wahlText(name: string) {
+  const gewaehlt = Array.from({ length: talentAnzahl.value[name] ?? 0 }, (_, i) =>
+    talentWahl(daten.value, name, i),
+  ).flat()
+  return gewaehlt.join(', ') || 'noch offen'
+}
+function oeffneWahl(name: string) {
+  talentWahlDialog.value?.oeffne(name, talente.value[name])
 }
 const verbleibendeTalente = computed(() => daten.value.verbleibende_talente ?? 0)
 const verbleibendeHandicapPunkte = computed(() => daten.value.verbleibende_handicap_punkte ?? 0)
@@ -333,6 +367,7 @@ const gefilterteTalente = computed(() => {
 
 async function waehleTalent(name: string) {
   const result = await store.spiellogikAktion('talent/waehlen', name)
+  if (result.success && hatWahl(name)) oeffneWahl(name)
   if (!result.success && result.bestaetigung_moeglich) {
     bestaetigungTalent.value = name
     bestaetigungEntfernen.value = false
@@ -347,6 +382,7 @@ async function waehleTalent(name: string) {
 async function trotzdemWaehlen() {
   bestaetigungSichtbar.value = false
   const result = await store.spiellogikAktion('talent/waehlen', bestaetigungTalent.value, true)
+  if (result.success && hatWahl(bestaetigungTalent.value)) oeffneWahl(bestaetigungTalent.value)
   if (!result.success && result.message) {
     meldung.value = result.message
     meldungSichtbar.value = true

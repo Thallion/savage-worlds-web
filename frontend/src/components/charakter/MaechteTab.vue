@@ -7,6 +7,9 @@
       <v-alert v-else type="info" density="compact" class="mb-4">
         Mächte-Slots frei: <strong>{{ verbleibendeMaechte }}</strong> ·
         Machtpunkte: <strong>{{ machtpunkte }}</strong>
+        <template v-for="(mp, name) in gebundeneMachtpunkte" :key="name">
+          · {{ name }}: <strong>{{ mp }}</strong> gebunden
+        </template>
       </v-alert>
 
       <v-snackbar v-model="meldungSichtbar" :timeout="4000">{{ meldung }}</v-snackbar>
@@ -184,9 +187,13 @@ const daten = computed(() => store.aktuellerCharakter!.charakter_daten)
 const selectedMaechte = computed(() => daten.value.selected_maechte || [])
 
 const machtpunkte = computed(() => store.abgeleiteteWerte?.machtpunkte ?? 0)
+const gebundeneMachtpunkte = computed(() => store.abgeleiteteWerte?.gebundene_machtpunkte ?? {})
 const verbleibendeMaechte = computed(() => store.abgeleiteteWerte?.verbleibende_maechte ?? 0)
 const hatArkanenHintergrund = computed(
-  () => machtpunkte.value > 0 || verbleibendeMaechte.value > 0 || selectedMaechte.value.length > 0,
+  () =>
+    machtpunkte.value > 0 ||
+    Object.keys(gebundeneMachtpunkte.value).length > 0 ||
+    verbleibendeMaechte.value > 0 || selectedMaechte.value.length > 0,
 )
 
 const meldung = ref('')

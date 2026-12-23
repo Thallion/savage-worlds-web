@@ -38,9 +38,15 @@ from app.services.talent_effekte import (
     ist_auto_element,
     wende_talent_effekte_an,
 )
+from app.services.talent_wahlen import (
+    entferne_letzte_talent_wahl,
+    entferne_macht_aus_wahlen,
+    setze_talent_wahl,
+)
 from app.services.talent_voraussetzungen import (
     RANG_NAMEN,
     einmal_pro_rang_regel,
+    gebundene_machtpunkte,
     macht_kapazitaet,
     pruefe_voraussetzungen,
     talent_kopie_raenge,
@@ -952,7 +958,10 @@ def _talent_aufstiegskosten(daten: dict, talent_data: dict) -> float:
 def _ist_talent_duplizierbar(talent_name: str, talent_data: dict) -> bool:
     """Mehrfachauswahl wie im Original: erlaubt (z. B. "Neue Mächte",
     "Machtpunkte", "Anhänger"), außer das Talent steht in der Sperrliste
-    nicht_duplizierbare_talente der talent_config.json."""
+    nicht_duplizierbare_talente der talent_config.json oder das Setting
+    schließt es mit "mehrfach": false aus."""
+    if talent_data.get("mehrfach") is False:
+        return False
     gesperrt = load_config("talent_config.json").get("nicht_duplizierbare_talente", [])
     return talent_name not in gesperrt and talent_data.get("name", talent_name) not in gesperrt
 
@@ -1005,7 +1014,7 @@ def talent_waehlen(req: SpiellogikRequest):
             bestaetigung_moeglich=True,
         )
 
-    fehlend = pruefe_voraussetzungen(talent_data, daten, setting_talente, setting.get("handicaps"))
+    fehlend = pruefe_voraussetzungen(talent_data, daten, setting_talente, setting.get("handicaps"), setting.get("voelker"))
     if fehlend and not req.ignoriere_pruefungen:
         return SpiellogikResponse(
             success=False,
@@ -1122,6 +1131,7 @@ def _talent_entfernen(req: SpiellogikRequest) -> SpiellogikResponse:
             "und kann nur mit diesem entfernt werden",
         )
 
+    entferne_letzte_talent_wahl(daten, talent_name)
     selected.remove(talent_name)
     daten["selected_talente"] = selected
     # Erstattung an die zuletzt genutzte Zahlungsquelle (Altbestand: String)
@@ -1152,6 +1162,21 @@ def _talent_entfernen(req: SpiellogikRequest) -> SpiellogikResponse:
     synchronisiere_natuerliche_waffen(daten, _setting_oder_none(daten))
     if daten.get("char_gen_completed"):
         journal_eintrag_entfernen(daten, "talent_hinzugefuegt", talent_name)
+    return SpiellogikResponse(success=True, charakter_daten=daten)
+
+
+@router.post("/talent/wahl", response_model=SpiellogikResponse)
+def talent_wahl(req: SpiellogikRequest):
+    """Legt die Auswahl eines Talents fest (z. B. die drei Bevorzugten Mächte).
+
+    Jederzeit änderbar; ersetzt die Wahl aller Kopien vollständig."""
+    daten = req.charakter_daten
+    setting = _setting_oder_none(daten) or {}
+    fehler, ueberspringbar = setze_talent_wahl(
+        daten, req.element_name or "", setting, req.wahlen or [], req.ignoriere_pruefungen
+    )
+    if fehler:
+        return SpiellogikResponse(success=False, message=fehler, bestaetigung_moeglich=ueberspringbar)
     return SpiellogikResponse(success=True, charakter_daten=daten)
 
 
@@ -1225,6 +1250,7 @@ def _macht_entfernen(req: SpiellogikRequest) -> SpiellogikResponse:
     selected.remove(macht_name)
     daten["selected_maechte"] = selected
     entferne_auspraegungen(daten, macht_name)
+    entferne_macht_aus_wahlen(daten, macht_name)
     if daten.get("char_gen_completed"):
         journal_eintrag_entfernen(daten, "macht_hinzugefuegt", macht_name)
     return SpiellogikResponse(success=True, charakter_daten=daten)
@@ -1937,6 +1963,7 @@ def berechne_abgeleitete_werte(req: SpiellogikRequest):
         "traglast": traglast_kg(daten, boni["traglast_kg"] + cyber_boni["traglast_kg"]),
         "gesamtgewicht": gesamtgewicht(daten, setting),
         "machtpunkte": machtpunkte,
+        "gebundene_machtpunkte": gebundene_machtpunkte(daten, setting.get("talente", {})),
         "verbleibende_maechte": max(0, macht_slots - len(daten.get("selected_maechte", []))),
         "verbleibende_attributsteigerungen": daten.get("verbleibende_attributsteigerungen", 5),
         "verbleibende_fertigkeitssteigerungen": daten.get("verbleibende_fertigkeitssteigerungen", 12),
@@ -2027,7 +2054,7 @@ def talente_verfuegbar(req: SpiellogikRequest):
         name
         for name, talent in setting_talente.items()
         if rang_erlaubt(talent.get("rang", "A"), daten, _talent_aufstiegskosten(daten, talent))
-        and not pruefe_voraussetzungen(talent, daten, setting_talente, setting.get("handicaps"))
+        and not pruefe_voraussetzungen(talent, daten, setting_talente, setting.get("handicaps"), setting.get("voelker"))
     ]
     return {"verfuegbar": verfuegbar}
 

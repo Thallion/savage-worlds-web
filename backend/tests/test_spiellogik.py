@@ -1090,6 +1090,7 @@ def test_berechne_basiswerte(daten):
         "traglast": 40,
         "gesamtgewicht": 0,
         "machtpunkte": 0,
+        "gebundene_machtpunkte": {},
         "verbleibende_maechte": 0,
         "verbleibende_attributsteigerungen": 5,
         "verbleibende_fertigkeitssteigerungen": 12,
@@ -3187,29 +3188,6 @@ def test_ziel_handicap_reduzieren_neben_leichter_kopie(daten):
     assert d["selected_handicaps"].count("Phobie_leicht") == 2
     assert d["gesamt_handicap_punkte"] == 2
     assert d["handicap_punkte_gewaehrt"] == {"Phobie_leicht": 2}
-
-
-# --- Lebensring der Geoden (Savage Aventurien, Hausregel) ---
-
-@pytest.fixture
-def geode():
-    d = initialisiere_charakter_daten("Radrosch", "Savage Aventurien")
-    d["verbleibende_talente"] = 1
-    d = aktion("talent/waehlen", d, "AH (Geode)", ignoriere_pruefungen=True)["charakter_daten"]
-    d["char_gen_completed"] = True
-    d["aufstiege_gesamt"] = d["verbleibende_aufstiege"] = 10
-    return d
-
-
-def test_ah_geode_bindet_lebensring_automatisch(geode):
-    assert "Bindung des Rings" in geode["selected_talente"]
-    r = aktion("talent/entfernen", geode, "Bindung des Rings")
-    assert not r["success"]
-
-
-def test_ringzauber_kostet_aufstieg(geode):
-    d = aktion("talent/waehlen", geode, "Heilkräfte der Natur")["charakter_daten"]
-    assert d["verbleibende_aufstiege"] == 9
 
 
 def test_ruestungen_uebereinander_swae_beispiel():

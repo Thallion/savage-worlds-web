@@ -73,6 +73,8 @@ export interface CharakterDaten {
   selected_handicaps: string[]
   selected_talente: string[]
   selected_maechte: string[]
+  // Auswahl innerhalb eines Talents, eine Liste je Kopie (Bevorzugte Mächte)
+  talent_wahlen?: Record<string, string[][]>
   // gewählte Ausprägungen je Macht (Savage Aventurien: DSA-Zauber/Liturgien)
   macht_auspraegungen?: Record<string, string[]>
   // vom Charakter selbst angelegte Ausprägungen je Macht (immer gewählt)
@@ -190,6 +192,8 @@ export interface AbgeleiteteWerte {
     talent_gewaehlt: boolean
   }
   machtpunkte: number
+  // Eigene Vorräte neben den allgemeinen, z. B. { 'Mystische Kräfte': 10 }
+  gebundene_machtpunkte?: Record<string, number>
   verbleibende_maechte: number
   verbleibende_attributsteigerungen: number
   verbleibende_fertigkeitssteigerungen: number

@@ -232,6 +232,7 @@ const zeigeMaechte = computed(() => {
   const w = store.abgeleiteteWerte
   return (
     (w?.machtpunkte ?? 0) > 0 ||
+    Object.keys(w?.gebundene_machtpunkte ?? {}).length > 0 ||
     (w?.verbleibende_maechte ?? 0) > 0 ||
     (daten.value.selected_maechte?.length ?? 0) > 0
   )

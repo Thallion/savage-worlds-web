@@ -44,6 +44,8 @@ from app.services.charakterbogen import (
     _wuerfel,
 )
 from app.services.macht_auspraegungen import macht_anzeigename
+from app.services.talent_voraussetzungen import machtpunkte_text
+from app.services.talent_wahlen import talent_anzeigenamen, talent_beschreibungen
 from app.services.statblock import ATTRIBUT_REIHENFOLGE
 from app.services.volk_effekte import gewaehltes_volk, volk_handicap_status
 
@@ -389,7 +391,7 @@ def _abgeleitete_werte(bogen: _Bogen, daten: dict, werte: dict, breite: float) -
         "Parade": werte.get("parade", 2),
         "Größe": f"{groesse:+d}" if groesse != 0 else "0",
         "Robustheit": robustheit,
-        "Machtpunkte": werte.get("machtpunkte", 0),
+        "Machtpunkte": machtpunkte_text(werte),
         "Bennys": werte.get("bennys", 3),
         "Maximale Traglast": f"{werte.get('gesamtgewicht', 0):g} / {werte.get('traglast', 0):g} kg",
     }
@@ -496,9 +498,14 @@ def _handicaps(bogen: _Bogen, daten: dict, setting: dict) -> list:
 def _talente(bogen: _Bogen, daten: dict, setting: dict) -> list:
     setting_talente = setting.get("talente", {})
     eintraege = []
-    for name in daten.get("selected_talente", []):
+    for name, anzeige, beschreibung in zip(
+        daten.get("selected_talente", []),
+        talent_anzeigenamen(daten),
+        talent_beschreibungen(daten, setting_talente),
+    ):
         eintrag = setting_talente.get(name) or {}
-        eintraege.append(([name, eintrag.get("rang", "")], eintrag.get("beschreibung")))
+        eintraege.append(([anzeige, eintrag.get("rang", "")],
+                          [bogen.p(z, bogen.beschreibung) for z in beschreibung.split("\n") if z]))
 
     breite_t = INHALT_BREITE - 30 * mm
     inhalt = _tabelle_mit_beschreibung(

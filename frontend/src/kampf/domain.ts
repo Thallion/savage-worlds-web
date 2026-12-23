@@ -53,6 +53,8 @@ export const TALENT = {
   BLOCK: 'Block',
   HARTER_BLOCK: 'Harter Block',
   BERSERKER: 'Berserker',
+  /** Heißt in Savage Aventurien und Savage Pathfinder so. */
+  KAMPFRAUSCH: 'Kampfrausch',
   SCHNELLER_ANGRIFF: 'Schneller Angriff',
   BLITZSCHNELLER_ANGRIFF: 'Blitzschneller Angriff',
   RIESENTOETER: 'Riesentöter',

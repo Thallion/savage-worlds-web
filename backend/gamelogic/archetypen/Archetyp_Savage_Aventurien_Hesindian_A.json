@@ -485,18 +485,6 @@
                 "rang": "A",
                 "neue_maechte": 0,
                 "machtpunkte": 0
-            },
-            "Arkane Verbindung": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "neue_maechte": 0,
-                "machtpunkte": 0
-            },
-            "Schule": {
-                "ausgewaehlt": true,
-                "rang": "A",
-                "neue_maechte": 0,
-                "machtpunkte": 0
             }
         },
         "maechte": {
@@ -546,9 +534,7 @@
     ],
     "selected_talente": [
         "AH (Magier)",
-        "Zauberbücher",
-        "Arkane Verbindung",
-        "Schule"
+        "Zauberbücher"
     ],
     "selected_maechte": [
         "Geschoss",

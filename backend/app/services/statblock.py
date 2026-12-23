@@ -24,6 +24,8 @@ mit "...").
 
 from app.services.ausruestung import malus_fuer
 from app.services.macht_auspraegungen import macht_anzeigename
+from app.services.talent_voraussetzungen import machtpunkte_text
+from app.services.talent_wahlen import talent_anzeigenamen
 from app.services.volk_effekte import gewaehltes_volk, volk_handicap_status
 
 # Anzeige-Reihenfolge nach SWADE-Statblock (Agility, Smarts, Spirit, Strength, Vigor)
@@ -105,8 +107,8 @@ def _volk_zeilen(daten: dict, setting: dict) -> list[tuple[str, str]]:
 
 def _maechte(daten: dict, werte: dict) -> str:
     maechte = ", ".join(macht_anzeigename(daten, m) for m in daten.get("selected_maechte", []))
-    if maechte and werte.get("machtpunkte"):
-        maechte += f" ({werte['machtpunkte']} Machtpunkte)"
+    if maechte and (werte.get("machtpunkte") or werte.get("gebundene_machtpunkte")):
+        maechte += f" ({machtpunkte_text(werte)} Machtpunkte)"
     return maechte
 
 
@@ -191,7 +193,7 @@ def generiere_statblock(daten: dict, setting: dict, werte: dict) -> str:
 
     for label, text in (
         ("Handicaps", _handicaps(daten, setting)),
-        ("Talente", ", ".join(daten.get("selected_talente", []))),
+        ("Talente", ", ".join(talent_anzeigenamen(daten))),
         *_volk_zeilen(daten, setting),
         ("Mächte", _maechte(daten, werte)),
         ("Superkräfte", _superkraefte(daten, werte)),

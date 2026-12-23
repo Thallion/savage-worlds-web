@@ -118,10 +118,10 @@ def test_setting_handicap_mit_anzeigenamen():
 
 def test_talent_behaelt_klammerzusatz_aus_dem_setting():
     daten = initialisiere_charakter_daten("Geode", "Savage Aventurien")
-    daten["selected_talente"] = ["AH (Geode)", "Bevorzugte Mächte (Druide)"]
+    daten["selected_talente"] = ["AH (Geode)", "Feuerschutz (Ingerimm)"]
     talente = kampfprofil(daten)["talente"]
     assert "AH (Geode)" in talente
-    assert "Bevorzugte Mächte (Druide)" in talente
+    assert "Feuerschutz (Ingerimm)" in talente
 
 
 def test_volks_handicaps_nicht_doppelt():

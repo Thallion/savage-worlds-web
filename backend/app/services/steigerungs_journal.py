@@ -162,6 +162,7 @@ def abhaengigkeits_konflikte(vorher: dict, nachher: dict, setting: dict) -> list
     auswählen" übergangen) zählen nicht."""
     talente = setting.get("talente", {})
     handicaps = setting.get("handicaps")
+    voelker = setting.get("voelker")
     maechte = setting.get("maechte", {})
     konflikte = []
     for name in dict.fromkeys(nachher.get("selected_talente", [])):
@@ -169,8 +170,8 @@ def abhaengigkeits_konflikte(vorher: dict, nachher: dict, setting: dict) -> list
         if not talent:
             continue
         neu_fehlend = [
-            v for v in pruefe_voraussetzungen(talent, nachher, talente, handicaps)
-            if v not in pruefe_voraussetzungen(talent, vorher, talente, handicaps)
+            v for v in pruefe_voraussetzungen(talent, nachher, talente, handicaps, voelker)
+            if v not in pruefe_voraussetzungen(talent, vorher, talente, handicaps, voelker)
         ]
         if neu_fehlend:
             konflikte.append(f"{name} (braucht {', '.join(neu_fehlend)})")

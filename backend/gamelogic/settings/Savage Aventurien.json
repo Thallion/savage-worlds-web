@@ -354,6 +354,7 @@
       ],
       "talente": [],
       "besonderheiten": [
+        "Stark (Stärke W6 statt W4, Maximum W12+1)",
         "Widerstandsfähig (Konstitution W6 statt W4, Maximum W12+1)",
         "Nachtsicht (Ignoriert Abzüge für Düstere und Dunkle Beleuchtung)"
       ],
@@ -368,7 +369,8 @@
       "custom": false,
       "effects": {
         "attribute_bonuses": {
-          "Konstitution": 2
+          "Konstitution": 2,
+          "Stärke": 2
         },
         "robustheit_bonus": 0,
         "bewegungsweite_bonus": 0,
@@ -514,18 +516,6 @@
     ]
   },
   "talente": {
-    "Berserker": {
-      "name": "Berserker",
-      "kategorie": "Hintergrund",
-      "rang": "A",
-      "voraussetzungen": [],
-      "beschreibung": "Nach Angeschlagen oder Wunde: Nahkampfangriffe müssen Rücksichtslose Angriffe sein, +1 Würfeltyp Stärke, +2 Robustheit, ignoriere eine Stufe Wundabzüge, Kritischer Fehlschlag bei Kämpfenproben trifft zufälliges Ziel. Erleidet Erschöpfung nach fünf Runden in Folge, kann dies mit Verstandsprobe mit –2 beenden.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
     "Barbar": {
       "name": "Barbar",
       "kategorie": "Hintergrund",
@@ -540,27 +530,12 @@
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_talente": [
-        "Berserker",
         "Behände",
         "Kampfrausch"
       ],
       "auto_handicaps": [
         "Rüstungsbeschränkung_mittelschwer"
       ],
-      "auswirkung": ""
-    },
-    "Kraftvoller Schlag": {
-      "name": "Kraftvoller Schlag",
-      "kategorie": "Barbar",
-      "rang": "F",
-      "voraussetzungen": [
-        "Barbar"
-      ],
-      "beschreibung": "Rücksichtslose Angriffe verursachen +4 Schaden anstatt +2.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
       "auswirkung": ""
     },
     "Einschüchterndes Niederstarren": {
@@ -601,7 +576,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Darbietung (Willenskraft)",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_talente": [
@@ -633,7 +608,7 @@
       "voraussetzungen": [
         "AH (Barde)"
       ],
-      "beschreibung": "Feindliche Wildcards innerhalb von 10'' ziehen –2 vom Gesamtwert ab, wenn sie einen Benny ausgeben.",
+      "beschreibung": "Feindliche Wildcards innerhalb von 10'' ziehen –2 vom Gesamtwert ab, wenn sie einen Benny ausgeben. Der Barde muss dafür singen oder ein Instrument spielen.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -650,7 +625,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Zaubern (WIL)",
       "neue_maechte": 5,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_talente": [
@@ -672,34 +647,6 @@
         "AH (Druide, Geode)"
       ],
       "beschreibung": "Der Druide erhält Gestaltwandeln. Wirkungsdauer ist eine Stunde, und er wirkt den Zauber mit einem Rang höher als normal.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Bevorzugte Mächte (Druide)": {
-      "name": "Bevorzugte Mächte (Druide)",
-      "kategorie": "Druide",
-      "rang": "V",
-      "voraussetzungen": [
-        "AH (Druide, Geode)"
-      ],
-      "beschreibung": "Als begrenzte freie Aktion kann der Druide bis zu zwei Punkte Abzüge ignorieren, wenn er Schutz, Verstricken oder Waffe verbessern wirkt.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Göttliche Meisterschaft (Druide)": {
-      "name": "Göttliche Meisterschaft (Druide)",
-      "kategorie": "Druide",
-      "rang": "H",
-      "voraussetzungen": [
-        "AH (Druide, Geode)"
-      ],
-      "beschreibung": "Der Druide kann Epische Machtmodifikatoren verwenden.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -767,34 +714,6 @@
       "aktiv": true,
       "auswirkung": ""
     },
-    "Bevorzugte Mächte (Geweihter)": {
-      "name": "Bevorzugte Mächte (Geweihter)",
-      "kategorie": "Geweihter",
-      "rang": "V",
-      "voraussetzungen": [
-        "AH (Wunder: beliebig)"
-      ],
-      "beschreibung": "Als begrenzte freie Aktion kann der Kleriker bis zu zwei Punkte Abzüge ignorieren, wenn er Heiligtum, Heilung oder Waffe verbessern wirkt.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Göttliche Meisterschaft (Geweihter)": {
-      "name": "Göttliche Meisterschaft (Geweihter)",
-      "kategorie": "Geweihter",
-      "rang": "H",
-      "voraussetzungen": [
-        "AH (Wunder: beliebig)"
-      ],
-      "beschreibung": "Der Kleriker kann Epische Machtmodifikatoren verwenden.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
     "AH (Magier)": {
       "name": "AH (Magier)",
       "kategorie": "Hintergrund",
@@ -809,9 +728,7 @@
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_talente": [
-        "Zauberbücher",
-        "Arkane Verbindung",
-        "Schule"
+        "Zauberbücher"
       ],
       "auto_handicaps": [
         "Behindernde_Rüstung_schwer",
@@ -819,68 +736,12 @@
       ],
       "auswirkung": ""
     },
-    "Bevorzugte Mächte (Magier)": {
-      "name": "Bevorzugte Mächte (Magier)",
-      "kategorie": "Magier",
-      "rang": "F",
-      "voraussetzungen": [
-        "AH (Magier)"
-      ],
-      "beschreibung": "Als begrenzte freie Aktion kann der Magier bis zu zwei Punkte Abzüge ignorieren, wenn er Abwehren, Arkanen Schutz oder Aufheben wirkt.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Arkane Meisterschaft (Magier)": {
-      "name": "Arkane Meisterschaft (Magier)",
-      "kategorie": "Magier",
-      "rang": "V",
-      "voraussetzungen": [
-        "AH (Magier)"
-      ],
-      "beschreibung": "Der Magier kann Epische Machtmodifikatoren verwenden.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Kampfsegen": {
-      "name": "Kampfsegen",
-      "kategorie": "Geweihter",
-      "rang": "F",
-      "voraussetzungen": [
-        "AH (Wunder: beliebig)"
-      ],
-      "beschreibung": "Der Geweihte erhält 10 gewidmete Machtpunkte für kämpferische und heilende Liturgien: Eigenschaft stärken (Kämpfen, Stärke, Konstitution), Heilung, Linderung, Waffe verbessern. Alle außer Heilung und Linderung wirken nur auf den Geweihten selbst.",
-      "neue_maechte": 0,
-      "machtpunkte": 10,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Lindernde Hand": {
-      "name": "Lindernde Hand",
-      "kategorie": "Geweihter",
-      "rang": "V",
-      "voraussetzungen": [
-        "AH (Wunder: beliebig)"
-      ],
-      "beschreibung": "Mit segnender Berührung im Namen seines Gottes kann der Geweihte Abgelenkt, Verwundbar oder Angeschlagen bei einem Verbündeten in Willenskraft-Reichweite aufheben.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
     "Gesegnetes Streitross": {
       "name": "Gesegnetes Streitross",
       "kategorie": "Geweihter",
       "rang": "H",
       "voraussetzungen": [
-        "AH (Wunder: beliebig)"
+        "AH (Wunder: Praios, Rondra, Boron, Kor, Swafnir)"
       ],
       "beschreibung": "Der Geweihte erhält ein loyales, gesegnetes Streitross (leichtes oder schweres Pferd) als Wildcard.",
       "neue_maechte": 0,
@@ -911,20 +772,6 @@
       ],
       "auswirkung": ""
     },
-    "Reflexbewegung": {
-      "name": "Reflexbewegung",
-      "kategorie": "Schurke",
-      "rang": "V",
-      "voraussetzungen": [
-        "Schurke"
-      ],
-      "beschreibung": "Der Schurke ignoriert den üblichen Abzug von –2 beim Wegspringen und kann versuchen, bei jedem Flächenangriff wegzuspringen, der dies normalerweise nicht erlaubt.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
     "Opportunist": {
       "name": "Opportunist",
       "kategorie": "Schurke",
@@ -944,7 +791,8 @@
       "kategorie": "Hintergrund",
       "rang": "A",
       "voraussetzungen": [
-        "Athletik W6, Kämpfen oder Schießen W6",
+        "Athletik W6",
+        "Kämpfen oder Schießen W6",
         "Überleben W6"
       ],
       "beschreibung": "Du bist ein Kind der Wildnis Aventuriens – Wildnisläufer, Förster oder Kopfgeldjäger –, das in Wäldern, Sümpfen und Gebirgen ebenso zu Hause ist wie der Wolf. Rüstungsbeschränkung (mittelschwer), Erzfeind, Bevorzugtes Gelände, Wildnis durchqueren",
@@ -976,20 +824,6 @@
       "aktiv": true,
       "auswirkung": ""
     },
-    "Mystische Mächte (Waldläufer)": {
-      "name": "Mystische Mächte (Waldläufer)",
-      "kategorie": "Waldläufer",
-      "rang": "V",
-      "voraussetzungen": [
-        "Waldläufer"
-      ],
-      "beschreibung": "Der Waldläufer hat 10 gewidmete Machtpunkte, die er für Eigenschaft stärken (Athletik, Kämpfen, Schießen), Kriegersegen, Tierfreund, Verstricken nutzen kann. Alle bis auf Verstricken wirken nur auf den Waldläufer selbst.",
-      "neue_maechte": 0,
-      "machtpunkte": 10,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
     "Meisterjäger": {
       "name": "Meisterjäger",
       "kategorie": "Waldläufer",
@@ -1012,8 +846,8 @@
         "VER W6"
       ],
       "beschreibung": "Du bist ein Zauberalchimist in der Tradition der hesindegefälligen Laboratorien Aventuriens und destillierst Tränke, Elixiere und alchemistische Wunderwerke. Alchemische Identifikation (+2 auf Proben zur Identifikation alchemischer Gegenstände), AH (Alchemist) [Arkane Fertigkeit: Alchemie], Behindernde Rüstung (leicht), Bomben (Aktion: wirf eine Bombe, 1W6 Schaden in Bereich), Extrakte (Tränke für Kraftvolle Heilung oder Eigenschaftsverbesserung), Mutagene (Konstitution für Stärke, Intelligenz für Ausdauer oder Geschicklichkeit für Abwehr tauschen).",
-      "neue_maechte": 3,
-      "machtpunkte": 15,
+      "neue_maechte": 0,
+      "machtpunkte": 0,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_talente": [
@@ -1031,40 +865,68 @@
       "voraussetzungen": [
         "Alchemist"
       ],
-      "beschreibung": "Der Alchemist wählt eine Entdeckung aus (z.B. verbesserte Bombe, verbessertes Mutagen, neue Extrakt-Formeln, Giftkunst, Schnellbomben). Kann einmal pro Rang genommen werden.",
+      "beschreibung": "Wähle eine Entdeckung, die dein Rang erlaubt. Sie verbessert deine Bomben, Mutagene oder Extrakte. Mehrfach wählbar, jedes Mal mit einer anderen Entdeckung.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
       "aktiv": true,
-      "auswirkung": ""
-    },
-    "Fortgeschrittene Entdeckung": {
-      "name": "Fortgeschrittene Entdeckung",
-      "kategorie": "Alchemist",
-      "rang": "V",
-      "voraussetzungen": [
-        "Alchemist"
-      ],
-      "beschreibung": "Der Alchemist wählt eine Fortgeschrittene Entdeckung aus (mächtigere Varianten: Bombenregeneration, Großes Mutagen, Flüssiges Feuer, Verdauungssäure).",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Große Entdeckung": {
-      "name": "Große Entdeckung",
-      "kategorie": "Alchemist",
-      "rang": "H",
-      "voraussetzungen": [
-        "Alchemist"
-      ],
-      "beschreibung": "Der Alchemist wählt eine Große Entdeckung aus (Höhepunkt der Alchemie: Wahres Elixier der Langlebigkeit, Stein der Weisen, Wahre Verwandlung, Unsterblichkeitselixier).",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
+      "auswirkung": "",
+      "mehrfach": true,
+      "wahl": {
+        "typ": "liste",
+        "anzahl": 1,
+        "bezeichnung": "Entdeckung",
+        "optionen": {
+          "Verbesserte Bombe": {
+            "rang": "F",
+            "beschreibung": "Deine Bomben verursachen 2W6 statt 1W6 Schaden."
+          },
+          "Schnellbomben": {
+            "rang": "F",
+            "beschreibung": "Einmal pro Zug darfst du eine zusätzliche Bombe ohne Mehrfachaktionsabzug werfen."
+          },
+          "Verbessertes Mutagen": {
+            "rang": "F",
+            "beschreibung": "Die Eigenschaft, die dein Mutagen stärkt, steigt um einen weiteren Würfeltyp."
+          },
+          "Neue Extrakt-Formeln": {
+            "rang": "F",
+            "beschreibung": "Du kannst auch Extrakte für Linderung, Dunkelsicht und Schutz herstellen."
+          },
+          "Giftkunst": {
+            "rang": "F",
+            "beschreibung": "+2 auf Proben, um Gifte herzustellen, zu erkennen oder ihnen zu widerstehen."
+          },
+          "Bombenregeneration": {
+            "rang": "V",
+            "beschreibung": "Einmal pro Begegnung füllst du als Aktion alle verbrauchten Bomben wieder auf."
+          },
+          "Großes Mutagen": {
+            "rang": "V",
+            "beschreibung": "Solange dein Mutagen wirkt, hast du zusätzlich Robustheit +2."
+          },
+          "Flüssiges Feuer": {
+            "rang": "V",
+            "beschreibung": "Wer von deiner Bombe Schaden nimmt, fängt Feuer."
+          },
+          "Verdauungssäure": {
+            "rang": "V",
+            "beschreibung": "Deine Bomben ignorieren 4 Punkte Panzerung."
+          },
+          "Elixier der Langlebigkeit": {
+            "rang": "H",
+            "beschreibung": "Du alterst nicht mehr und erhältst +2 auf Proben gegen Gifte und Krankheiten."
+          },
+          "Stein der Weisen": {
+            "rang": "H",
+            "beschreibung": "Einmal pro Monat verwandelst du unedles Metall in Gold im Wert von 500 Silbertalern."
+          },
+          "Wahre Verwandlung": {
+            "rang": "H",
+            "beschreibung": "Dein Mutagen schwächt keine Eigenschaft mehr."
+          }
+        }
+      }
     },
     "Kavalier": {
       "name": "Kavalier",
@@ -1127,9 +989,8 @@
     "Überlegener Ansturm": {
       "name": "Überlegener Ansturm",
       "kategorie": "Kavalier",
-      "rang": "WC",
+      "rang": "L",
       "voraussetzungen": [
-        "L",
         "Kavalier",
         "Mindestens zwei Kavalier-Talente"
       ],
@@ -1186,20 +1047,6 @@
       "aktiv": true,
       "auswirkung": ""
     },
-    "Mystische Mächte (Inquisitor)": {
-      "name": "Mystische Mächte (Inquisitor)",
-      "kategorie": "Inquisitor",
-      "rang": "V",
-      "voraussetzungen": [
-        "Inquisitor"
-      ],
-      "beschreibung": "Praios verleiht dem Inquisitor 10 gewidmete Machtpunkte für folgende Mächte: Eigenschaft erhöhen (Einschüchtern, Wahrnehmung oder Überleben), Dunkelsicht, Magie entdecken/verbergen und Aufheben. Alle Mächte wirken nur auf den Inquisitor selbst.",
-      "neue_maechte": 0,
-      "machtpunkte": 10,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
     "Schwäche ausnutzen": {
       "name": "Schwäche ausnutzen",
       "kategorie": "Inquisitor",
@@ -1217,9 +1064,8 @@
     "Wahres Urteil": {
       "name": "Wahres Urteil",
       "kategorie": "Inquisitor",
-      "rang": "WC",
+      "rang": "L",
       "voraussetzungen": [
-        "L",
         "Inquisitor",
         "Mindestens zwei Inquisitor-Talente"
       ],
@@ -1237,40 +1083,13 @@
       "voraussetzungen": [
         "AH (Wunder: beliebig)"
       ],
-      "beschreibung": "Der Geweihte kann eine seiner göttlichen Mächte als begrenzte freie Aktion wirken (einmal pro Zug, ohne Machtpunkte-Abzug für die begrenzte freie Aktion). Kann mehrfach genommen werden.",
+      "beschreibung": "Einmal pro Begegnung wirkt der Geweihte eine seiner Mächte als begrenzte freie Aktion. Probe und Machtpunkte gelten wie üblich.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
       "aktiv": true,
-      "auswirkung": ""
-    },
-    "Göttliche Meisterschaft": {
-      "name": "Göttliche Meisterschaft",
-      "kategorie": "Geweihter",
-      "rang": "V",
-      "voraussetzungen": [
-        "AH (Wunder: beliebig)"
-      ],
-      "beschreibung": "Der Geweihte darf jetzt Epische Macht-Modifikatoren auf seine göttlichen Mächte anwenden.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Große Offenbarung": {
-      "name": "Große Offenbarung",
-      "kategorie": "Geweihter",
-      "rang": "H",
-      "voraussetzungen": [
-        "AH (Wunder: beliebig)"
-      ],
-      "beschreibung": "Der Geweihte erhält eine besonders mächtige göttliche Offenbarung – die stärkste Ausprägung einer seiner Mächte (z.B. ewiges Feuer, Totenbeschwörung, Windkörper).",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
+      "auswirkung": "",
+      "mehrfach": false
     },
     "AH (Hexe)": {
       "name": "AH (Hexe)",
@@ -1280,80 +1099,25 @@
         "WIL W6",
         "Magie & Sphärenkunde W4"
       ],
-      "beschreibung": "AH (Hexe) [Arkane Fertigkeit: Zaubern (WIL)], Behindernde Rüstung (jede), Vertrauter (magisch verbundenes Tier, das Patron-Zauber speichert; tägliche Kommunikation erforderlich), Hex (wählt einen Hex aus der Hexen-Liste, z.B. Böser Blick, Schlaf, Heilung, Verfluchung).",
+      "beschreibung": "AH (Hexe) [Arkane Fertigkeit: Zaubern (WIL)], Behindernde Rüstung (jede), Vertrauter (kostenlos dabei, siehe Talent Vertrauter). Hexenflüche gibt es über das Talent Magische Handlung.",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
         "Behindernde_Rüstung_schwer"
       ],
-      "auswirkung": ""
-    },
-    "Zusätzlicher Hex": {
-      "name": "Zusätzlicher Hex",
-      "kategorie": "Hexe",
-      "rang": "F",
-      "voraussetzungen": [
-        "AH (Hexe)"
-      ],
-      "beschreibung": "Die Hexe schaltet einen zusätzlichen Hex frei. Kann einmal pro Rang genommen werden. Hexen (Auswahl): Agonie, Verhexung, Schlaf, Kichern, Heilung, Böser Blick, Verfluchung.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Großer Hex": {
-      "name": "Großer Hex",
-      "kategorie": "Hexe",
-      "rang": "V",
-      "voraussetzungen": [
-        "AH (Hexe)"
-      ],
-      "beschreibung": "Die Hexe erhält Zugang zu einem Großen Hex (mächtigere Variante der normalen Hexen-Fähigkeiten). Auswahl: Vettelnauge, Albträume, Langlebigkeit, Wachsabbild, Wetterkontrolle.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Arkane Meisterschaft (Hexe)": {
-      "name": "Arkane Meisterschaft (Hexe)",
-      "kategorie": "Hexe",
-      "rang": "H",
-      "voraussetzungen": [
-        "AH (Hexe)"
-      ],
-      "beschreibung": "Die Hexe darf jetzt Epische Macht-Modifikatoren auf ihre Zaubern-Mächte anwenden.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Grandioser Hex": {
-      "name": "Grandioser Hex",
-      "kategorie": "Hexe",
-      "rang": "WC",
-      "voraussetzungen": [
-        "L",
-        "AH (Hexe)",
-        "Mindestens zwei Hexen-Talente"
-      ],
-      "beschreibung": "Wild Card. Die Hexe schaltet einen Grandiosen Hex frei – die mächtigste Form ihrer Hexerei (z.B. ewiger Schlaf, Todesfluch, Seelenstehlen). Erfordert Legendär-Rang und mindestens zwei weitere Hexen-Talente.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
+      "auswirkung": "",
+      "auto_talente": [
+        "Vertrauter"
+      ]
     },
     "Geweihte Aura": {
       "name": "Geweihte Aura",
       "kategorie": "Geweihter",
       "rang": "F",
       "voraussetzungen": [
-        "AH (Wunder: beliebig)",
+        "AH (Wunder: Praios, Rondra, Boron, Kor, Swafnir)",
         "Niederstrecken des Unheiligen"
       ],
       "beschreibung": "Der Geweihte teilt sein Niederstrecken des Unheiligen mit Verbündeten in Sichtweite (12''). Betroffene Verbündete erhalten dieselben Angriffsboni gegen das gewählte Ziel für eine Runde.",
@@ -1381,17 +1145,23 @@
     },
     "Bevorzugte Mächte": {
       "name": "Bevorzugte Mächte",
-      "kategorie": "Hintergrund",
+      "kategorie": "Macht",
       "rang": "F",
       "voraussetzungen": [
-        "AH (Magier)"
+        "AH (beliebig)",
+        "Arkane Fertigkeit W8"
       ],
-      "beschreibung": "Einmal pro Zug kann der Charakter bei einer Probe für eine Macht seiner Schule oder Blutlinie bis zu 2 Punkte Abzüge ignorieren.",
+      "beschreibung": "Wähle drei deiner Mächte. Einmal pro Zug ignorierst du beim Wirken einer dieser Mächte bis zu 2 Punkte Abzüge. Freie Plätze darfst du später füllen. Mehrfach wählbar, jedes Mal mit drei anderen Mächten. (Entspricht Merkmalskenntnis, Aspektkenntnis, Lieblingszauber und Lieblingsliturgie.)",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
       "aktiv": true,
-      "auswirkung": ""
+      "auswirkung": "",
+      "mehrfach": true,
+      "wahl": {
+        "typ": "maechte",
+        "anzahl": 3
+      }
     },
     "Jägerverbund": {
       "name": "Jägerverbund",
@@ -1421,20 +1191,6 @@
       "aktiv": true,
       "auswirkung": ""
     },
-    "Mystische Mächte (Schurke)": {
-      "name": "Mystische Mächte (Schurke)",
-      "kategorie": "Schurke",
-      "rang": "F",
-      "voraussetzungen": [
-        "Schurke"
-      ],
-      "beschreibung": "Der Schurke erhält 10 gewidmete Machtpunkte für folgende Mächte: Eigenschaft erhöhen (Athletik, Heimlichkeit oder Diebeskunst), Dunkelsicht, Lärm/Stille und Wandläufer. Alle Mächte wirken nur auf den Schurken selbst.",
-      "neue_maechte": 0,
-      "machtpunkte": 10,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
     "Waffenspezialisierung": {
       "name": "Waffenspezialisierung",
       "kategorie": "Kämpfer",
@@ -1442,35 +1198,7 @@
       "voraussetzungen": [
         "Kämpfer"
       ],
-      "beschreibung": "Der Kämpfer wählt eine bevorzugte Waffe. Misslingt ein Angriff mit dieser Waffe und trifft das Ziel nicht mindestens Erschüttert, kann der Kämpfer den Schadenswurf einmal kostenlos wiederholen. Kann mehrfach für verschiedene Waffenarten genommen werden.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Bevorzugte Mächte (Zauberer)": {
-      "name": "Bevorzugte Mächte (Zauberer)",
-      "kategorie": "Magier",
-      "rang": "F",
-      "voraussetzungen": [
-        "Zauberer"
-      ],
-      "beschreibung": "Als begrenzte freie Aktion kann der Zauberer bis zu zwei Punkte von Abzügen ignorieren, wenn er Geschoss, Elementarmanipulation oder Schutz wirkt.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Arkane Meisterschaft (Zauberer)": {
-      "name": "Arkane Meisterschaft (Zauberer)",
-      "kategorie": "Magier",
-      "rang": "V",
-      "voraussetzungen": [
-        "Zauberer"
-      ],
-      "beschreibung": "Der Zauberer kann Epische Machtmodifikatoren verwenden.",
+      "beschreibung": "Der Kämpfer wählt eine bevorzugte Waffe. Misslingt ein Angriff mit dieser Waffe und trifft das Ziel nicht mindestens Angeschlagen, kann der Kämpfer den Schadenswurf einmal kostenlos wiederholen. Kann mehrfach für verschiedene Waffenarten genommen werden.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -1491,20 +1219,6 @@
       "aktiv": true,
       "auswirkung": ""
     },
-    "Kampf mit zwei Waffen": {
-      "name": "Kampf mit zwei Waffen",
-      "kategorie": "Kampf",
-      "rang": "F",
-      "voraussetzungen": [
-        "GES W8"
-      ],
-      "beschreibung": "Mach einen zusätzlichen Kämpfen- oder Athletik-Angriff mit der falschen Hand ohne Mehrfachaktionsabzug.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
     "Schnelles Nachladen": {
       "name": "Schnelles Nachladen",
       "kategorie": "Kampf",
@@ -1513,34 +1227,6 @@
         "Schießen W6"
       ],
       "beschreibung": "Verringere den Nachlade-Wert der Waffe um 1 (z. B. leichte Armbrust: Nachladen 1 wird zur freien Aktion).",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Schnelles Schießen": {
-      "name": "Schnelles Schießen",
-      "kategorie": "Kampf",
-      "rang": "F",
-      "voraussetzungen": [
-        "Schießen W6"
-      ],
-      "beschreibung": "Erhöhe die FR um 1 für einen Schießen-Angriff pro Zug.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Verbessertes Schießen": {
-      "name": "Verbessertes Schießen",
-      "kategorie": "Kampf",
-      "rang": "V",
-      "voraussetzungen": [
-        "Schnelles Schießen"
-      ],
-      "beschreibung": "Erhöhe die FR um 1 für bis zu zwei Schießen-Angriffe pro Zug",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -1680,7 +1366,7 @@
       "kategorie": "Meisterschaft",
       "rang": "F",
       "voraussetzungen": [
-        "Geschicklichkeit W8",
+        "GES W8",
         "Kämpfen W8"
       ],
       "beschreibung": "Chirurgischer Schlag: +2 Schaden mit bestimmten Waffen. Parieren: Duellant kann sich Verteidigen, wenn er noch nicht gehandelt hat, mit Paradebonus +6.",
@@ -1888,7 +1574,8 @@
       "machtpunkte": 10,
       "ausgewaehlt": false,
       "aktiv": true,
-      "auswirkung": ""
+      "auswirkung": "",
+      "gebundene_machtpunkte": true
     },
     "Wissenshüter": {
       "name": "Wissenshüter",
@@ -2079,20 +1766,6 @@
       "aktiv": true,
       "auswirkung": ""
     },
-    "Grabgesang": {
-      "name": "Grabgesang",
-      "kategorie": "Barde",
-      "rang": "H",
-      "voraussetzungen": [
-        "AH (Barde)"
-      ],
-      "beschreibung": "Löst Furcht aus und reduziert Proben von Feinden um -2, wenn sie Bennys verwenden. Der Barde muss singen oder ein Instrument spielen.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
     "Heldentum inspirieren": {
       "name": "Heldentum inspirieren",
       "kategorie": "Barde",
@@ -2131,7 +1804,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Zaubern (VER). Dämonologe der Schwarzen Gilde – verbotene Schwarzmagie der Dämonenbeschwörung (Heptagramm-Rituale, Pakte mit den Niederhöllen). In ganz Aventurien geächtet und von der Inquisition verfolgt.",
       "neue_maechte": 5,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -2152,7 +1825,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Zaubern (VER)",
       "neue_maechte": 5,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -2169,7 +1842,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Zaubern (VER)",
       "neue_maechte": 5,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -2186,7 +1859,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Zaubern (VER). Nekromant der Schwarzen Gilde – verbotene Magie über Tod und Untote. Von der Boronkirche und der Inquisition unerbittlich gejagt.",
       "neue_maechte": 5,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -2203,7 +1876,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Zaubern (WIL)",
       "neue_maechte": 5,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -2221,7 +1894,7 @@
         "VER W6"
       ],
       "beschreibung": "Arkane Fertigkeit: Zaubern (VER). Golembaumeister – eine magische Tradition (Graue bzw. Schwarze Gilde) zur Erschaffung und Beseelung künstlicher Diener: Homunkuli und Golems aus Lehm, Stein oder Eisen. Außerhalb der Akademien mit Argwohn betrachtet.",
-      "neue_maechte": 2,
+      "neue_maechte": 3,
       "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
@@ -2435,9 +2108,9 @@
       "rang": "A",
       "voraussetzungen": [
         "AH (Schamane)",
-        "Glaube W8"
+        "Arkane Fertigkeit W8"
       ],
-      "beschreibung": "Verleiht eine Freie Wurfwiederholung bei Glaubensproben, wenn ein geweihter Fetisch genutzt wird.",
+      "beschreibung": "Einmal pro Begegnung darf der Schamane eine misslungene Probe auf seine Arkane Fertigkeit wiederholen, solange er den geweihten Fetisch in der Hand hält oder sichtbar trägt. Geht der Fetisch verloren, fertigt er mit seinem Stamm einen neuen an.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -2545,8 +2218,7 @@
       "rang": "A",
       "voraussetzungen": [
         "Athletik W6",
-        "Kämpfen oder Schießen W6",
-        "Athletik, Kämpfen oder Schießen W6"
+        "Kämpfen oder Schießen W6"
       ],
       "beschreibung": "Wähle eine Art von Feind. Der Charakter erhält eine freie Wiederholung bei Überlebensproben, um diese zu verfolgen, und bei Angriffen auf diese Feinde.",
       "neue_maechte": 0,
@@ -2615,9 +2287,8 @@
       "kategorie": "Kampf",
       "rang": "V",
       "voraussetzungen": [
-        "Geschicklichkeit W8",
-        "Athletik W8",
-        "GES W8"
+        "GES W8",
+        "Athletik W8"
       ],
       "beschreibung": "Der Charakter ignoriert den üblichen -2 Geschicklichkeits-Abzug beim Wegspringen und kann bei Flächeneffekten oder Angriffen wie Strahl oder Verwirrung Wegspringen anwenden.",
       "neue_maechte": 0,
@@ -2697,21 +2368,6 @@
       "aktiv": true,
       "auswirkung": ""
     },
-    "Bevorzugte Macht": {
-      "name": "Bevorzugte Macht",
-      "kategorie": "Macht",
-      "rang": "F",
-      "voraussetzungen": [
-        "AH (beliebig)",
-        "Glaube oder Zaubern (VER) W8"
-      ],
-      "beschreibung": "Erlaubt das Ignorieren von bis zu zwei Punkten Abzügen bei der Aktivierung einer ausgewählten Macht.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
     "Blutmagie": {
       "name": "Blutmagie",
       "kategorie": "Macht",
@@ -2733,9 +2389,23 @@
       "rang": "V",
       "voraussetzungen": [
         "AH (beliebig)",
-        "Glaube oder Zaubern (VER) W6"
+        "Arkane Fertigkeit W6"
       ],
-      "beschreibung": "Gewährt Zugang zu epischen Machtmodifikatoren für alle Mächte des Helden. Gilt für alle arkanen Hintergründe, die der Charakter besitzt, wenn er die Voraussetzungen erfüllt.",
+      "beschreibung": "Gewährt Zugang zu epischen Machtmodifikatoren für alle Mächte des Helden. Gilt für alle arkanen Hintergründe, die der Charakter besitzt, wenn er die Voraussetzungen erfüllt. (Ersetzt die Arkanen und Göttlichen Meisterschaften der einzelnen Traditionen.)",
+      "neue_maechte": 0,
+      "machtpunkte": 0,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "auswirkung": ""
+    },
+    "Exorzist": {
+      "name": "Exorzist",
+      "kategorie": "Macht",
+      "rang": "F",
+      "voraussetzungen": [
+        "AH (beliebig)"
+      ],
+      "beschreibung": "+2 auf Proben für Verbannen und Aufheben gegen Dämonen, Geister und Besessenheit.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -2746,15 +2416,64 @@
       "name": "Mystische Kräfte",
       "kategorie": "Macht",
       "rang": "F",
-      "voraussetzungen": [
-        "F"
-      ],
-      "beschreibung": "Erlaubt das Erlernen von 10 dedizierten Machtpunkten mit ausgewählten Mächten, die automatisch aktiviert werden können. Die Mächte und Einschränkungen sind abhängig vom gewählten Paket (z. B. Barbar, Kämpfer, Mönch, etc.).",
+      "voraussetzungen": [],
+      "beschreibung": "Wähle ein Paket. Du erhältst 10 gebundene Machtpunkte, die nur für die Mächte des Pakets gelten und sich normal aufladen. Als begrenzte freie Aktion wirkst du eine dieser Mächte ohne Probe mit einem Erfolg; für zwei zusätzliche Machtpunkte wird daraus eine Steigerung. Machtmodifikatoren kosten wie üblich. Ein Arkaner Hintergrund ist nicht nötig, seine Talente und Machtpunkte gelten hier nicht. (Ersetzt Mystische Mächte und Kampfsegen.)",
       "neue_maechte": 0,
       "machtpunkte": 10,
       "ausgewaehlt": false,
       "aktiv": true,
-      "auswirkung": ""
+      "auswirkung": "",
+      "gebundene_machtpunkte": true,
+      "mehrfach": false,
+      "wahl": {
+        "typ": "liste",
+        "anzahl": 1,
+        "bezeichnung": "Paket",
+        "optionen": {
+          "Barbar": {
+            "rang": "F",
+            "voraussetzungen": [
+              "STÄ W8"
+            ],
+            "beschreibung": "Eigenschaft erhöhen (Kämpfen, Konstitution, Stärke oder Willenskraft), Beschleunigung, Waffe verbessern. Alle wirken nur auf dich selbst."
+          },
+          "Kämpfer": {
+            "rang": "F",
+            "voraussetzungen": [
+              "Kämpfen W8"
+            ],
+            "beschreibung": "Eigenschaft erhöhen (Kämpfen, Konstitution, Schießen oder Stärke), Schutz, Waffe verbessern. Alle wirken nur auf dich selbst."
+          },
+          "Schurke": {
+            "rang": "F",
+            "voraussetzungen": [
+              "Diebeskunst W8"
+            ],
+            "beschreibung": "Eigenschaft erhöhen (Athletik, Diebeskunst oder Heimlichkeit), Dunkelsicht, Verriegeln/Entriegeln, Wandkrabbler. Alle außer Verriegeln/Entriegeln wirken nur auf dich selbst."
+          },
+          "Waldläufer": {
+            "rang": "F",
+            "voraussetzungen": [
+              "Überleben W8"
+            ],
+            "beschreibung": "Eigenschaft erhöhen (Athletik, Schießen oder Überleben), Fernsicht, Tierfreund, Verstricken. Eigenschaft erhöhen und Fernsicht wirken nur auf dich selbst."
+          },
+          "Inquisitor": {
+            "rang": "F",
+            "voraussetzungen": [
+              "Inquisitor"
+            ],
+            "beschreibung": "Eigenschaft erhöhen (Einschüchtern, Überleben oder Wahrnehmung), Dunkelsicht, Arkanes entdecken/verbergen, Aufheben. Alle wirken nur auf dich selbst."
+          },
+          "Kampfsegen": {
+            "rang": "F",
+            "voraussetzungen": [
+              "AH (Wunder: Praios, Rondra, Boron, Kor, Swafnir)"
+            ],
+            "beschreibung": "Eigenschaft erhöhen (Kämpfen, Konstitution oder Stärke), Heilung, Linderung, Waffe verbessern. Eigenschaft erhöhen und Waffe verbessern wirken nur auf dich selbst."
+          }
+        }
+      }
     },
     "Schlachtenmagie": {
       "name": "Schlachtenmagie",
@@ -2762,7 +2481,7 @@
       "rang": "V",
       "voraussetzungen": [
         "AH (beliebig)",
-        "Glaube oder Zaubern (VER) W10"
+        "Arkane Fertigkeit W10"
       ],
       "beschreibung": "Erlaubt das Wirken von Zaubern auf große Einheiten von Statisten. Siehe Regeln für Schlachtenmagie.",
       "neue_maechte": 0,
@@ -2862,9 +2581,8 @@
       "kategorie": "Experte",
       "rang": "A",
       "voraussetzungen": [
-        "Geschicklichkeit W8",
-        "Reiten W6",
-        "GES W8"
+        "GES W8",
+        "Reiten W6"
       ],
       "beschreibung": "Verleiht eine freie Wiederholung bei Reitenproben, erhöht die Bewegungsweite des Reittiers um 2 und den Sprintwürfel um einen Würfeltyp.",
       "neue_maechte": 0,
@@ -3471,7 +3189,7 @@
       "voraussetzungen": [
         "KON W8"
       ],
-      "beschreibung": "Einmal pro Szene kann der Charakter als begrenzte freie Aktion automatisch einen der folgenden negativen Zustände aufheben: Erschüttert, Abgelenkt oder Erschöpft.",
+      "beschreibung": "Einmal pro Szene kann der Charakter als begrenzte freie Aktion automatisch einen der folgenden negativen Zustände aufheben: Angeschlagen, Abgelenkt oder Erschöpft.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -3552,7 +3270,7 @@
       "kategorie": "Kampf",
       "rang": "A",
       "voraussetzungen": [
-        "Handicap: Klein",
+        "Klein oder Größe -1",
         "Athletik W8"
       ],
       "beschreibung": "Wenn ein Gegner der Größe 1 oder größer diesen Charakter angreift, kann der Charakter als freie Aktion eine Athletik-Probe ablegen. Bei Erfolg fällt der Gegner hin (Hingeworfen). Einmal pro Zug einsetzbar.",
@@ -3827,7 +3545,6 @@
       "kategorie": "Kampf",
       "rang": "A",
       "voraussetzungen": [
-        "A",
         "Kämpfen W8"
       ],
       "beschreibung": "Wenn Du einen Joker hast, verdopple den Schaden des ersten erfolgreichen Kämpfen-Angriffs in dieser Runde.",
@@ -4105,26 +3822,11 @@
       "aktiv": true,
       "auswirkung": ""
     },
-    "Volles Rohr!": {
-      "name": "Volles Rohr!",
-      "kategorie": "Kampf",
-      "rang": "F",
-      "voraussetzungen": [
-        "Schießen W8"
-      ],
-      "beschreibung": "Sofern du dich in deinem Zug nicht bewegst, ignoriere den Rückstoß-Malus, wenn du Waffen mit einer FR von 2 oder mehr verwendest.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
     "Volltreffer": {
       "name": "Volltreffer",
       "kategorie": "Kampf",
       "rang": "A",
       "voraussetzungen": [
-        "A",
         "Athletik oder Schießen W8"
       ],
       "beschreibung": "Wenn Du einen Joker hast, verdopple den Schaden deines ersten erfolgreichen Angriffs mit Athletik (Werfen) oder Schießen.",
@@ -4256,9 +3958,8 @@
       "kategorie": "Macht",
       "rang": "A",
       "voraussetzungen": [
-        "A",
-        "Glaube oder Zaubern (VER) W8",
-        "AH"
+        "AH (beliebig)",
+        "Arkane Fertigkeit W8"
       ],
       "beschreibung": "Erhalte 10 Machtpunkte zurück, wenn du im Kampf einen Joker ziehst.",
       "neue_maechte": 0,
@@ -4272,7 +3973,7 @@
       "kategorie": "Macht",
       "rang": "F",
       "voraussetzungen": [
-        "AH (Wunder)",
+        "AH (Wunder: beliebig)",
         "Glaube W6"
       ],
       "beschreibung": "Addiere +1 bis +4 auf Schaden wegstecken für jeden Machtpunkt.",
@@ -4372,8 +4073,8 @@
       "kategorie": "Macht",
       "rang": "F",
       "voraussetzungen": [
-        "AH",
-        "Glaube oder Zaubern (VER) W10"
+        "AH (beliebig)",
+        "Arkane Fertigkeit W10"
       ],
       "beschreibung": "Erhalte 5 Machtpunkte für eine Stufe Erschöpfung.",
       "neue_maechte": 0,
@@ -4575,8 +4276,7 @@
       "kategorie": "Sozial",
       "rang": "A",
       "voraussetzungen": [
-        "Provozieren W8",
-        "Provozieren oder Darbietung W8"
+        "Provozieren W8"
       ],
       "beschreibung": "Freie Wiederholung bei Provozieren.",
       "neue_maechte": 0,
@@ -4879,7 +4579,6 @@
       "kategorie": "Legendär",
       "rang": "L",
       "voraussetzungen": [
-        "Konstitution W8",
         "KON W8"
       ],
       "beschreibung": "Der Held kann vier Wunden einstecken, ehe er Ausgeschaltet ist.",
@@ -4920,12 +4619,10 @@
     },
     "Kampfrausch": {
       "name": "Kampfrausch",
-      "kategorie": "Barbar",
+      "kategorie": "Hintergrund",
       "rang": "A",
-      "voraussetzungen": [
-        "Barbar"
-      ],
-      "beschreibung": "Der Barbar kann freiwillig in einen Kampfrausch verfallen. Nach Angeschlagen oder Wunde: Rücksichtslose Angriffe erzwungen, +1 Würfeltyp Stärke, +2 Robustheit, ignoriere eine Stufe Wundabzüge. Endet nach 5 Runden mit Erschöpfung oder Verstandsprobe mit -2.",
+      "voraussetzungen": [],
+      "beschreibung": "Wirst du Angeschlagen oder verwundet, verfällst du in einen Kampfrausch, wenn dir eine Verstandsprobe misslingt. Barbaren können das auch freiwillig als begrenzte freie Aktion. Im Kampfrausch: Stärke +1 Würfeltyp, Robustheit +2, eine Stufe Wundabzüge zählt nicht, alle Nahkampfangriffe müssen Rücksichtslos sein, und ein Kritischer Fehlschlag trifft ein zufälliges Ziel in Reichweite. Nach fünf Runden endet er mit einer Stufe Erschöpfung, vorher nur mit einer Verstandsprobe bei –2.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -5003,34 +4700,6 @@
       "aktiv": true,
       "auswirkung": ""
     },
-    "Arkane Verbindung": {
-      "name": "Arkane Verbindung",
-      "kategorie": "Magier",
-      "rang": "A",
-      "voraussetzungen": [
-        "AH (Magier)"
-      ],
-      "beschreibung": "Der Magier wählt eine Arkane Verbindung: einen Gegenstand (+1 auf Zaubern) oder einen Vertrauten (siehe Regeln).",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Schule": {
-      "name": "Schule",
-      "kategorie": "Magier",
-      "rang": "A",
-      "voraussetzungen": [
-        "AH (Magier)"
-      ],
-      "beschreibung": "Der Magier wählt eine Schule, die bestimmt, auf welche Arten von Mächten er sich spezialisiert.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
     "Das Unheilige erspüren": {
       "name": "Das Unheilige erspüren",
       "kategorie": "Geweihter",
@@ -5050,7 +4719,7 @@
       "kategorie": "Geweihter",
       "rang": "A",
       "voraussetzungen": [
-        "AH (Wunder: beliebig)"
+        "AH (Wunder: Praios, Rondra, Boron, Kor, Swafnir)"
       ],
       "beschreibung": "Einmal pro Begegnung erhält der Geweihte eine freie Wiederholung bei allen Angriffswürfen gegen einen gewählten Feind seines Gottes (Dämon, Untoter oder Frevler wider die Zwölfe).",
       "neue_maechte": 0,
@@ -5266,8 +4935,8 @@
       "kategorie": "Meisterschaft",
       "rang": "F",
       "voraussetzungen": [
-        "Aufmerksamkeit W6",
-        "Auftreten W6",
+        "Wahrnehmung W6",
+        "Darbietung W6",
         "Überreden W8"
       ],
       "beschreibung": "Meister der Verkleidung: Reduziert den Malus für das Verkleiden als Völker mit anderer Größe, anderem Alter oder Geschlecht.",
@@ -5311,10 +4980,10 @@
       "rang": "F",
       "voraussetzungen": [
         "Tiermeister",
-        "Glaube W6 oder MP",
+        "Arkane Fertigkeit W6 oder MM",
         "Überleben W4"
       ],
-      "beschreibung": "Überlebenskünstler: Parade +1, erhält eine kostenlose Wiederholung auf Überleben- und Aufmerksamkeit-Proben im gewählten Gelände und ignoriert Schwieriges Gelände sowie Gefahren durch natürliche Elemente.",
+      "beschreibung": "Überlebenskünstler: Parade +1, erhält eine kostenlose Wiederholung auf Überleben- und Wahrnehmung-Proben im gewählten Gelände und ignoriert Schwieriges Gelände sowie Gefahren durch natürliche Elemente.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -5423,7 +5092,7 @@
       "kategorie": "Übersinnlich",
       "rang": "A",
       "voraussetzungen": [
-        "Halb-Ork",
+        "Volk: Halbork",
         "STÄ W10"
       ],
       "beschreibung": "Der Charakter kann Schadenswürfe explodieren lassen, wenn er versucht, Objekte zu zerstören.",
@@ -5440,7 +5109,7 @@
       "voraussetzungen": [
         "Mindestens zwei Barde-Talente"
       ],
-      "beschreibung": "Nutze Auftreten, um Zuhörer zu Betäuben oder Kampfunfähig zu machen.",
+      "beschreibung": "Nutze Darbietung, um Zuhörer zu Betäuben oder Kampfunfähig zu machen.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -5565,10 +5234,10 @@
       "kategorie": "Hintergrund",
       "rang": "A",
       "voraussetzungen": [
-        "VER W6",
+        "AH (Magier)",
         "Kämpfen W6"
       ],
-      "beschreibung": "Seltene Gildenmagier-Kampftradition: verbindet Klingenkampf mit Magie. Rüstungsbehinderung (leicht), Schwertmagier-Arkana, Zauberbücher, Zauberhieb (verbindet einen Nahkampfangriff und das Wirken einer Macht in einer Aktion).",
+      "beschreibung": "Seltene Kampftradition der Gildenmagier: verbindet Klingenkampf mit Magie. Mächte und Machtpunkte stammen aus AH (Magier); beim Zaubern stört den Schwertmagier erst mittelschwere Rüstung (Behindernde Rüstung leicht statt schwer). Zauberhieb: verbindet einen Nahkampfangriff und das Wirken einer Macht in einer Aktion.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -5599,7 +5268,7 @@
       "voraussetzungen": [
         "Schwertmagier"
       ],
-      "beschreibung": "Stelle alle verlorenen Machtpunkte wieder her.",
+      "beschreibung": "Einmal pro Tag stellt der Schwertmagier als Aktion alle verlorenen Machtpunkte wieder her.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -5742,9 +5411,9 @@
       "kategorie": "Kampf",
       "rang": "F",
       "voraussetzungen": [
-        "Aufmerksamkeit W8"
+        "Wahrnehmung W8"
       ],
-      "beschreibung": "Würfle auf Aufmerksamkeit, um zu verhindern, dass jemand deinen Helden überrascht.",
+      "beschreibung": "Würfle auf Wahrnehmung, um zu verhindern, dass jemand deinen Helden überrascht.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -6004,21 +5673,6 @@
       "aktiv": true,
       "auswirkung": ""
     },
-    "Zauberer": {
-      "name": "Zauberer",
-      "kategorie": "Macht",
-      "rang": "F",
-      "voraussetzungen": [
-        "AH (Magier)",
-        "Zaubern (VER) W6"
-      ],
-      "beschreibung": "Gib 1 zusätzlichen Machtpunkt aus, um die Ausprägung einer Macht zu verändern.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
     "Nachtsicht": {
       "name": "Nachtsicht",
       "kategorie": "Volkstalent",
@@ -6255,7 +5909,21 @@
         "AH (Wunder: beliebig)",
         "Glaube W6"
       ],
-      "beschreibung": "Durch ein kurzes Stoßgebet kann der Geweihte nach einem Wurf einen Bennie ausgeben und erhält den bei seiner Gottheit unter „Mirakel“ angegebenen Bonus, um die Probe nachträglich zu seinen Gunsten zu drehen.",
+      "beschreibung": "Durch ein kurzes Stoßgebet erhält der Geweihte für einen Bennie nachträglich +2 auf eine eigene Probe. Die Probe muss zu den Aspekten seiner Gottheit passen, zum Beispiel Kämpfen bei Rondra, Heilen bei Peraine oder Diebeskunst bei Phex.",
+      "neue_maechte": 0,
+      "machtpunkte": 0,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "auswirkung": ""
+    },
+    "Predigt": {
+      "name": "Predigt",
+      "kategorie": "Geweihter",
+      "rang": "A",
+      "voraussetzungen": [
+        "AH (Wunder: beliebig)"
+      ],
+      "beschreibung": "Einmal pro Sitzung hältst du eine kurze Predigt und gibst dafür einen Bennie aus. Wähle eine Wirkung für alle Verbündeten, die dir zuhören: Zuversicht – ihre nächste Furchtprobe in dieser Sitzung gelingt automatisch. Gottvertrauen – jeder erhält +1 auf eine Probe seiner Wahl in dieser Sitzung.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -6283,7 +5951,7 @@
       "rang": "F",
       "voraussetzungen": [
         "AH (Schamane)",
-        "Glaube W8",
+        "Arkane Fertigkeit W8",
         "WIL W8"
       ],
       "beschreibung": "Der Schamane versieht seine Knochenkeule mit besonderen Fähigkeiten; sie zählt fortan als magische Waffe und erleichtert das Einstimmen auf die Geister. Die Auswirkungen einer leichten Sünde treten nur noch bei einer 1 auf, die einer schweren nur bei kritischem Fehlschlag. Solange er die Keule nutzt, kann er seine Kräfte nicht verlieren.",
@@ -6293,30 +5961,451 @@
       "aktiv": true,
       "auswirkung": ""
     },
-    "Elfenlieder": {
-      "name": "Elfenlieder",
+    "Magische Handlung": {
+      "name": "Magische Handlung",
       "kategorie": "Macht",
       "rang": "A",
       "voraussetzungen": [
-        "Zaubern (VER) W6",
-        "Elf oder Halbelf"
+        "AH (beliebig)",
+        "AH (Hexe, Druide, Schelm, Zaubertänzer, Goblinzauberin, Runenschöpfer, Zibilja, Geode) oder Volk: Elf oder Volk: Halbelf"
       ],
-      "beschreibung": "Mit seinem Seeleninstrument spielt der Elf magische Lieder, die +1 auf eine bestimmte Eigenschaft verleihen, solange das Lied gehört wird. Elfenlieder lösen stets positive Gefühle und Verbundenheit aus. Das Wirken erfordert eine erfolgreiche Verstandsprobe. (DSA: Arkaner Hintergrund Fey.)",
+      "beschreibung": "Wähle zwei Handlungen deiner Tradition, zum Beispiel Hexenflüche, Schelmenstreiche oder Zaubertänze. Eine Handlung ist eine feste Anwendung einer Macht: Du musst die Macht nicht kennen, und sie belegt keinen Mächte-Platz. Geprobt wird mit deiner Arkanen Fertigkeit. Reichweite, Dauer und Widerstand folgen der Macht, wenn nichts anderes dasteht; Machtmodifikatoren gibt es nicht. Freie Plätze darfst du später füllen. Mehrfach wählbar.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
       "aktiv": true,
-      "auswirkung": ""
+      "auswirkung": "",
+      "mehrfach": true,
+      "wahl": {
+        "typ": "liste",
+        "anzahl": 2,
+        "bezeichnung": "Handlungen deiner Tradition",
+        "gruppen": {
+          "Hexe": {
+            "name": "Hexenflüche",
+            "fuer": [
+              "AH (Hexe)"
+            ],
+            "hinweis": "„Bis Sonnenaufgang“: Jedes Opfer steht nur unter einem solchen Fluch von dir, ein neuer beendet den alten."
+          },
+          "Druide": {
+            "name": "Herrschaftsrituale",
+            "fuer": [
+              "AH (Druide)"
+            ],
+            "hinweis": "Ritual: eine Stunde nach Sonnenuntergang, mit Haar, Blut oder Nagel des Opfers. Wirkt auf jede Entfernung, das Opfer widersteht mit Willenskraft."
+          },
+          "Schelm": {
+            "name": "Schelmenstreiche",
+            "fuer": [
+              "AH (Schelm)"
+            ]
+          },
+          "Zaubertänzer": {
+            "name": "Zaubertänze",
+            "fuer": [
+              "AH (Zaubertänzer)"
+            ],
+            "hinweis": "Du brauchst Platz zum Tanzen. „Solange du tanzt“ kostet jede Runde eine Aktion, aber keine weiteren Machtpunkte."
+          },
+          "Elf": {
+            "name": "Elfenlieder",
+            "fuer": [
+              "Volk: Elf",
+              "Volk: Halbelf",
+              "AH (Fey)"
+            ],
+            "hinweis": "Geprobt wird mit Darbietung. „Solange du spielst“ kostet jede Runde eine Aktion, aber keine weiteren Machtpunkte."
+          },
+          "Goblinzauberin": {
+            "name": "Goblinrituale",
+            "fuer": [
+              "AH (Goblinzauberin)"
+            ]
+          },
+          "Runenschöpfer": {
+            "name": "Zauberrunen",
+            "fuer": [
+              "AH (Runenschöpfer)"
+            ],
+            "hinweis": "Auftragen dauert zehn Minuten. Eine Rune hält bis Sonnenaufgang oder bis sie ausgelöst wird. Höchstens eine je Träger und drei aktive von dir."
+          },
+          "Zibilja": {
+            "name": "Zibiljarituale",
+            "fuer": [
+              "AH (Zibilja)"
+            ],
+            "hinweis": "Ritual: eine Stunde Vorbereitung. „Sippe“ sind bei Abenteurern die Gefährten."
+          },
+          "Geode": {
+            "name": "Geodenrituale",
+            "fuer": [
+              "AH (Geode)"
+            ]
+          }
+        },
+        "optionen": {
+          "Hexenschuss": {
+            "gruppe": "Hexe",
+            "rang": "A",
+            "machtpunkte": 3,
+            "macht": "Eigenschaft senken",
+            "beschreibung": "Geschicklichkeit oder Stärke sinkt bis Sonnenaufgang um einen Würfeltyp, mit Steigerung um zwei."
+          },
+          "Ängste mehren": {
+            "gruppe": "Hexe",
+            "rang": "A",
+            "machtpunkte": 2,
+            "macht": "Furcht",
+            "beschreibung": "Bei misslungener Willenskraft bekommt das Opfer bis Sonnenaufgang eine Phobie deiner Wahl (leicht, mit Steigerung schwer)."
+          },
+          "Beute!": {
+            "gruppe": "Hexe",
+            "rang": "A",
+            "machtpunkte": 2,
+            "macht": "Tierfreund",
+            "beschreibung": "Bei misslungener Willenskraft riecht das Opfer bis Sonnenaufgang für Raubtiere nach Beute. Wilde Tiere greifen es zuerst an."
+          },
+          "Pech an den Hals wünschen": {
+            "gruppe": "Hexe",
+            "rang": "F",
+            "machtpunkte": 3,
+            "macht": "Eigenschaft senken",
+            "beschreibung": "Bei misslungener Willenskraft kann das Opfer bis Sonnenaufgang keine Bennies für Wiederholungen ausgeben."
+          },
+          "Zunge lähmen": {
+            "gruppe": "Hexe",
+            "rang": "F",
+            "machtpunkte": 3,
+            "macht": "Geräusch/Stille",
+            "beschreibung": "Bei misslungener Willenskraft kann das Opfer 5 Runden lang nicht sprechen, mit Steigerung eine Stunde. Zaubern geht nur mit Stillzauberer."
+          },
+          "Todesfluch": {
+            "gruppe": "Hexe",
+            "rang": "H",
+            "machtpunkte": 5,
+            "macht": "Fluch",
+            "beschreibung": "Wie Fluch, aber auf Sichtweite statt durch Berührung. Er endet, wenn die Hexe stirbt oder das Opfer ihre Forderung erfüllt."
+          },
+          "Ausbruch unterdrückter Gefühle": {
+            "gruppe": "Druide",
+            "rang": "A",
+            "machtpunkte": 3,
+            "macht": "Einfluss",
+            "beschreibung": "Das Opfer hat drei Tage lang ein leichtes geistiges Handicap deiner Wahl, mit Steigerung ein schweres."
+          },
+          "Fluch der Schlaflosigkeit": {
+            "gruppe": "Druide",
+            "rang": "A",
+            "machtpunkte": 3,
+            "macht": "Fluch",
+            "beschreibung": "Drei Tage lang keine natürliche Heilung, und Machtpunkte kehren nur halb so schnell zurück."
+          },
+          "Figur der Schmerzen": {
+            "gruppe": "Druide",
+            "rang": "F",
+            "machtpunkte": 3,
+            "macht": "Fluch",
+            "beschreibung": "Drei Tage lang darfst du einmal täglich die Figur quälen. Das Opfer ist dann eine Stunde lang Erschöpft."
+          },
+          "Kristall der Herrschaft": {
+            "gruppe": "Druide",
+            "rang": "V",
+            "machtpunkte": 3,
+            "macht": "wie gewählt",
+            "beschreibung": "Bis Sonnenaufgang wirkst du einmal eine deiner Mächte auf das Opfer, ohne Sicht und auf jede Entfernung. Die Macht kostet normal."
+          },
+          "Wurzel des Blutes": {
+            "gruppe": "Druide",
+            "rang": "V",
+            "machtpunkte": 5,
+            "macht": "Fluch",
+            "beschreibung": "Fügst du dir bis Sonnenaufgang selbst eine Wunde zu, erleidet das Opfer ebenfalls eine und darf sie wegstecken. Nur einmal je Ritual."
+          },
+          "Macht über Schlafwandler": {
+            "gruppe": "Druide",
+            "rang": "H",
+            "machtpunkte": 6,
+            "macht": "Marionette",
+            "beschreibung": "Du lenkst das schlafende Opfer eine Stunde lang und siehst durch seine Augen. Du selbst bist dabei hilflos. Schaden weckt es."
+          },
+          "Juckpulver": {
+            "gruppe": "Schelm",
+            "rang": "A",
+            "machtpunkte": 1,
+            "macht": "Verwirrung",
+            "beschreibung": "Bei misslungener Willenskraft ist das Ziel Abgelenkt, bis es sich eine Aktion lang kratzt."
+          },
+          "Schelmenkleister": {
+            "gruppe": "Schelm",
+            "rang": "A",
+            "machtpunkte": 3,
+            "macht": "Verstricken",
+            "beschreibung": "Mittlere Schablone, wirkt wie Verstricken. Die Fläche bleibt 5 Runden lang schwieriges Gelände."
+          },
+          "Papperlapapp": {
+            "gruppe": "Schelm",
+            "rang": "A",
+            "machtpunkte": 2,
+            "macht": "Geräusch/Stille",
+            "beschreibung": "Mittlere Schablone: Wer die Willenskraftprobe nicht schafft, brabbelt zehn Minuten lang Unsinn. Zauber sind nicht betroffen."
+          },
+          "Lach dich gesund": {
+            "gruppe": "Schelm",
+            "rang": "A",
+            "machtpunkte": 2,
+            "macht": "Linderung",
+            "beschreibung": "Bis zu fünf Zuhörer verlieren nach fünf Minuten Gelächter eine Stufe Erschöpfung. Pro Person einmal am Tag."
+          },
+          "Murks und Patz": {
+            "gruppe": "Schelm",
+            "rang": "F",
+            "machtpunkte": 2,
+            "macht": "Eigenschaft senken",
+            "beschreibung": "Bei misslungener Willenskraft geht 5 Runden lang jede 1 auf dem Fertigkeitswürfel schief: Das Ziel liegt am Boden."
+          },
+          "Lachkrampf": {
+            "gruppe": "Schelm",
+            "rang": "F",
+            "machtpunkte": 3,
+            "macht": "Betäuben",
+            "beschreibung": "Wie Betäuben, aber das Ziel widersteht mit Willenskraft statt Konstitution und lacht weithin hörbar."
+          },
+          "Tanz der Ermutigung": {
+            "gruppe": "Zaubertänzer",
+            "rang": "A",
+            "machtpunkte": 3,
+            "macht": "Eigenschaft erhöhen",
+            "beschreibung": "Willenskraft von bis zu sechs Zuschauern steigt um einen Würfeltyp, solange du tanzt und eine halbe Stunde danach."
+          },
+          "Tanz der Unverletzbarkeit": {
+            "gruppe": "Zaubertänzer",
+            "rang": "A",
+            "machtpunkte": 2,
+            "macht": "Schutz",
+            "beschreibung": "Schutz auf dich selbst, solange du tanzt und 5 Runden danach."
+          },
+          "Tanz des Feuers": {
+            "gruppe": "Zaubertänzer",
+            "rang": "A",
+            "machtpunkte": 2,
+            "macht": "Elementarmanipulation",
+            "beschreibung": "Entzündet bis zu drei brennbare Dinge in Reichweite, die niemand trägt."
+          },
+          "Tanz der Verwirrung": {
+            "gruppe": "Zaubertänzer",
+            "rang": "F",
+            "machtpunkte": 3,
+            "macht": "Verwirrung",
+            "beschreibung": "Bis zu sechs Zuschauer sind Abgelenkt, wenn ihnen die Willenskraftprobe misslingt. Hält, solange du tanzt."
+          },
+          "Tanz der Heilung": {
+            "gruppe": "Zaubertänzer",
+            "rang": "F",
+            "machtpunkte": 5,
+            "macht": "Heilung",
+            "beschreibung": "Zehn Minuten Tanz heilen bei bis zu drei Zuschauern je eine Wunde. Pro Person einmal am Tag."
+          },
+          "Tanz ohne Ende": {
+            "gruppe": "Zaubertänzer",
+            "rang": "V",
+            "machtpunkte": 5,
+            "macht": "Marionette",
+            "beschreibung": "Nach 20 Minuten Tanz sind alle Zuschauer eine Stunde lang gebannt, wenn ihnen die Willenskraftprobe misslingt. Gefahr weckt sie."
+          },
+          "Melodie der Kunstfertigkeit": {
+            "gruppe": "Elf",
+            "rang": "A",
+            "machtpunkte": 1,
+            "macht": "Eigenschaft erhöhen",
+            "beschreibung": "+1 für alle Verbündeten, die dich hören, auf Proben mit einer vorher gewählten Eigenschaft. Im Kampf 5 Runden, sonst zehn Minuten. Mehrere Lieder sind nicht kumulativ."
+          },
+          "Lied der Erholung": {
+            "gruppe": "Elf",
+            "rang": "A",
+            "machtpunkte": 2,
+            "macht": "Linderung",
+            "beschreibung": "Bis zu fünf Zuhörer verlieren nach zehn Minuten eine Stufe Erschöpfung. Pro Person einmal am Tag."
+          },
+          "Lied der Tierwahrnehmung": {
+            "gruppe": "Elf",
+            "rang": "A",
+            "machtpunkte": 2,
+            "macht": "Fernsicht",
+            "beschreibung": "Zehn Minuten lang nimmst du durch kleine Tiere im Umkreis von einer Meile wahr."
+          },
+          "Lied des Windgeflüsters": {
+            "gruppe": "Elf",
+            "rang": "A",
+            "machtpunkte": 2,
+            "macht": "Vision",
+            "beschreibung": "Der Wind bringt Eindrücke zu einer Frage: +2 auf die nächste Wissensprobe dazu, einmal je Frage."
+          },
+          "Friedenslied": {
+            "gruppe": "Elf",
+            "rang": "F",
+            "machtpunkte": 3,
+            "macht": "Heiligtum",
+            "beschreibung": "Große Schablone um dich: Wer angreifen will, braucht eine gelungene Willenskraftprobe. Gilt für alle Seiten und solange du spielst."
+          },
+          "Lied des Zauberschutzes": {
+            "gruppe": "Elf",
+            "rang": "F",
+            "machtpunkte": 3,
+            "macht": "Arkaner Schutz",
+            "beschreibung": "Arkaner Schutz für bis zu fünf Verbündete, solange du spielst."
+          },
+          "Kriegsmatsch": {
+            "gruppe": "Goblinzauberin",
+            "rang": "A",
+            "machtpunkte": 1,
+            "macht": "Eigenschaft erhöhen",
+            "beschreibung": "Mit Schlamm eingerieben steigt deine Stärke 5 Runden lang um einen Würfeltyp, mit Steigerung um zwei."
+          },
+          "Goblin-Hauch": {
+            "gruppe": "Goblinzauberin",
+            "rang": "A",
+            "machtpunkte": 2,
+            "macht": "Geschoss",
+            "beschreibung": "Erde und Steine: 2W6 Schaden. Mit einer Steigerung liegt das Ziel zusätzlich am Boden, statt mehr Schaden zu nehmen."
+          },
+          "Geistheilung": {
+            "gruppe": "Goblinzauberin",
+            "rang": "A",
+            "machtpunkte": 2,
+            "macht": "Heilung",
+            "beschreibung": "+2 auf die nächste natürliche Heilungsprobe des Ziels, auch bei alten Wunden."
+          },
+          "Aufmerksamer Wächter": {
+            "gruppe": "Goblinzauberin",
+            "rang": "A",
+            "machtpunkte": 1,
+            "macht": "Tier beschwören",
+            "beschreibung": "Ein Tierbild wacht acht Stunden und warnt vor Gefahr (Wahrnehmung W8)."
+          },
+          "Wildschweineruf": {
+            "gruppe": "Goblinzauberin",
+            "rang": "F",
+            "machtpunkte": 4,
+            "macht": "Tier beschwören",
+            "beschreibung": "Ein Wildschwein befolgt fünf Minuten lang einen Befehl, mit Steigerung kommen zwei."
+          },
+          "Bannzone": {
+            "gruppe": "Goblinzauberin",
+            "rang": "F",
+            "machtpunkte": 3,
+            "macht": "Heiligtum",
+            "beschreibung": "Mittlere Schablone, zehn Minuten: Geister, Untote oder niedere Dämonen (eine Art wählen) kommen nur mit Willenskraftprobe bei –2 hinein."
+          },
+          "Rüstrune": {
+            "gruppe": "Runenschöpfer",
+            "rang": "A",
+            "machtpunkte": 2,
+            "macht": "Schutz",
+            "beschreibung": "Beim ersten Treffer erhält der Träger für 5 Runden Panzerung +2."
+          },
+          "Pfeilrune": {
+            "gruppe": "Runenschöpfer",
+            "rang": "A",
+            "machtpunkte": 2,
+            "macht": "Abwehren",
+            "beschreibung": "Beim ersten Schuss auf den Träger gilt für 5 Runden –2 auf alle Fernkampfangriffe gegen ihn."
+          },
+          "Finsterrune": {
+            "gruppe": "Runenschöpfer",
+            "rang": "A",
+            "machtpunkte": 1,
+            "macht": "Dunkelsicht",
+            "beschreibung": "Der Träger ignoriert bis zu 4 Punkte Beleuchtungsabzüge."
+          },
+          "Feuerschutzrune": {
+            "gruppe": "Runenschöpfer",
+            "rang": "A",
+            "machtpunkte": 1,
+            "macht": "Schutz vor Naturgewalten",
+            "beschreibung": "Schutz vor Hitze. Der erste Feuerschaden sinkt um 4, dann erlischt die Rune."
+          },
+          "Furchtrune": {
+            "gruppe": "Runenschöpfer",
+            "rang": "F",
+            "machtpunkte": 2,
+            "macht": "Furcht",
+            "beschreibung": "Der erste Feind, der den Träger im Nahkampf angreift, legt vorher eine Furchtprobe ab."
+          },
+          "Felsenrune": {
+            "gruppe": "Runenschöpfer",
+            "rang": "F",
+            "machtpunkte": 3,
+            "macht": "Schutz",
+            "beschreibung": "+2 auf die erste Probe des Trägers, um Schaden wegzustecken."
+          },
+          "Sicheres Lager": {
+            "gruppe": "Zibilja",
+            "rang": "A",
+            "machtpunkte": 2,
+            "macht": "Heiligtum",
+            "beschreibung": "Alle im Lager erhalten +2 auf die nächste natürliche Heilungsprobe und schlafen ohne Albträume."
+          },
+          "Bienenfleiß": {
+            "gruppe": "Zibilja",
+            "rang": "A",
+            "machtpunkte": 1,
+            "macht": "Linderung",
+            "beschreibung": "Eine Person braucht 24 Stunden lang keinen Schlaf."
+          },
+          "Bienensuche": {
+            "gruppe": "Zibilja",
+            "rang": "A",
+            "machtpunkte": 2,
+            "macht": "Aufspüren",
+            "beschreibung": "Bienen suchen eine Stunde lang im Umkreis von drei Meilen nach einer Person oder Sache und führen dich hin."
+          },
+          "Warenchronik": {
+            "gruppe": "Zibilja",
+            "rang": "A",
+            "machtpunkte": 2,
+            "macht": "Vision",
+            "beschreibung": "Ein Gegenstand beantwortet drei Ja-Nein-Fragen über sich, mit Steigerung fünf."
+          },
+          "Unglücksgefäß": {
+            "gruppe": "Zibilja",
+            "rang": "A",
+            "machtpunkte": 2,
+            "macht": "Gedankenverbindung",
+            "beschreibung": "Eine Woche lang spürst du sofort, wenn einer von bis zu sechs Gefährten verwundet wird, und in welcher Richtung er ist."
+          },
+          "Traumseherin": {
+            "gruppe": "Zibilja",
+            "rang": "F",
+            "machtpunkte": 3,
+            "macht": "Gedankenlesen",
+            "beschreibung": "Du betrittst den Traum eines Schlafenden, erfährst die Antwort auf eine Frage und darfst ihm eine Botschaft hinterlassen."
+          },
+          "Trank des ungehinderten Weges": {
+            "gruppe": "Geode",
+            "rang": "A",
+            "machtpunkte": 3,
+            "macht": "Schutz vor Naturgewalten",
+            "beschreibung": "Ritual. Einen Tag lang, mit Steigerung zwei, ignorierst du schwieriges Gelände aus Fels, Eis, Schnee, Sumpf und Treibsand."
+          },
+          "Gestalt aus Rauch": {
+            "gruppe": "Geode",
+            "rang": "A",
+            "machtpunkte": "wie das Tier, +2",
+            "macht": "Tier beschwören",
+            "beschreibung": "Fünf Minuten Vorbereitung. Das Tier aus Rauch bleibt eine Stunde, nichtmagische Waffen richten nur halben Schaden an."
+          }
+        }
+      }
     },
-    "Hexenflüche": {
-      "name": "Hexenflüche",
+    "Flugsalbe": {
+      "name": "Flugsalbe",
       "kategorie": "Hexe",
       "rang": "A",
       "voraussetzungen": [
-        "AH (Hexe)",
-        "Zaubern (VER) W8"
+        "AH (Hexe)"
       ],
-      "beschreibung": "Die Hexe spricht lang anhaltende Flüche aus. Ein Hexenfluch kostet keine Machtpunkte, der Zauberwurf ist aber um −2 erschwert. Für einen Bennie kann sie die Wirkungsdauer von Eigenschaft schwächen oder Fesseln beliebig lange aufrechterhalten; dafür muss sie zu Beginn jeder Sitzung je aufrechterhaltenem Fluch einen Bennie ausgeben. (Auch die Darna – Waldmenschen-Fluchmagier – nutzen dieselben Flüche.)",
+      "beschreibung": "Einmal pro Tag bestreichst du Besen, Stab oder ein anderes Fluggerät eine Minute lang mit Flugsalbe. Danach trägt es dich eine Stunde lang mit Bewegungsweite 12 durch die Luft, ohne Machtpunkte. Gesteuert wird mit Fliegen, eine Probe ist nur bei Gefahr oder schlechtem Wetter nötig. Die Salbe taugt für die Reise: Im Kampf kannst du damit nur noch landen. Wer dort fliegen will, nutzt die Macht Fliegen.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -6376,7 +6465,7 @@
         "Fokus des Stabes",
         "Magie & Sphärenkunde W10"
       ],
-      "beschreibung": "Der Magier verwandelt seinen Stab in ein Flammenschwert (VE+W8, Angriff über den Kämpfen-Wert des Magiers). Verwandlung über Zaubern: 1 Aktion, 2 Machtpunkte, hält 5 Runden, danach 1 MP pro weiterer Runde. Das Schwert kann geführt oder schwebend genutzt werden (eigene Bewegungsaktion mit Standardgeschwindigkeit des Magiers).",
+      "beschreibung": "Mit einer Aktion, 2 Machtpunkten und einer Zaubernprobe verwandelt der Magier seinen Stab für 5 Runden in ein Flammenschwert: magische Waffe, Schaden Stä+W8, Feuer. Er führt es selbst oder lässt es schweben; dann bewegt es sich mit seiner Bewegungsweite und greift mit seinem Kämpfen-Wert an, statt dass er selbst angreift.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -6386,13 +6475,26 @@
     "Zauberspeicher": {
       "name": "Zauberspeicher",
       "kategorie": "Magier",
+      "rang": "F",
+      "voraussetzungen": [
+        "AH (Magier, Kristallomant, Scharlatan)",
+        "Arkane Fertigkeit W8"
+      ],
+      "beschreibung": "Dein Traditionsartefakt (Zauberstab, Kristall- oder Zauberkugel) fasst Zauber im Wert von 5 Machtpunkten. Du wirkst sie vorher ganz normal, mit Probe und allen gewünschten Modifikatoren, und zahlst die Machtpunkte dabei; Ergebnis und Modifikatoren sind damit festgelegt. Solange du das Artefakt berührst, löst du einen gespeicherten Zauber als begrenzte freie Aktion aus, ohne Probe, Worte oder Gesten. Ziel und Ort bestimmst du beim Auslösen, danach ist der Platz wieder frei.",
+      "neue_maechte": 0,
+      "machtpunkte": 0,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "auswirkung": ""
+    },
+    "Verbesserter Zauberspeicher": {
+      "name": "Verbesserter Zauberspeicher",
+      "kategorie": "Magier",
       "rang": "V",
       "voraussetzungen": [
-        "AH (Magier)",
-        "Zaubern (VER) W8",
-        "VER W10"
+        "Zauberspeicher"
       ],
-      "beschreibung": "Der Magier speichert bis zu fünf Machtpunkte in seinem Zauberstab. Sie sind an eine bei der Talentwahl bestimmte Macht gebunden und nur verfügbar, solange er den Stab berührt; er kann sie mit seinen eigenen kombinieren. Sie regenerieren gemeinsam mit den Machtpunkten des Magiers.",
+      "beschreibung": "Dein Zauberspeicher fasst Zauber im Wert von 10 statt 5 Machtpunkten.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -6435,12 +6537,15 @@
       "voraussetzungen": [
         "WIL W6"
       ],
-      "beschreibung": "Arkane Fertigkeit: Zaubern (WIL). Als Säugling von Kobolden entführt und aufgezogen, wirkt der Schelm allerlei magische Späße – Illusionen, Koboldrufe, harmlose Streiche. Seine intuitive Koboldmagie dient der Erheiterung, nie der ernsten Schädigung, taugt aber für Tricks und geistige Duelle.",
-      "neue_maechte": 2,
-      "machtpunkte": 10,
+      "beschreibung": "Arkane Fertigkeit: Zaubern (WIL). Als Säugling von Kobolden entführt und aufgezogen, wirkt der Schelm allerlei magische Späße – Illusionen, Koboldrufe, harmlose Streiche. Seine intuitive Koboldmagie dient der Erheiterung, nie der ernsten Schädigung, taugt aber für Tricks und geistige Duelle. Eine Magische Handlung ist kostenlos dabei.",
+      "neue_maechte": 3,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
-      "auswirkung": ""
+      "auswirkung": "",
+      "auto_talente": [
+        "Magische Handlung"
+      ]
     },
     "Prophezeien": {
       "name": "Prophezeien",
@@ -6450,7 +6555,7 @@
         "VER W6",
         "WIL W8"
       ],
-      "beschreibung": "Sterndeuter, Zahori und thorwalsche Godi erhaschen einen Blick in die Zukunft. Funktioniert exakt wie die Macht Weissagung. Prophezeien ist auch ohne Arkanen Hintergrund erlernbar und benötigt keine Machtpunkte.",
+      "beschreibung": "Sterndeuter, Zahori und thorwalsche Godi erhaschen einen Blick in die Zukunft. Einmal pro Tag wirkst du die Macht Vision mit einer Probe auf Willenskraft, ohne Machtpunkte und auch ohne Arkanen Hintergrund.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -6481,7 +6586,7 @@
       "voraussetzungen": [
         "Gjalsker Tierkrieger"
       ],
-      "beschreibung": "Verwandle dich in die Hauptform deines Patron-Tiers (z.B. Bär, Wolf, Wildkatze, Falke, Eule). Die Verwandlung kostet 1 Machtpunkt und hält aufrechterhalten (1 weiterer Machtpunkt pro 10 Minuten). In Tiergestalt nutzt du die körperlichen Werte des Tieres (Eigenschaften, Talente, Kampfwerte), behältst aber dein menschliches Bewusstsein. Du kannst nicht in ein kulturschaffendes Wesen (z.B. andere Charaktere mit Bewusstsein) verwandelt werden.",
+      "beschreibung": "Einmal pro Tag verwandelst du dich für eine Stunde in die Hauptform deines Patron-Tiers (z. B. Bär, Wolf, Wildkatze, Falke, Eule), ohne Machtpunkte. Du nutzt die körperlichen Werte des Tieres (Eigenschaften, Talente, Kampfwerte), behältst aber dein menschliches Bewusstsein. Zurückverwandeln kannst du dich jederzeit.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -6493,9 +6598,10 @@
       "kategorie": "Gjalsker Tierkrieger",
       "rang": "H",
       "voraussetzungen": [
-        "Gjalsker Tierkrieger"
+        "Gjalsker Tierkrieger",
+        "Tierverwandlung (Gjalsker)"
       ],
-      "beschreibung": "Wähle ein mächtigeres Patron-Tier (Säbelzahntiger, Mammut, Nashorn, Gepard). Erfordert Tierverwandlung (Gjalsker). Die Verwandlung kostet 2 Machtpunkte pro 10 Minuten, da die mächtigere Tiergestalt mehr Energie bindet.",
+      "beschreibung": "Wähle ein mächtigeres Patron-Tier (Säbelzahntiger, Mammut, Nashorn, Gepard). Bei jeder Tierverwandlung entscheidest du, welche Gestalt du annimmst; Häufigkeit und Dauer bleiben gleich.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -6505,16 +6611,18 @@
     "Ausdauernde Tiergestalt": {
       "name": "Ausdauernde Tiergestalt",
       "kategorie": "Gjalsker Tierkrieger",
-      "rang": "A",
+      "rang": "V",
       "voraussetzungen": [
-        "Gjalsker Tierkrieger"
+        "Gjalsker Tierkrieger",
+        "Tierverwandlung (Gjalsker)"
       ],
-      "beschreibung": "Verlängert die Wirkungsdauer deiner Tierverwandlung um eine Stufe (Stufe 1: 1 Stunde, Stufe 2: 1 Tag, Stufe 3: 1 Woche) bzw. aktiviert eine zweite Verbesserung der Tierkräfte für die doppelte Wirkungsdauer. Kann mehrfach gewählt werden, jede Stufe zählt als separates Talent.",
+      "beschreibung": "Deine Tierverwandlung hält länger: bei der ersten Wahl 6 Stunden, bei der zweiten einen Tag, bei der dritten eine Woche.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
       "aktiv": true,
-      "auswirkung": ""
+      "auswirkung": "",
+      "mehrfach": true
     },
     "AH (Geode)": {
       "name": "AH (Geode)",
@@ -6524,293 +6632,15 @@
         "WIL W6",
         "Volk: Zwerg"
       ],
-      "beschreibung": "Arkane Fertigkeit: Zaubern (WIL). Zwergische Geode der Erz- und Kristallmagie; bindet ihre Kraft an den Lebensring (Traditionsartefakt) und wirkt Geodenrituale.",
+      "beschreibung": "Arkane Fertigkeit: Zaubern (WIL). Zwergische Geode der Erz- und Kristallmagie. Bindet seine Kraft an den Lebensring, sein Traditionsartefakt (kostenlos in der Ausrüstung), und wirkt Geodenrituale. Die Ringzauber sind Ausprägungen seiner Mächte. Metall: trägt kein verhüttetes Metall außer dem Ring.",
       "neue_maechte": 5,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
         "Behindernde_Rüstung_schwer",
         "Materialkomponenten"
       ],
-      "auswirkung": "",
-      "auto_talente": [
-        "Bindung des Rings"
-      ]
-    },
-    "Bindung des Rings": {
-      "name": "Bindung des Rings",
-      "kategorie": "Lebensring",
-      "rang": "A",
-      "voraussetzungen": [
-        "AH (Geode)"
-      ],
-      "beschreibung": "Der Geode bindet seinen Lebensring (goldener Halsreif: Schlange, die sich in den Schwanz beißt) bei seiner Weihe; durch AH (Geode) automatisch und kostenlos. Der Ring ist unzerbrechlich (nur durch Feuer heißer als Drachenodem oder Bannen mit Steigerung zerstörbar) und nach der Bindung nicht mehr ablegbar; geweihtes Gold stört die Magie nicht.\n\nRingzauber sind Talente der Kategorie Lebensring zu je 1 Aufstieg; ihr Rang richtet sich nach den DSA-AP (10 = Anfänger, 12 = Fortgeschritten, 15 = Veteran, 20 = Heroisch, 25 = Legendär).\n\nAktivierung: 1 Aktion, MP zahlen, keine Zaubernprobe – gilt als Erfolg. Keine Steigerung, keine Modifikatoren, keine Zusätzliche Anstrengung, kein Rückschlag. Nur ein Ringzauber gleichzeitig aktiv; Beenden als freie Aktion. Bannen wirkt normal (der Geode verteidigt mit Zaubern).\n\nGehemmte Magie: Wo Erz- oder Humusmagie Abzüge erleidet, wirken Erz-/Humus-Ringzauber nicht automatisch, sondern erfordern eine Zaubernprobe mit dem Abzug. Was der Stein nicht durchlässt, lässt auch der Ring nicht durch.\n\nBann des Eisens: gilt regeltechnisch nicht (nicht Teil von AH (Geode)); inhaltlich trägt ein Geode kein verhüttetes Metall.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "kostenlos": true,
-      "auswirkung": ""
-    },
-    "Heilkräfte der Natur": {
-      "name": "Heilkräfte der Natur",
-      "kategorie": "Lebensring",
-      "rang": "A",
-      "voraussetzungen": [
-        "Bindung des Rings"
-      ],
-      "beschreibung": "Ringzauber · SW-Macht: Heilung · 3 MP. 30 Minuten unter Laub oder auf Humus: heilt 1 Wunde, auch wenn sie älter als eine Stunde ist. Nicht bei Außer Gefecht. Einmal pro Patient und Tag.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Machtvolle Heilkräfte": {
-      "name": "Machtvolle Heilkräfte",
-      "kategorie": "Lebensring",
-      "rang": "V",
-      "voraussetzungen": [
-        "Bindung des Rings",
-        "Heilkräfte der Natur"
-      ],
-      "beschreibung": "Ringzauber · SW-Macht: Heilung (Neutralisieren) · 4 MP. 30 Minuten: heilt eine nichtmagische Krankheit oder ein Gift.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Beherrscher der Flammen": {
-      "name": "Beherrscher der Flammen",
-      "kategorie": "Lebensring",
-      "rang": "A",
-      "voraussetzungen": [
-        "Bindung des Rings"
-      ],
-      "beschreibung": "Ringzauber · SW-Macht: Elementarmanipulation (Feuer) · 1 MP. 5 Runden: alle natürlichen Flammen bis Lagerfeuergröße im Umkreis von 4\" anfachen, dämpfen oder löschen; beendet Brennend im Bereich.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Seelenfeuer": {
-      "name": "Seelenfeuer",
-      "kategorie": "Lebensring",
-      "rang": "H",
-      "voraussetzungen": [
-        "Bindung des Rings",
-        "Beherrscher der Flammen"
-      ],
-      "beschreibung": "Ringzauber · SW-Macht: Schadensfeld · 4 MP. Stationäre Zone, 4\" Umkreis, 5 Runden; betrifft nur Lebewesen. Betreten: Willenskraftprobe. Wer die Zone betritt oder seine Runde darin beendet, würfelt Geschicklichkeit, sonst 2W4 Schaden ohne Panzerung. Der Geode ist immun.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Wasserbann": {
-      "name": "Wasserbann",
-      "kategorie": "Lebensring",
-      "rang": "A",
-      "voraussetzungen": [
-        "Bindung des Rings"
-      ],
-      "beschreibung": "Ringzauber · SW-Macht: Schutz vor Naturgewalten (Wasser) · 2 MP. 1 Stunde Luftblase: kein Wasser dringt ein, Atemluft für 1 Stunde. Der Geschützte sinkt, Schwimmen ist nicht möglich.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Machtvoller Wasserbann": {
-      "name": "Machtvoller Wasserbann",
-      "kategorie": "Lebensring",
-      "rang": "V",
-      "voraussetzungen": [
-        "Bindung des Rings",
-        "Wasserbann"
-      ],
-      "beschreibung": "Ringzauber · SW-Macht: Schutz vor Naturgewalten (+ Zusätzliche Empfänger) · 2 je 30 Minuten MP. Kugel (mittlere Schablone), die sich mit dem Geoden bewegt und mehrere Personen schützt.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Macht über Regen": {
-      "name": "Macht über Regen",
-      "kategorie": "Lebensring",
-      "rang": "F",
-      "voraussetzungen": [
-        "Bindung des Rings",
-        "Wasserbann"
-      ],
-      "beschreibung": "Ringzauber · SW-Macht: Elementarmanipulation (Wetter) · 3 MP. Vorhandene Wolken im Umkreis von 1 Meile regnen ab. Erzeugt keine neuen Wolken.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Wirbelnder Luftschild": {
-      "name": "Wirbelnder Luftschild",
-      "kategorie": "Lebensring",
-      "rang": "A",
-      "voraussetzungen": [
-        "Bindung des Rings"
-      ],
-      "beschreibung": "Ringzauber · SW-Macht: Abwehren (nur Fernkampf) · 2 MP. 5 Runden: Fernkampfangriffe gegen den Geoden −4, sein eigener Fernkampf ebenfalls −4.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Machtvoller Luftschild": {
-      "name": "Machtvoller Luftschild",
-      "kategorie": "Lebensring",
-      "rang": "V",
-      "voraussetzungen": [
-        "Bindung des Rings",
-        "Wirbelnder Luftschild"
-      ],
-      "beschreibung": "Ringzauber · SW-Macht: Abwehren (Zone) · 4 MP. Stationäre Zone, 4\" Umkreis, 5 Runden: jeder Fernkampfangriff hinein, heraus oder hindurch −4.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Launen des Windes": {
-      "name": "Launen des Windes",
-      "kategorie": "Lebensring",
-      "rang": "F",
-      "voraussetzungen": [
-        "Bindung des Rings",
-        "Wirbelnder Luftschild"
-      ],
-      "beschreibung": "Ringzauber · SW-Macht: Fliegen (Feder) · 1 pro Minute MP. Schwerelos mit bis zu 12 Stein Gepäck; Richtungswechsel nur durch Abstoßen, Bewegungsweite normal. Endet der Zauber in der Luft: Sturz.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Magnetismus": {
-      "name": "Magnetismus",
-      "kategorie": "Lebensring",
-      "rang": "V",
-      "voraussetzungen": [
-        "Bindung des Rings"
-      ],
-      "beschreibung": "Ringzauber · SW-Macht: Telekinese (Metall) · 4 MP. Stationäre Zone, 4\" Umkreis, 5 Runden. Wer eine Metallwaffe halten will, muss eine Stärkeprobe schaffen, sonst fällt sie; gehalten −2 auf Kämpfen und Parade. Geschosse mit Metall fallen zu Boden. Metallrüstung: −1 Geschicklichkeit, −2 Bewegungsweite.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Eiskristalle": {
-      "name": "Eiskristalle",
-      "kategorie": "Lebensring",
-      "rang": "A",
-      "voraussetzungen": [
-        "Bindung des Rings"
-      ],
-      "beschreibung": "Ringzauber · SW-Macht: Geschoss (Eis) · 2 MP. Trifft automatisch, 2W6 Schaden. Nicht in Wüste oder Dschungel. Eis ist für Diener Sumus verpönt.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Frostwelle": {
-      "name": "Frostwelle",
-      "kategorie": "Lebensring",
-      "rang": "V",
-      "voraussetzungen": [
-        "Bindung des Rings",
-        "Eiskristalle"
-      ],
-      "beschreibung": "Ringzauber · SW-Macht: Flächenschlag (Eis) · 4 MP. Alle Lebewesen (auch Verbündete) im Umkreis von 8\": 2W4 Schaden, Konstitutionsprobe oder Betäubt. Verpönt.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Schutzzone vor Bösem": {
-      "name": "Schutzzone vor Bösem",
-      "kategorie": "Lebensring",
-      "rang": "F",
-      "voraussetzungen": [
-        "Bindung des Rings"
-      ],
-      "beschreibung": "Ringzauber · SW-Macht: Heiligtum (Bannzone) · 1 pro Runde MP. Stationär, bis 2\" Umkreis. Geister, hirnlose Untote und niedere Dämonen können nicht eindringen. Wer vom Rand aus angreift, kann zurück angegriffen werden.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Weg durch Sumus Leib": {
-      "name": "Weg durch Sumus Leib",
-      "kategorie": "Lebensring",
-      "rang": "H",
-      "voraussetzungen": [
-        "Bindung des Rings"
-      ],
-      "beschreibung": "Ringzauber · SW-Macht: Teleportation (durch Erz/Humus) · 5 MP. Durch Erde oder Fels bis zu 10 Meilen an eine verbundene Stelle. Kein Metall außer dem Ring, höchstens 5 Stein Gepäck.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Pforte durch Sumus Leib": {
-      "name": "Pforte durch Sumus Leib",
-      "kategorie": "Lebensring",
-      "rang": "L",
-      "voraussetzungen": [
-        "Bindung des Rings",
-        "Weg durch Sumus Leib"
-      ],
-      "beschreibung": "Ringzauber · SW-Macht: Teleportation (+ Zusätzliche Empfänger) · 5 + 2 pro Person MP. Wie Weg durch Sumus Leib, für bis zu 6 Personen in Körperkontakt.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Machtvolle Ringzauber": {
-      "name": "Machtvolle Ringzauber",
-      "kategorie": "Lebensring",
-      "rang": "A",
-      "voraussetzungen": [
-        "Bindung des Rings"
-      ],
-      "beschreibung": "Ringzauber. Alle Ringzauber gelten als mit Steigerung gewirkt (wo die Macht eine Steigerungswirkung hat).",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Geodenrituale": {
-      "name": "Geodenrituale",
-      "kategorie": "Geode",
-      "rang": "A",
-      "voraussetzungen": [
-        "AH (Geode)"
-      ],
-      "beschreibung": "Geodenrituale werden mit Zaubern geprobt.\n\nTrank des ungehinderten Weges (nur Diener Sumus): 2 Stunden Ritual, 3 MP. Ignoriert schwieriges Gelände aus Fels, Eis, Schnee, Sumpf und Treibsand; kein Schaden durch den Untergrund; nicht über Wasser. Wirkungsdauer 1 Tag, mit Steigerung 2 Tage.\n\nGestalt aus Rauch: nur Herren der Erde.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
       "auswirkung": ""
     },
     "AH (Kristallomant)": {
@@ -6822,7 +6652,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Zaubern (VER). Kristallomantin der Hellsicht; wirkt und deutet durch ihre Kristallkugel (Traditionsartefakt), eng mit den Echsenvölkern verbunden.",
       "neue_maechte": 5,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -6838,9 +6668,9 @@
       "voraussetzungen": [
         "WIL W6"
       ],
-      "beschreibung": "Arkane Fertigkeit: Zaubern (WIL). Tulamidische Zibilja-Ritualmagierin; bewahrt ihr Wissen in der Sippenchronik (Traditionsartefakt).",
+      "beschreibung": "Arkane Fertigkeit: Zaubern (WIL). Norbardische Zibilja-Ritualmagierin; bewahrt ihr Wissen in der Sippenchronik (Traditionsartefakt).",
       "neue_maechte": 5,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -6858,7 +6688,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Darbietung (Willenskraft). Zaubertänzer der Tulamiden und Novadi; wirkt Magie durch Tanz und seine geweihte Zauberkleidung (Traditionsartefakt).",
       "neue_maechte": 4,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -6873,11 +6703,11 @@
       "rang": "A",
       "voraussetzungen": [
         "WIL W6",
-        "Elf oder Halbelf"
+        "Volk: Elf oder Halbelf"
       ],
       "beschreibung": "Arkane Fertigkeit: Zaubern (WIL). Elfische Magie (Fey) — alle Elfen Aventuriens können zaubern.",
-      "neue_maechte": 2,
-      "machtpunkte": 10,
+      "neue_maechte": 4,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -6894,7 +6724,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r des Praios (Götterfürst) — Aspekte Sonne, Ordnung, Recht, Magiebann. Trägt die Sonnenscheibe als heiliges Symbol und ist an den Moralkodex der Praioskirche gebunden. Diese Tradition aktiviert automatisch die Sonderfertigkeiten Arkane Resistenz und Wille des Götterfürsten (Praios).",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -6915,7 +6745,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r der Rondra (Löwin) — Aspekte Kampf, Ehre, Sturm, Blitz und Donner. Trägt Schwert und Löwensymbol; gebunden an den Moralkodex der Rondrakirche (Ritterlichkeit, keine Armbrüste, ehrenhafter Zweikampf). Diese Tradition aktiviert automatisch die Sonderfertigkeiten Mutig und Heldenhafter Widerstand.",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -6936,7 +6766,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r des Efferd (Herr der Gezeiten) — Aspekte Meer, Wasser, Wetter, Sturm und Schifffahrt. Heiliges Tier Delphin; gebunden an den Moralkodex der Efferdkirche. Diese Tradition aktiviert automatisch die Sonderfertigkeiten Meister des Meeres (Efferd) und Kraft der Leidenschaft (Efferd).",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -6971,7 +6801,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r der Travia (Gütige Mutter) — Aspekte Heim, Herdfeuer, Familie, Gastfreundschaft und Treue. Heiliges Tier Wildgans; gebunden an den Moralkodex der Traviakirche. Diese Tradition aktiviert automatisch die Sonderfertigkeiten Heimstatt (Travia) und Speisesegen (Travia).",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -7006,7 +6836,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r des Boron (der Schweigsame) — Aspekte Tod, Schlaf, Ruhe, Schweigen, Vergessen, Dunkelheit. Heiliges Tier Rabe; Totenfeind und Untotenschreck, gebunden an den Moralkodex der Boronkirche (Schutz der Totenruhe, Vernichtung von Untoten und Nekromantie). Diese Tradition aktiviert automatisch die Sonderfertigkeiten Untotenschreck (Boron) und Nachtsicht.",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -7041,7 +6871,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r der Hesinde (Allwissende) — Aspekte Wissen, Magie, Gelehrsamkeit, Sprache, Sterne und Wandel. Heiliges Tier Schlange (Ouroboros); gebunden an den Moralkodex der Hesindekirche. Diese Tradition aktiviert automatisch die Sonderfertigkeiten Scharfe Sinne (Hesinde) und Klarer Verstand (Hesinde).",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -7076,7 +6906,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r des Firun (Weißer Jäger) — Aspekte Eis, Winter, waidmännische Jagd, wilde Natur und Selbstüberwindung. Heiliges Tier Eisbär; gebunden an den Moralkodex der Firunkirche. Diese Tradition aktiviert automatisch die Sonderfertigkeiten Wildniskunde (Firun) und Starker Wille.",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -7111,7 +6941,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r der Tsa (junge Göttin) — Aspekte Geburt, Erneuerung, Wiedergeburt, Leben, Freiheit und Lebensfreude. Heiliges Tier (vielfarbige) Eidechse; gebunden an den Moralkodex der Tsakirche. Diese Tradition aktiviert automatisch die Sonderfertigkeiten Schnelle Heilung und Flexible Wunder (Tsa).",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -7132,7 +6962,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r des Phex (der Listenreiche) — Aspekte Diebstahl, Glück, Handel, List, Nacht und Schatten. Heiliges Tier Fuchs; gebunden an den Moralkodex der Phexkirche. Diese Tradition aktiviert automatisch die Sonderfertigkeiten Glück und Feilschen mit Phex.",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -7153,7 +6983,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r der Peraine (die Gütige) — Aspekte Heilkunst, Ackerbau, Fruchtbarkeit, Pflanzen und Hilfsbereitschaft. Heiliges Tier Storch; gebunden an den Moralkodex der Perainekirche. Diese Tradition aktiviert automatisch die Sonderfertigkeiten Widerstandsfähigkeit gegen Krankheiten (Peraine) und Heiler.",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -7188,7 +7018,29 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r des Ingerimm (Himmlischer Schmied; von den Zwergen Angrosch genannt) — Aspekte Feuer, Handwerk, Schmiedekunst, Beständigkeit, Härte und Kraft. Symbol Hammer und Amboss; gebunden an den Moralkodex der Ingerimmkirche. Diese Tradition aktiviert automatisch die Sonderfertigkeiten Feuerschutz (Ingerimm) und Meister des Handwerks (Ingerimm).",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
+      "ausgewaehlt": false,
+      "aktiv": true,
+      "auto_handicaps": [
+        "Schwur_schwer"
+      ],
+      "auto_talente": [
+        "Feuerschutz (Ingerimm)",
+        "Meister des Handwerks (Ingerimm)"
+      ],
+      "auswirkung": ""
+    },
+    "AH (Wunder: Angrosch)": {
+      "name": "AH (Wunder: Angrosch)",
+      "kategorie": "Hintergrund",
+      "rang": "A",
+      "voraussetzungen": [
+        "WIL W6",
+        "Volk: Zwerg"
+      ],
+      "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r des Angrosch (Großer Vater der Zwerge, von den Menschen Ingerimm genannt) — Aspekte Erz, Feuer, Schmiedekunst, Gemeinschaft, Kraft, Tradition und Standhaftigkeit. Symbol Feuer und Flammen; gebunden an den Moralkodex der Angroschkirche: Feuer wahren, Zwerge zusammenhalten, vor Drachen schützen. Diese Tradition aktiviert automatisch die Sonderfertigkeiten Feuerschutz (Ingerimm) und Meister des Handwerks (Ingerimm).",
+      "neue_maechte": 3,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -7205,9 +7057,9 @@
       "kategorie": "Geweihter",
       "rang": "A",
       "voraussetzungen": [
-        "AH (Wunder: Ingerimm)"
+        "AH (Wunder: Ingerimm, Angrosch)"
       ],
-      "beschreibung": "Traditions-Sonderfertigkeit der Ingerimmkirche: +2 auf Proben, um Feuer und Hitze zu widerstehen; Schaden durch Feuer ist um 2 reduziert.",
+      "beschreibung": "Traditions-Sonderfertigkeit der Ingerimm- und der Angroschkirche: +2 auf Proben, um Feuer und Hitze zu widerstehen; Schaden durch Feuer ist um 2 reduziert.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -7223,7 +7075,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r der Rahja (Schöne Göttin) — Aspekte Liebe, Freude, Ekstase, Schönheit, Wein und Harmonie. Heiliges Tier (weiße) Stute; gebunden an den Moralkodex der Rahjakirche. Diese Tradition aktiviert automatisch die Sonderfertigkeiten Durchhaltevermögen (Rahja) und Geschenk der Freude (Rahja).",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -7258,14 +7110,15 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r des Aves (Herr des Horizontes) — Aspekte Reise, Wanderschaft, Abenteuer, Entdeckung und Schicksal. Heiliges Tier Paradiesvogel; gebunden an den Moralkodex der Aveskirche. Diese Tradition aktiviert automatisch die Sonderfertigkeit Wegfindung (Aves). Eingeschränkte Segnungen: Folgende Segnungen kann der Avesgeweihte nicht anwenden: Eidsegen, Grabsegen, Weisheitssegen.",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
         "Schwur_schwer"
       ],
       "auto_talente": [
-        "Wegfindung (Aves)"
+        "Wegfindung (Aves)",
+        "Flink"
       ],
       "auswirkung": ""
     },
@@ -7292,14 +7145,15 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r der Ifirn (Schwanengleiche, Tochter Firuns) — Aspekte gütige Natur, Frühling, Bogenschießen und Hilfsbereitschaft. Heiliges Tier Schwan; gebunden an den Moralkodex der Ifirnkirche. Diese Tradition aktiviert automatisch die Sonderfertigkeit Innere Wärme (Ifirn). Eingeschränkte Segnungen: Folgende Segnungen kann die Ifirngeweihte nicht anwenden: Glückssegen, Tranksegen, Weisheitssegen.",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
         "Schwur_schwer"
       ],
       "auto_talente": [
-        "Innere Wärme (Ifirn)"
+        "Innere Wärme (Ifirn)",
+        "Tierempathie"
       ],
       "auswirkung": ""
     },
@@ -7326,7 +7180,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r des Kor (Herr der Schlachten) — Aspekte Kampf, Kampfrausch, Sieg, Blut, Beute und Sold. Symbol Schwert und Mantikor; gebunden an den Moralkodex der Korkirche. Diese Tradition aktiviert automatisch die Sonderfertigkeit Schmerzresistenz. Eingeschränkte Segnungen: Folgende Segnungen kann der Korgeweihte nicht anwenden: Geburtssegen, Harmoniesegen, Kleiner Heilsegen.",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -7346,7 +7200,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r des Nandus (Halbgott des Wissens) — Aspekte Bildung, Erkenntnis, Strategie, Schrift und Orakel. Symbol Buch; gebunden an den Moralkodex der Nanduskirche. Diese Tradition aktiviert automatisch die Sonderfertigkeit Gelehrter. Eingeschränkte Segnungen: Folgende Segnungen kann der Nandusgeweihte nicht anwenden: Feuersegen, Kleiner Schutzsegen, Stärkungssegen.",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -7366,7 +7220,7 @@
       ],
       "beschreibung": "Arkane Fertigkeit: Glaube (Willenskraft). Geweihte/r des Swafnir (Gottwal; Sohn Efferds und Rondras) — Aspekte Seefahrt, Kraft, Mut, Treue und Thorwaler. Heiliges Tier Wal; gebunden an den Moralkodex der Swafnirkirche. Diese Tradition aktiviert automatisch die Sonderfertigkeit Anführer. Eingeschränkte Segnungen: Folgende Segnungen kann der Swafnirgeweihte nicht anwenden: Feuersegen, Geburtssegen, Speisesegen.",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -7466,9 +7320,9 @@
       "kategorie": "Geweihter",
       "rang": "A",
       "voraussetzungen": [
-        "AH (Wunder: Ingerimm)"
+        "AH (Wunder: Ingerimm, Angrosch)"
       ],
-      "beschreibung": "Traditions-Sonderfertigkeit der Ingerimmkirche: +2 auf handwerkliche Proben (Holz-, Metall-, Stein- und Stoffbearbeitung, Schmieden und ähnliches Handwerk).",
+      "beschreibung": "Traditions-Sonderfertigkeit der Ingerimm- und der Angroschkirche: +2 auf handwerkliche Proben (Holz-, Metall-, Stein- und Stoffbearbeitung, Schmieden und ähnliches Handwerk).",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -7482,7 +7336,7 @@
       "voraussetzungen": [
         "AH (Wunder: Rahja)"
       ],
-      "beschreibung": "Traditions-Sonderfertigkeit der Rahjakirche: Einmal pro Tag kann die Geweihte einem anderen durch ein Geschenk oder einen Kuss eine Stufe Erschüttert oder Abgelenkt nehmen (nicht im Kampf einsetzbar).",
+      "beschreibung": "Traditions-Sonderfertigkeit der Rahjakirche: Einmal pro Tag kann die Geweihte einem anderen durch ein Geschenk oder einen Kuss eine Stufe Angeschlagen oder Abgelenkt nehmen (nicht im Kampf einsetzbar).",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -7497,16 +7351,19 @@
         "WIL W6",
         "Volk: Goblin"
       ],
-      "beschreibung": "Arkane Fertigkeit: Zaubern (WIL). Goblinzauberin, deren Goblinrituale an Schamanenriten erinnern; bindet ihre Kraft an Goblinkeule, Schweinetrommel und Hauerkette (Traditionsartefakte).",
+      "beschreibung": "Arkane Fertigkeit: Zaubern (WIL). Goblinzauberin, deren Goblinrituale an Schamanenriten erinnern; bindet ihre Kraft an Goblinkeule, Schweinetrommel und Hauerkette (Traditionsartefakte). Eine Magische Handlung ist kostenlos dabei.",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
         "Behindernde_Rüstung_leicht",
         "Materialkomponenten"
       ],
-      "auswirkung": ""
+      "auswirkung": "",
+      "auto_talente": [
+        "Magische Handlung"
+      ]
     },
     "AH (Runenschöpfer)": {
       "name": "AH (Runenschöpfer)",
@@ -7515,15 +7372,18 @@
       "voraussetzungen": [
         "VER W6"
       ],
-      "beschreibung": "Arkane Fertigkeit: Zaubern (VER). Seltene Tradition der Runenmagie; der Runenschöpfer bringt Zauberrunen an, die eine gespeicherte Macht entfalten, sobald ihre Auslösebedingung eintritt.",
+      "beschreibung": "Arkane Fertigkeit: Zaubern (VER). Seltene Tradition der Runenmagie; der Runenschöpfer bringt Zauberrunen an, die eine gespeicherte Macht entfalten, sobald ihre Auslösebedingung eintritt. Eine Magische Handlung ist kostenlos dabei.",
       "neue_maechte": 3,
-      "machtpunkte": 10,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
         "Materialkomponenten"
       ],
-      "auswirkung": ""
+      "auswirkung": "",
+      "auto_talente": [
+        "Magische Handlung"
+      ]
     },
     "AH (Scharlatan)": {
       "name": "AH (Scharlatan)",
@@ -7533,8 +7393,8 @@
         "WIL W6"
       ],
       "beschreibung": "Arkane Fertigkeit: Zaubern (WIL). Fahrender Scharlatan-Magier (Gaukelei, Verblüffung, Illusionen); bindet seine Streiche an Zauberstecken und scharlatanische Zauberkugel (Traditionsartefakte). Anders als der koboldgeborene Schelm ist seine Trickmagie erlernt und durchaus auch zum Schaden einsetzbar.",
-      "neue_maechte": 2,
-      "machtpunkte": 10,
+      "neue_maechte": 3,
+      "machtpunkte": 15,
       "ausgewaehlt": false,
       "aktiv": true,
       "auto_handicaps": [
@@ -8975,6 +8835,10 @@
         {
           "name": "Schonfrist",
           "beschreibung": "Um das Ziel der Liturgie anzugreifen, ist eine Probe auf Willenskraft (Bedrohungen standhalten) des Gegners notwendig, bei der er mehr haben muss, als der Geweihte mit dieser Liturgie erzielt hat."
+        },
+        {
+          "name": "Wirbelnder Luftschild",
+          "beschreibung": "Wirbelnde Luft lenkt Geschosse ab. Wirkt nur gegen Fernkampf. Mit Zusätzlichen Empfängern schützt sie auch Gefährten (DSA: Machtvoller Luftschild)."
         }
       ]
     },
@@ -9117,6 +8981,10 @@
         {
           "name": "Sternenspur",
           "beschreibung": "Mittels dieser Liturgie hinterlässt der Phexgeweihte auf der Fläche, die er berührt hat, eine Markierung, die in Form eines leuchtenden Sterns erscheint."
+        },
+        {
+          "name": "Aura verbergen",
+          "beschreibung": "Der Zauberer verschleiert seine eigene magische Aura, sodass er bei einer Untersuchung wie ein Unbegabter wirkt."
         }
       ]
     },
@@ -9948,6 +9816,14 @@
         {
           "name": "Manifesto",
           "beschreibung": "Es manifestiert sich eine Handvoll eines bestimmten Elements nach Wahl des Zaubernden."
+        },
+        {
+          "name": "Beherrscher der Flammen",
+          "beschreibung": "Der Geode facht natürliche Flammen bis Lagerfeuergröße an, dämpft oder löscht sie."
+        },
+        {
+          "name": "Macht über Regen",
+          "beschreibung": "Vorhandene Wolken regnen ab, neue entstehen nicht. Nutzt den Modifikator Wetter."
         }
       ]
     },
@@ -10206,6 +10082,10 @@
         {
           "name": "Schneesturm",
           "beschreibung": "Es entsteht ein gewaltiger Schneesturm in der Nähe des Geweihten."
+        },
+        {
+          "name": "Frostwelle",
+          "beschreibung": "Eine Welle eisiger Kälte trifft alle Lebewesen im Bereich. Bei Dienern Sumus verpönt."
         }
       ]
     },
@@ -10241,6 +10121,14 @@
         {
           "name": "Über die Wolken",
           "beschreibung": "Dem Geweihten wachsen auf dem Rücken zwei bunte Vogelflügel, mit denen er fliegen kann."
+        },
+        {
+          "name": "Hexenflug",
+          "beschreibung": "Das verzauberte Fluggerät, meist ein Besen, trägt die Hexe durch die Luft."
+        },
+        {
+          "name": "Launen des Windes",
+          "beschreibung": "Der Geode wird schwerelos und lässt sich vom Wind tragen."
         }
       ]
     },
@@ -10679,6 +10567,10 @@
         {
           "name": "Phexens Sternenwurf",
           "beschreibung": "Diese Liturgie ruft einen der Wurfsterne des Phex herbei, einen Talisman der Phexkirche."
+        },
+        {
+          "name": "Eiskristalle",
+          "beschreibung": "Scharfe Eiskristalle schießen auf das Ziel zu. Bei Dienern Sumus verpönt."
         }
       ]
     },
@@ -10940,6 +10832,10 @@
         {
           "name": "Conagas Ruf",
           "beschreibung": "Die Liturgie wirkt wie ein Schutzsegen gegen charyptide Wesenheiten auf das Wasser, das damit als einfach geweihter Boden gilt."
+        },
+        {
+          "name": "Schutzzone vor Bösem",
+          "beschreibung": "Geister, Untote und Dämonen scheuen davor zurück, den Geschützten anzugreifen."
         }
       ]
     },
@@ -11063,6 +10959,10 @@
         {
           "name": "Wundsegen",
           "beschreibung": "Der Segen verschließt Wunden und verhindert Wundbrand."
+        },
+        {
+          "name": "Heilkräfte der Natur",
+          "beschreibung": "Das Ziel ruht 30 Minuten unter Laub oder auf Humus, während sich seine Wunden schließen. Mit dem Modifikator Neutralisieren heilt der Geode auch Gift und Krankheit (DSA: Machtvolle Heilkräfte)."
         }
       ]
     },
@@ -11539,6 +11439,10 @@
         {
           "name": "Welle des Schmerzes",
           "beschreibung": "Alle Lebewesen in der Zone werden von Schmerzwellen erfasst und Angeschlagen, solange ihre Robustheit nicht ausreicht."
+        },
+        {
+          "name": "Seelenfeuer",
+          "beschreibung": "Flammen, die nur Lebewesen verbrennen und totes Material unversehrt lassen."
         }
       ]
     },
@@ -11716,6 +11620,10 @@
         {
           "name": "Gruss des Versunkenen",
           "beschreibung": "Durch diese Liturgie füllt sich der bezeichnete Raum mit Atemluft."
+        },
+        {
+          "name": "Wasserbann",
+          "beschreibung": "Eine Luftblase hält das Wasser fern und spendet Atemluft. Der Geschützte sinkt und kann nicht schwimmen. Mit Zusätzlichen Empfängern umschließt sie mehrere Personen (DSA: Machtvoller Wasserbann)."
         }
       ]
     },
@@ -11857,6 +11765,10 @@
         {
           "name": "Hammer rufen",
           "beschreibung": "Largorax’ Hammer erscheint hinter der geöffneten Tür."
+        },
+        {
+          "name": "Magnetismus",
+          "beschreibung": "Der Geode bewegt mit magnetischer Kraft Gegenstände aus Metall und entreißt Gegnern ihre Waffen."
         }
       ]
     },
@@ -11876,6 +11788,10 @@
         {
           "name": "Transversalis",
           "beschreibung": "Mittels dieses Zaubers kann ein Held sich und maximal Stein Gegenstände (Kleidung, Waffen usw.) an einen anderen Ort teleportieren."
+        },
+        {
+          "name": "Weg durch Sumus Leib",
+          "beschreibung": "Der Geode reist durch Erde oder Fels an eine verbundene Stelle, ohne Metall außer dem Ring. Mit Zusätzlichen Empfängern nimmt er Gefährten mit (DSA: Pforte durch Sumus Leib)."
         }
       ]
     },
@@ -16009,7 +15925,7 @@
       "gewicht": 1.5,
       "kosten": 200,
       "setting": "mittelalterlich",
-      "beschreibung": "Stä+W8.",
+      "beschreibung": "Stä+W6, +1 zum Entwaffnen.",
       "aktiv": true,
       "typ": "Nahkampf",
       "mindeststaerke": "W6",
@@ -16045,7 +15961,7 @@
       "gewicht": 2,
       "kosten": 200,
       "setting": "mittelalterlich",
-      "beschreibung": "Stä+W8.",
+      "beschreibung": "Stä+W10, PB 2, Zweihändig, +2 Schaden gegen Gegenstände.",
       "aktiv": true,
       "typ": "Nahkampf",
       "mindeststaerke": "W10",
@@ -16189,7 +16105,7 @@
       "gewicht": 3,
       "kosten": 50,
       "setting": "mittelalterlich",
-      "beschreibung": "Stä+W6.",
+      "beschreibung": "Stä+W8, ignoriert Schild-Boni, Zweihändig.",
       "aktiv": true,
       "typ": "Nahkampf",
       "mindeststaerke": "W8",
@@ -16225,7 +16141,7 @@
       "gewicht": 2,
       "kosten": 105,
       "setting": "mittelalterlich",
-      "beschreibung": "Stä+W6.",
+      "beschreibung": "Stä+W8, PB 1.",
       "aktiv": true,
       "typ": "Nahkampf",
       "mindeststaerke": "W8",
@@ -16640,7 +16556,7 @@
       "gewicht": 25,
       "kosten": 300,
       "setting": "savage_pathfinder",
-      "beschreibung": "Lederner Pferdeharnisch, RS +3.",
+      "beschreibung": "Lederner Pferdeharnisch, Panzerung +2.",
       "aktiv": true,
       "panzerung": 2,
       "mindeststaerke": "W8"
@@ -16651,7 +16567,7 @@
       "gewicht": 55,
       "kosten": 500,
       "setting": "savage_pathfinder",
-      "beschreibung": "Ketten-Pferdeharnisch, RS +4.",
+      "beschreibung": "Ketten-Pferdeharnisch, Panzerung +3.",
       "aktiv": true,
       "panzerung": 3,
       "mindeststaerke": "W10"
@@ -16662,7 +16578,7 @@
       "gewicht": 65,
       "kosten": 5000,
       "setting": "savage_pathfinder",
-      "beschreibung": "Platten-Pferdeharnisch, RS +5.",
+      "beschreibung": "Platten-Pferdeharnisch, Panzerung +4.",
       "aktiv": true,
       "panzerung": 4,
       "mindeststaerke": "W12"
@@ -16682,7 +16598,7 @@
       "gewicht": 1,
       "kosten": 100,
       "setting": "mittelalterlich",
-      "beschreibung": "Handarmbrust, 2W6, PB 2, FRW 5/10/20.",
+      "beschreibung": "Einhändige Armbrust, 2W4, FRW 5/10/20, Nachladen 1.",
       "aktiv": true,
       "typ": "Fernkampf",
       "mindeststaerke": "W4",
@@ -16808,7 +16724,7 @@
       "gewicht": 0.5,
       "kosten": 40,
       "setting": "mittelalterlich",
-      "beschreibung": "Blasrohr, 1W2, FRW 5/20/40.",
+      "beschreibung": "Blasrohr, W4−2, FRW 3/6/12.",
       "aktiv": true,
       "typ": "Fernkampf",
       "mindeststaerke": "W4",
@@ -17096,7 +17012,7 @@
       "gewicht": 2,
       "kosten": 5,
       "setting": "mittelalterlich",
-      "beschreibung": "Stä+W4.",
+      "beschreibung": "Stä+W6, PB 1, ignoriert Schild-Boni, Zweihändig.",
       "aktiv": true,
       "typ": "Nahkampf",
       "mindeststaerke": "W6",
@@ -17258,7 +17174,7 @@
       "gewicht": 3,
       "kosten": 50,
       "setting": "mittelalterlich",
-      "beschreibung": "Stä+W6.",
+      "beschreibung": "Stä+W8, ignoriert Schild-Boni, Zweihändig.",
       "aktiv": true,
       "typ": "Nahkampf",
       "mindeststaerke": "W8",
@@ -17294,7 +17210,7 @@
       "gewicht": 3,
       "kosten": 50,
       "setting": "mittelalterlich",
-      "beschreibung": "Stä+W8.",
+      "beschreibung": "Stä+W6, PB 1, Reichweite 1, Zweihändig.",
       "aktiv": true,
       "typ": "Nahkampf",
       "mindeststaerke": "W6",
@@ -17384,7 +17300,7 @@
       "gewicht": 1.5,
       "kosten": 180,
       "setting": "mittelalterlich",
-      "beschreibung": "Stä+W8.",
+      "beschreibung": "Stä+W6.",
       "aktiv": true,
       "typ": "Nahkampf",
       "mindeststaerke": "W6",
@@ -17492,7 +17408,7 @@
       "gewicht": 3,
       "kosten": 200,
       "setting": "mittelalterlich",
-      "beschreibung": "Stä+W8.",
+      "beschreibung": "Stä+W6, PB 1, Reichweite 1.",
       "aktiv": true,
       "typ": "Nahkampf",
       "mindeststaerke": "W6",
@@ -17528,7 +17444,7 @@
       "gewicht": 1,
       "kosten": 50,
       "setting": "mittelalterlich",
-      "beschreibung": "Stä+W6.",
+      "beschreibung": "Stä+W10, PB 2, Zweihändig, +2 Schaden zum Zerstören von Gegenständen.",
       "aktiv": true,
       "typ": "Nahkampf",
       "mindeststaerke": "W10",
@@ -17600,7 +17516,7 @@
       "gewicht": 1,
       "kosten": 25,
       "setting": "mittelalterlich",
-      "beschreibung": "Stä+W4.",
+      "beschreibung": "Stä+W6. Enthält Weihwasser: Jeder Treffer verursacht +2 Schaden gegen Kreaturen, die von Weihwasser betroffen sind. Nach drei Angriffen leer.",
       "aktiv": true,
       "typ": "Nahkampf",
       "mindeststaerke": "W6",
@@ -17654,7 +17570,7 @@
       "gewicht": 3,
       "kosten": 50,
       "setting": "mittelalterlich",
-      "beschreibung": "Stä+W8.",
+      "beschreibung": "Stä+W10, PB 2, Reichweite 1, Zweihändig.",
       "aktiv": true,
       "typ": "Nahkampf",
       "mindeststaerke": "W10",
@@ -17672,7 +17588,7 @@
       "gewicht": 3,
       "kosten": 200,
       "setting": "mittelalterlich",
-      "beschreibung": "Stä+W8, Zweihändig.",
+      "beschreibung": "Stä+W12, PB 3, Reichweite 1, Zweihändig, Parade -2.",
       "aktiv": true,
       "typ": "Nahkampf",
       "mindeststaerke": "W12",
@@ -19191,7 +19107,7 @@
       "gewicht": 0.1,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Geoden: goldener Halsreif in Gestalt einer Schlange, die sich in den Schwanz beißt. Nach der Bindung unzerbrechlich und nicht mehr ablegbar. Fasst Ringzauber (Talente der Kategorie Lebensring); Regeln siehe Talent Bindung des Rings. Ringzauber -> SW-Macht: Heilkräfte der Natur -> Heilung, Machtvolle Heilkräfte -> Heilung (Neutralisieren), Beherrscher der Flammen -> Elementarmanipulation, Seelenfeuer -> Schadensfeld, Wasserbann -> Schutz vor Naturgewalten, Machtvoller Wasserbann -> Schutz vor Naturgewalten, Macht über Regen -> Elementarmanipulation, Wirbelnder Luftschild -> Abwehren, Machtvoller Luftschild -> Abwehren, Launen des Windes -> Fliegen, Magnetismus -> Telekinese, Eiskristalle -> Geschoss, Frostwelle -> Flächenschlag, Schutzzone vor Bösem -> Heiligtum, Weg durch Sumus Leib -> Teleportation, Pforte durch Sumus Leib -> Teleportation",
+      "beschreibung": "Traditionsartefakt der Geoden: goldener Halsreif in Gestalt einer Schlange, die sich in den Schwanz beißt. Nach der Bindung unzerbrechlich (nur Feuer heißer als Drachenodem zerstört ihn) und nicht mehr ablegbar. Seine Zauber sind Ausprägungen: Heilkräfte der Natur: Ringzauber -> Heilung Beherrscher der Flammen: Ringzauber -> Elementarmanipulation Macht über Regen: Ringzauber -> Elementarmanipulation Seelenfeuer: Ringzauber -> Schadensfeld Wasserbann: Ringzauber -> Schutz vor Naturgewalten Wirbelnder Luftschild: Ringzauber -> Abwehren Launen des Windes: Ringzauber -> Fliegen Magnetismus: Ringzauber -> Telekinese Eiskristalle: Ringzauber -> Geschoss Frostwelle: Ringzauber -> Flächenschlag Schutzzone vor Bösem: Ringzauber -> Heiligtum Weg durch Sumus Leib: Ringzauber -> Teleportation",
       "aktiv": true
     },
     "Magierstab": {
@@ -20214,99 +20130,198 @@
       "kategorie": "Waffe",
       "gewicht": 10,
       "kosten": 1500,
-      "setting": "savage_pathfinder",
-      "beschreibung": "Schwere Lanze gegen Drachen, 2W6+6, nur im Spießgespann.",
-      "aktiv": true
+      "setting": "mittelalterlich",
+      "beschreibung": "Stä+W10, Reichweite 2, PB 4. Schwere Lanze gegen Drachen: +2 Schaden bei Sturmangriff, nur im Spießgespann.",
+      "aktiv": true,
+      "typ": "Nahkampf",
+      "mindeststaerke": "W10",
+      "eigenschaften": {
+        "Schaden": "Stä+W10",
+        "Reichweite": "2",
+        "FR": "-",
+        "Schuss": "-",
+        "PB": "4"
+      }
     },
     "Maraskanischer Nachtwind": {
       "name": "Maraskanischer Nachtwind",
       "kategorie": "Waffe",
       "gewicht": 1.75,
       "kosten": 250,
-      "setting": "savage_pathfinder",
-      "beschreibung": "Maraskanisches Krummschwert.",
-      "aktiv": true
+      "setting": "mittelalterlich",
+      "beschreibung": "Stä+W8, PB 1. Maraskanisches Krummschwert, kann zweihändig verwendet werden (+1 Schaden).",
+      "aktiv": true,
+      "typ": "Nahkampf",
+      "mindeststaerke": "W8",
+      "eigenschaften": {
+        "Schaden": "Stä+W8",
+        "Reichweite": "nah",
+        "FR": "-",
+        "Schuss": "-",
+        "PB": "1"
+      }
     },
     "Ogerschelle": {
       "name": "Ogerschelle",
       "kategorie": "Waffe",
       "gewicht": 4,
       "kosten": 180,
-      "setting": "savage_pathfinder",
-      "beschreibung": "Schwere Kette, Parade gegen sie -3.",
-      "aktiv": true
+      "setting": "mittelalterlich",
+      "beschreibung": "Stä+W8, ignoriert Schild-Boni, Zweihändig. Schwere Kettenwaffe.",
+      "aktiv": true,
+      "typ": "Nahkampf",
+      "mindeststaerke": "W8",
+      "eigenschaften": {
+        "Schaden": "Stä+W8",
+        "Reichweite": "nah",
+        "FR": "-",
+        "Schuss": "-",
+        "PB": "-"
+      }
     },
     "Tuzakmesser": {
       "name": "Tuzakmesser",
       "kategorie": "Waffe",
       "gewicht": 1.75,
       "kosten": 360,
-      "setting": "savage_pathfinder",
-      "beschreibung": "Maraskanisches Zweihandschwert, 1W6+6.",
-      "aktiv": true
+      "setting": "mittelalterlich",
+      "beschreibung": "Stä+W10, PB 1, Zweihändig. Maraskanisches Zweihandschwert.",
+      "aktiv": true,
+      "typ": "Nahkampf",
+      "mindeststaerke": "W10",
+      "eigenschaften": {
+        "Schaden": "Stä+W10",
+        "Reichweite": "nah",
+        "FR": "-",
+        "Schuss": "-",
+        "PB": "1"
+      }
     },
     "Anderthalbhänder": {
       "name": "Anderthalbhänder",
       "kategorie": "Waffe",
       "gewicht": 2,
       "kosten": 320,
-      "setting": "savage_pathfinder",
-      "beschreibung": "Anderthalbhänder, 1W6+6.",
-      "aktiv": true
+      "setting": "mittelalterlich",
+      "beschreibung": "Stä+W8, PB 1, kann zweihändig verwendet werden (+1 Schaden).",
+      "aktiv": true,
+      "typ": "Nahkampf",
+      "mindeststaerke": "W8",
+      "eigenschaften": {
+        "Schaden": "Stä+W8",
+        "Reichweite": "nah",
+        "FR": "-",
+        "Schuss": "-",
+        "PB": "1"
+      }
     },
     "Doppelkhunchomer": {
       "name": "Doppelkhunchomer",
       "kategorie": "Waffe",
       "gewicht": 2,
       "kosten": 320,
-      "setting": "savage_pathfinder",
-      "beschreibung": "Tulamidische Doppelklinge, 2W6+3.",
-      "aktiv": true
+      "setting": "mittelalterlich",
+      "beschreibung": "Stä+W10, PB 1, Zweihändig. Tulamidische Doppelklinge.",
+      "aktiv": true,
+      "typ": "Nahkampf",
+      "mindeststaerke": "W10",
+      "eigenschaften": {
+        "Schaden": "Stä+W10",
+        "Reichweite": "nah",
+        "FR": "-",
+        "Schuss": "-",
+        "PB": "1"
+      }
     },
     "Wolfsmesser": {
       "name": "Wolfsmesser",
       "kategorie": "Waffe",
       "gewicht": 0.5,
       "kosten": 300,
-      "setting": "savage_pathfinder",
-      "beschreibung": "Elfischer Krummsäbel (Zarzil).",
-      "aktiv": true
+      "setting": "mittelalterlich",
+      "beschreibung": "Stä+W6, Parade +1. Elfischer Krummsäbel (Zarzil).",
+      "aktiv": true,
+      "typ": "Nahkampf",
+      "mindeststaerke": "W6",
+      "eigenschaften": {
+        "Schaden": "Stä+W6",
+        "Reichweite": "nah",
+        "FR": "-",
+        "Schuss": "-",
+        "PB": "-"
+      }
     },
     "Magierdegen": {
       "name": "Magierdegen",
       "kategorie": "Waffe",
       "gewicht": 0.5,
       "kosten": 250,
-      "setting": "savage_pathfinder",
-      "beschreibung": "Magierdegen, 1W6+2, Parade +2.",
-      "aktiv": true
+      "setting": "mittelalterlich",
+      "beschreibung": "Stä+W4, Parade +1. Leichter Degen der Gildenmagier.",
+      "aktiv": true,
+      "typ": "Nahkampf",
+      "mindeststaerke": "W4",
+      "eigenschaften": {
+        "Schaden": "Stä+W4",
+        "Reichweite": "nah",
+        "FR": "-",
+        "Schuss": "-",
+        "PB": "-"
+      }
     },
     "Degen": {
       "name": "Degen",
       "kategorie": "Waffe",
       "gewicht": 0.75,
       "kosten": 150,
-      "setting": "savage_pathfinder",
-      "beschreibung": "Degen, 1W6+3, Parade +1.",
-      "aktiv": true
+      "setting": "mittelalterlich",
+      "beschreibung": "Stä+W4, Parade +1.",
+      "aktiv": true,
+      "typ": "Nahkampf",
+      "mindeststaerke": "W4",
+      "eigenschaften": {
+        "Schaden": "Stä+W4",
+        "Reichweite": "nah",
+        "FR": "-",
+        "Schuss": "-",
+        "PB": "-"
+      }
     },
     "Säbel": {
       "name": "Säbel",
       "kategorie": "Waffe",
       "gewicht": 0.75,
       "kosten": 180,
-      "setting": "savage_pathfinder",
-      "beschreibung": "Säbel, 1W6+3.",
-      "aktiv": true
+      "setting": "mittelalterlich",
+      "beschreibung": "Stä+W6.",
+      "aktiv": true,
+      "typ": "Nahkampf",
+      "mindeststaerke": "W6",
+      "eigenschaften": {
+        "Schaden": "Stä+W6",
+        "Reichweite": "nah",
+        "FR": "-",
+        "Schuss": "-",
+        "PB": "-"
+      }
     },
     "Holzfälleraxt": {
       "name": "Holzfälleraxt",
       "kategorie": "Waffe",
       "gewicht": 4,
       "kosten": 80,
-      "setting": "savage_pathfinder",
-      "beschreibung": "Holzfälleraxt, 2W6+1.",
-      "aktiv": true
+      "setting": "mittelalterlich",
+      "beschreibung": "Stä+W8, Parade -1, Zweihändig. Eigentlich ein Werkzeug.",
+      "aktiv": true,
+      "typ": "Nahkampf",
+      "mindeststaerke": "W8",
+      "eigenschaften": {
+        "Schaden": "Stä+W8",
+        "Reichweite": "nah",
+        "FR": "-",
+        "Schuss": "-",
+        "PB": "-"
+      }
     },
     "Streitross": {
       "name": "Streitross",

@@ -192,7 +192,7 @@ export interface AbgeleiteteWerte {
     talent_gewaehlt: boolean
   }
   machtpunkte: number
-  // Eigene Vorräte neben den allgemeinen, z. B. { 'Mystische Kräfte': 10 }
+  // Eigene Vorräte neben den allgemeinen, z. B. { 'Schattentänzer III': 10 }
   gebundene_machtpunkte?: Record<string, number>
   verbleibende_maechte: number
   verbleibende_attributsteigerungen: number

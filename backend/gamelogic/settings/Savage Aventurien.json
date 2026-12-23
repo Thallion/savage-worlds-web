@@ -838,96 +838,6 @@
       "aktiv": true,
       "auswirkung": ""
     },
-    "Alchemist": {
-      "name": "Alchemist",
-      "kategorie": "Hintergrund",
-      "rang": "A",
-      "voraussetzungen": [
-        "VER W6"
-      ],
-      "beschreibung": "Du bist ein Zauberalchimist in der Tradition der hesindegefälligen Laboratorien Aventuriens und destillierst Tränke, Elixiere und alchemistische Wunderwerke. Alchemische Identifikation (+2 auf Proben zur Identifikation alchemischer Gegenstände), AH (Alchemist) [Arkane Fertigkeit: Alchemie], Behindernde Rüstung (leicht), Bomben (Aktion: wirf eine Bombe, 1W6 Schaden in Bereich), Extrakte (Tränke für Kraftvolle Heilung oder Eigenschaftsverbesserung), Mutagene (Konstitution für Stärke, Intelligenz für Ausdauer oder Geschicklichkeit für Abwehr tauschen).",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auto_talente": [
-        "AH (Alchemist)"
-      ],
-      "auto_handicaps": [
-        "Behindernde_Rüstung_leicht"
-      ],
-      "auswirkung": ""
-    },
-    "Entdeckung": {
-      "name": "Entdeckung",
-      "kategorie": "Alchemist",
-      "rang": "F",
-      "voraussetzungen": [
-        "Alchemist"
-      ],
-      "beschreibung": "Wähle eine Entdeckung, die dein Rang erlaubt. Sie verbessert deine Bomben, Mutagene oder Extrakte. Mehrfach wählbar, jedes Mal mit einer anderen Entdeckung.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": "",
-      "mehrfach": true,
-      "wahl": {
-        "typ": "liste",
-        "anzahl": 1,
-        "bezeichnung": "Entdeckung",
-        "optionen": {
-          "Verbesserte Bombe": {
-            "rang": "F",
-            "beschreibung": "Deine Bomben verursachen 2W6 statt 1W6 Schaden."
-          },
-          "Schnellbomben": {
-            "rang": "F",
-            "beschreibung": "Einmal pro Zug darfst du eine zusätzliche Bombe ohne Mehrfachaktionsabzug werfen."
-          },
-          "Verbessertes Mutagen": {
-            "rang": "F",
-            "beschreibung": "Die Eigenschaft, die dein Mutagen stärkt, steigt um einen weiteren Würfeltyp."
-          },
-          "Neue Extrakt-Formeln": {
-            "rang": "F",
-            "beschreibung": "Du kannst auch Extrakte für Linderung, Dunkelsicht und Schutz herstellen."
-          },
-          "Giftkunst": {
-            "rang": "F",
-            "beschreibung": "+2 auf Proben, um Gifte herzustellen, zu erkennen oder ihnen zu widerstehen."
-          },
-          "Bombenregeneration": {
-            "rang": "V",
-            "beschreibung": "Einmal pro Begegnung füllst du als Aktion alle verbrauchten Bomben wieder auf."
-          },
-          "Großes Mutagen": {
-            "rang": "V",
-            "beschreibung": "Solange dein Mutagen wirkt, hast du zusätzlich Robustheit +2."
-          },
-          "Flüssiges Feuer": {
-            "rang": "V",
-            "beschreibung": "Wer von deiner Bombe Schaden nimmt, fängt Feuer."
-          },
-          "Verdauungssäure": {
-            "rang": "V",
-            "beschreibung": "Deine Bomben ignorieren 4 Punkte Panzerung."
-          },
-          "Elixier der Langlebigkeit": {
-            "rang": "H",
-            "beschreibung": "Du alterst nicht mehr und erhältst +2 auf Proben gegen Gifte und Krankheiten."
-          },
-          "Stein der Weisen": {
-            "rang": "H",
-            "beschreibung": "Einmal pro Monat verwandelst du unedles Metall in Gold im Wert von 500 Silbertalern."
-          },
-          "Wahre Verwandlung": {
-            "rang": "H",
-            "beschreibung": "Dein Mutagen schwächt keine Eigenschaft mehr."
-          }
-        }
-      }
-    },
     "Kavalier": {
       "name": "Kavalier",
       "kategorie": "Hintergrund",
@@ -1250,7 +1160,7 @@
       "kategorie": "Meisterschaft",
       "rang": "F",
       "voraussetzungen": [
-        "AH oder MM",
+        "AH",
         "Schießen W8"
       ],
       "beschreibung": "Pfeile verstärken für +1 Schießen und Schaden, oder Pfeile erhalten eine Ausprägung.",
@@ -1725,8 +1635,10 @@
       "name": "AH (Alchemist)",
       "kategorie": "Hintergrund",
       "rang": "A",
-      "voraussetzungen": [],
-      "beschreibung": "Arkane Fertigkeit: Alchemie (Verstand)",
+      "voraussetzungen": [
+        "VER W6"
+      ],
+      "beschreibung": "Arkane Fertigkeit: Alchemie (Verstand). Du bist ein Zauberalchimist: Jede deiner Mächte ist ein Trank, Öl oder Elixier. Ohne Alchemistentasche kannst du sie nicht einsetzen. Du darfst Gebräue weitergeben; sie halten 48 Stunden, und die Machtpunkte dafür gibst du beim Brauen aus. +2 auf Proben, um alchemistische Gegenstände zu erkennen.",
       "neue_maechte": 3,
       "machtpunkte": 15,
       "ausgewaehlt": false,
@@ -2411,69 +2323,6 @@
       "ausgewaehlt": false,
       "aktiv": true,
       "auswirkung": ""
-    },
-    "Mystische Kräfte": {
-      "name": "Mystische Kräfte",
-      "kategorie": "Macht",
-      "rang": "F",
-      "voraussetzungen": [],
-      "beschreibung": "Wähle ein Paket. Du erhältst 10 gebundene Machtpunkte, die nur für die Mächte des Pakets gelten und sich normal aufladen. Als begrenzte freie Aktion wirkst du eine dieser Mächte ohne Probe mit einem Erfolg; für zwei zusätzliche Machtpunkte wird daraus eine Steigerung. Machtmodifikatoren kosten wie üblich. Ein Arkaner Hintergrund ist nicht nötig, seine Talente und Machtpunkte gelten hier nicht. (Ersetzt Mystische Mächte und Kampfsegen.)",
-      "neue_maechte": 0,
-      "machtpunkte": 10,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": "",
-      "gebundene_machtpunkte": true,
-      "mehrfach": false,
-      "wahl": {
-        "typ": "liste",
-        "anzahl": 1,
-        "bezeichnung": "Paket",
-        "optionen": {
-          "Barbar": {
-            "rang": "F",
-            "voraussetzungen": [
-              "STÄ W8"
-            ],
-            "beschreibung": "Eigenschaft erhöhen (Kämpfen, Konstitution, Stärke oder Willenskraft), Beschleunigung, Waffe verbessern. Alle wirken nur auf dich selbst."
-          },
-          "Kämpfer": {
-            "rang": "F",
-            "voraussetzungen": [
-              "Kämpfen W8"
-            ],
-            "beschreibung": "Eigenschaft erhöhen (Kämpfen, Konstitution, Schießen oder Stärke), Schutz, Waffe verbessern. Alle wirken nur auf dich selbst."
-          },
-          "Schurke": {
-            "rang": "F",
-            "voraussetzungen": [
-              "Diebeskunst W8"
-            ],
-            "beschreibung": "Eigenschaft erhöhen (Athletik, Diebeskunst oder Heimlichkeit), Dunkelsicht, Verriegeln/Entriegeln, Wandkrabbler. Alle außer Verriegeln/Entriegeln wirken nur auf dich selbst."
-          },
-          "Waldläufer": {
-            "rang": "F",
-            "voraussetzungen": [
-              "Überleben W8"
-            ],
-            "beschreibung": "Eigenschaft erhöhen (Athletik, Schießen oder Überleben), Fernsicht, Tierfreund, Verstricken. Eigenschaft erhöhen und Fernsicht wirken nur auf dich selbst."
-          },
-          "Inquisitor": {
-            "rang": "F",
-            "voraussetzungen": [
-              "Inquisitor"
-            ],
-            "beschreibung": "Eigenschaft erhöhen (Einschüchtern, Überleben oder Wahrnehmung), Dunkelsicht, Arkanes entdecken/verbergen, Aufheben. Alle wirken nur auf dich selbst."
-          },
-          "Kampfsegen": {
-            "rang": "F",
-            "voraussetzungen": [
-              "AH (Wunder: Praios, Rondra, Boron, Kor, Swafnir)"
-            ],
-            "beschreibung": "Eigenschaft erhöhen (Kämpfen, Konstitution oder Stärke), Heilung, Linderung, Waffe verbessern. Eigenschaft erhöhen und Waffe verbessern wirken nur auf dich selbst."
-          }
-        }
-      }
     },
     "Schlachtenmagie": {
       "name": "Schlachtenmagie",
@@ -4792,7 +4641,7 @@
       "voraussetzungen": [
         "AH (beliebig)"
       ],
-      "beschreibung": "Die Zauber dieses Charakters erschweren es Gegnern, Mystische Kräfte und Angeborene Kräfte zu aktivieren.",
+      "beschreibung": "Die Zauber dieses Charakters erschweren es Gegnern, ihre angeborenen Kräfte zu aktivieren.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -4887,49 +4736,6 @@
       "aktiv": true,
       "auswirkung": ""
     },
-    "Meisteralchemist": {
-      "name": "Meisteralchemist",
-      "kategorie": "Meisterschaft",
-      "rang": "F",
-      "voraussetzungen": [
-        "AH (Alchemist)",
-        "Alchemie W8"
-      ],
-      "beschreibung": "Mutagene Form: Verwandele dich in ein Alter Ego mit verbesserten Fähigkeiten. Gewährt Mutieren-Fähigkeit.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Meisteralchemist II": {
-      "name": "Meisteralchemist II",
-      "kategorie": "Meisterschaft",
-      "rang": "V",
-      "voraussetzungen": [
-        "Meisteralchemist"
-      ],
-      "beschreibung": "Brutalität: Verursache +2 Schaden mit Nahkampfangriffen und natürlichen Angriffen.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Meisteralchemist III": {
-      "name": "Meisteralchemist III",
-      "kategorie": "Meisterschaft",
-      "rang": "H",
-      "voraussetzungen": [
-        "Meisteralchemist II"
-      ],
-      "beschreibung": "Fortgeschrittene Mutagene: Erhalte eine einzigartige Fähigkeit in mutagener Form.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
     "Meisterspion": {
       "name": "Meisterspion",
       "kategorie": "Meisterschaft",
@@ -4980,7 +4786,7 @@
       "rang": "F",
       "voraussetzungen": [
         "Tiermeister",
-        "Arkane Fertigkeit W6 oder MM",
+        "Arkane Fertigkeit W6",
         "Überleben W4"
       ],
       "beschreibung": "Überlebenskünstler: Parade +1, erhält eine kostenlose Wiederholung auf Überleben- und Wahrnehmung-Proben im gewählten Gelände und ignoriert Schwieriges Gelände sowie Gefahren durch natürliche Elemente.",

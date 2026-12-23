@@ -136,28 +136,18 @@ def test_listen_ziele_und_entfallene():
         assert not set(DUBLETTEN) & set(map(str, talent["voraussetzungen"])), name
 
 
-def test_mystische_kraefte_pakete():
-    d = figur("Mystische Kräfte")
-    r = aktion("talent/wahl", d, "Mystische Kräfte", wahlen=[["Barbar"]])
-    assert not r["success"] and "STÄ W8" in r["message"] and r["bestaetigung_moeglich"]
-    r = aktion("talent/wahl", d, "Mystische Kräfte", wahlen=[["Barbar"]], ignoriere_pruefungen=True)
-    # Trotzdem übernommen; die Zahl der Pakete bleibt hart
-    assert r["success"]
-    assert not aktion("talent/wahl", d, "Mystische Kräfte", wahlen=[["Barbar", "Schurke"]], ignoriere_pruefungen=True)["success"]
-    d["attribute"]["Stärke"]["wert"] = 8
-    assert aktion("talent/wahl", d, "Mystische Kräfte", wahlen=[["Barbar"]])["success"]
-    assert "nicht mehrfach" in aktion("talent/waehlen", d, "Mystische Kräfte", ignoriere_pruefungen=True)["message"]
-
-
-def test_pakete_und_entdeckungen_migrieren():
+@pytest.mark.parametrize("name", ["Kampfsegen", "Mystische Kräfte"])
+def test_mystische_kraefte_werden_erstattet(name):
+    """Vor und nach der ersten Umstellung gespeicherte Figuren."""
     d = {
-        "selected_talente": ["Kampfsegen", "Entdeckung", "Große Entdeckung"],
-        "talent_zahlungen": {"Kampfsegen": ["aufstieg"]},
+        "char_gen_completed": True,
+        "selected_talente": ["AH (Wunder: Rondra)", name, "Block"],
+        "talent_zahlungen": {name: ["aufstieg"]},
+        "talent_wahlen": {name: [["Kampfsegen"]]},
     }
-    assert migriere_zusammenlegungen(d, load_setting(SETTING))
-    assert d["selected_talente"] == ["Mystische Kräfte", "Entdeckung", "Entdeckung"]
-    assert d["talent_wahlen"] == {"Mystische Kräfte": [["Kampfsegen"]]}
-    assert d["talent_zahlungen"] == {"Mystische Kräfte": ["aufstieg"]}
+    assert migriere_traditionen(d, load_setting(SETTING))
+    assert d["selected_talente"] == ["AH (Wunder: Rondra)", "Block"]
+    assert d["verbleibende_aufstiege"] == 1 and "talent_wahlen" not in d
 
 
 def test_dubletten_umbenannt_oder_erstattet():

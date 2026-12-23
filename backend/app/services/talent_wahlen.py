@@ -9,9 +9,8 @@ Was der Charakter gewählt hat, steht je Kopie des Talents in
     charakter_daten["talent_wahlen"] = {"Bevorzugte Mächte": [["Strahl", "Barriere"], []]}
 
 Typ "maechte": Mächte, die der Charakter beherrscht.
-Typ "liste": feste Optionen aus dem Setting (Magische Handlung, Mystische
-Kräfte, Entdeckung), je mit Rang und eigenen Voraussetzungen. Eine Option kann
-zu einer Gruppe gehören, die nur bestimmten Traditionen offensteht:
+Typ "liste": feste Optionen aus dem Setting (Magische Handlung), je
+mit Rang und ggf. eigenen Voraussetzungen. Eine Option kann zu einer Gruppe gehören, die nur bestimmten Traditionen offensteht:
 
     "wahl": {"typ": "liste", "anzahl": 2, "bezeichnung": "Handlungen deiner Tradition",
              "gruppen": {"Hexe": {"name": "Hexenflüche", "fuer": ["AH (Hexe)"]}},
@@ -23,7 +22,7 @@ Eine unvollständige Wahl ist erlaubt und blockiert nichts.
 from __future__ import annotations
 
 from app.services.aufstiege import rang_erlaubt
-from app.services.talent_effekte import ist_auto_element
+from app.services.talent_effekte import ist_auto_element, wende_talent_effekte_an
 
 BEVORZUGTE_MAECHTE = "Bevorzugte Mächte"
 MAGISCHE_HANDLUNG = "Magische Handlung"
@@ -224,6 +223,11 @@ def _entferne_talente(daten: dict, namen: set[str], ersatzquelle: str | None = N
             for name in entfernt:
                 eintraege.pop(name, None)
 
+    for name in entfernt:
+        (daten.get("talent_wahlen") or {}).pop(name, None)
+    if "talent_wahlen" in daten and not daten["talent_wahlen"]:
+        daten.pop("talent_wahlen")
+
     zahlungen = daten.get("talent_zahlungen") or {}
     for name in dict.fromkeys(entfernt):
         quellen = _als_liste(zahlungen.pop(name, None))
@@ -344,14 +348,20 @@ def migriere_ringzauber(daten: dict, setting: dict) -> bool:
 # --- Migration: Angleichung der Traditionen (Savage Aventurien) ---
 
 # Ersatzlos gestrichen; bezahlte Talente werden erstattet
-GESTRICHEN = ("Arkane Verbindung", "Große Offenbarung", "Zauberer", "Volles Rohr!")
+GESTRICHEN = (
+    "Arkane Verbindung", "Große Offenbarung", "Zauberer", "Volles Rohr!",
+    # AH (Begabt) bzw. die Liturgien der Geweihten leisten dasselbe
+    "Mystische Kräfte", "Mystische Mächte (Schurke)", "Mystische Mächte (Waldläufer)",
+    "Mystische Mächte (Inquisitor)", "Kampfsegen",
+    # Bomben und Mutagene; übrig bleibt AH (Alchemist)
+    "Entdeckung", "Fortgeschrittene Entdeckung", "Große Entdeckung",
+    "Meisteralchemist", "Meisteralchemist II", "Meisteralchemist III",
+)
 # Talente, die inzwischen kostenlos zu einem anderen gehören
 KOSTENLOS_DAZU = {
     "AH (Hexe)": "Vertrauter",
     "AH (Wunder: Aves)": "Flink",
     "AH (Wunder: Ifirn)": "Tierempathie",
-    # trug die Mächte und Machtpunkte früher zusätzlich selbst
-    "Alchemist": "AH (Alchemist)",
     "AH (Schelm)": MAGISCHE_HANDLUNG,
     "AH (Goblinzauberin)": MAGISCHE_HANDLUNG,
     "AH (Runenschöpfer)": MAGISCHE_HANDLUNG,
@@ -372,10 +382,33 @@ def migriere_traditionen(daten: dict, setting: dict) -> bool:
             # Arkane Verbindung kam automatisch mit AH (Magier)
             ersatz = None if name == "Arkane Verbindung" else abgeschlossen
             geaendert = _entferne_talente(daten, {name}, ersatz) or geaendert
+    if "Alchemist" not in talente and "Alchemist" not in eigene:
+        geaendert = _klasse_alchemist_wird_ah(daten, talente, abgeschlossen) or geaendert
     for quelle, dazu in KOSTENLOS_DAZU.items():
         if dazu in ((talente.get(quelle) or {}).get("auto_talente") or []):
             geaendert = _gib_kostenlos_dazu(daten, quelle, dazu, abgeschlossen) or geaendert
     return geaendert
+
+
+def _klasse_alchemist_wird_ah(daten: dict, talente: dict, ersatzquelle: str) -> bool:
+    """Die Klasse brachte AH (Alchemist) mit: Der bleibt und übernimmt deren
+    Bezahlung. War er schon einzeln bezahlt, wird die Klasse erstattet."""
+    klasse, ah = "Alchemist", "AH (Alchemist)"
+    if klasse not in (daten.get("selected_talente") or []):
+        return False
+    snapshots = (daten.get("talent_effekte") or {}).pop(klasse, None) or []
+    snapshots = [snapshots] if isinstance(snapshots, dict) else snapshots
+    for h in [h for s in snapshots for h in s.get("handicaps") or []]:
+        if h in (daten.get("selected_handicaps") or []) and not ist_auto_element(daten, "handicaps", h):
+            daten["selected_handicaps"].remove(h)
+    if (daten.get("talent_zahlungen") or {}).get(ah):
+        _entferne_talente(daten, {klasse}, ersatzquelle)
+        return True
+    daten["selected_talente"] = [t for t in daten["selected_talente"] if t != ah]
+    _benenne_um(daten, {klasse}, ah)
+    if not (daten.get("talent_effekte") or {}).get(ah):
+        wende_talent_effekte_an(daten, ah, talente.get(ah) or {})
+    return True
 
 
 def _gib_kostenlos_dazu(daten: dict, quelle: str, dazu: str, ersatzquelle: str) -> bool:
@@ -391,14 +424,7 @@ def _gib_kostenlos_dazu(daten: dict, quelle: str, dazu: str, ersatzquelle: str) 
         snapshots = [snapshots]
     # Magische Handlung ist mehrfach wählbar: eine gekaufte bleibt daneben bestehen
     if dazu in daten["selected_talente"] and dazu != MAGISCHE_HANDLUNG:
-        eigene_effekte = effekte.get(dazu)
-        if dazu.startswith("AH"):
-            # Handicaps des AH bleiben; ein Export ohne Zahlungsangabe hatte
-            # ihn automatisch, deshalb keine geschätzte Erstattung
-            ersatzquelle = None
         _entferne_talente(daten, {dazu}, ersatzquelle)
-        if eigene_effekte:
-            effekte[dazu] = eigene_effekte
     daten["selected_talente"].append(dazu)
     snapshots[-1].setdefault("talente", []).append(dazu)
     effekte[quelle] = snapshots
@@ -417,13 +443,6 @@ IN_AUSWAHL = {
         "Geodenrituale": ["Trank des ungehinderten Weges", "Gestalt aus Rauch"],
         "Elfenlieder": ["Melodie der Kunstfertigkeit"],
     },
-    "Mystische Kräfte": {
-        "Mystische Mächte (Schurke)": ["Schurke"],
-        "Mystische Mächte (Waldläufer)": ["Waldläufer"],
-        "Mystische Mächte (Inquisitor)": ["Inquisitor"],
-        "Kampfsegen": ["Kampfsegen"],
-    },
-    "Entdeckung": {"Fortgeschrittene Entdeckung": [], "Große Entdeckung": []},
 }
 # Gleichwertige Talente; wer beide bezahlt hat, bekommt eines erstattet
 DUBLETTEN = {

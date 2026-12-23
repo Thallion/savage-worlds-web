@@ -106,8 +106,8 @@ def macht_kapazitaet(daten: dict, setting_talente: dict) -> tuple[int, int]:
 
 
 def gebundene_machtpunkte(daten: dict, setting_talente: dict) -> dict[str, int]:
-    """Eigene Vorräte neben den allgemeinen Machtpunkten, z. B. Mystische Kräfte:
-    {"Mystische Kräfte": 10}. Sie gelten nur für die Mächte des jeweiligen Talents."""
+    """Eigene Vorräte neben den allgemeinen Machtpunkten, z. B.
+    {"Schattentänzer III": 10}. Sie gelten nur für die Mächte des jeweiligen Talents."""
     vorrat: dict[str, int] = {}
     for name in daten.get("selected_talente", []):
         talent = setting_talente.get(name, {})
@@ -246,7 +246,7 @@ def _pruefe(
     if v == "AH" or v.startswith(("AH ", "AH(", "AH:")) and " oder AH" not in v and " oder Volk: " not in v:
         return _ah_erfuellt(v, daten, setting_talente)
     if v == "MM":
-        return any(t.startswith("Mystische Mächte") or t == "Mystische Kräfte" for t in daten.get("selected_talente", []))
+        return any(t.startswith("Mystische Mächte") for t in daten.get("selected_talente", []))
     if v.startswith("Volk: "):
         namen = [n.strip() for n in v[len("Volk: "):].split(" oder ")]
         if not all(n in voelker for n in namen):

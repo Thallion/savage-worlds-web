@@ -1,6 +1,6 @@
 # Konzept: Talente in Savage Aventurien entschlacken
 
-Stand: 2026-12-23 · Status: **umgesetzt**, 477 → 429 Talente. Keine offenen Fehler
+Stand: 2026-12-23 · Status: **umgesetzt**, 477 → 423 Talente. Keine offenen Fehler
 
 Grundlage: Kodex der Magie, Kodex des Götterwirkens, Fantasy-Kompendium (FK), Savage Pathfinder (SWPF)
 und die ursprünglich 477 Talente in `backend/gamelogic/settings/Savage Aventurien.json`.
@@ -9,8 +9,8 @@ und die ursprünglich 477 Talente in `backend/gamelogic/settings/Savage Aventuri
 
 - **Umgesetzt:** Schule entfällt. Alle Klassenfassungen von „Bevorzugte Mächte“ sind **ein** Talent: drei eigene
   Mächte, gewählt per Dropdown. Mit den vier neuen Talenten und ohne die 18 Lebensring-Talente
-  und Arkane Verbindung mit der Kirche Angrosch statt Großer Offenbarung, mit der Magischen Handlung und nach den Zusammenlegungen hat
-  die Liste jetzt 429 statt 477 Einträge.
+  und Arkane Verbindung mit der Kirche Angrosch statt Großer Offenbarung, mit der Magischen Handlung und nach den Zusammenlegungen und Streichungen hat
+  die Liste jetzt 423 statt 477 Einträge.
 - **Umgesetzt:** Zauberspeicher ist ein Vorrat von 5 Machtpunkten (verbessert 10) für vorab gewirkte Zauber.
 - **Umgesetzt:** Ringzauber sind keine Talente mehr, sondern Ausprägungen vorhandener Mächte. Der Lebensring ist ein
   Traditionsartefakt wie jedes andere.
@@ -101,7 +101,7 @@ Ein Talent kann jetzt eine Auswahl speichern:
 - Endpunkt `talent/wahl`, Dialog `TalentWahlDialog.vue`, Logik in `app/services/talent_wahlen.py`.
 - Anzeige als „Bevorzugte Mächte (Strahl, Barriere, Geschoss)“ in Talente-Reiter, Übersicht, Bogen, PDF und Statblock.
 - Eine leere oder unvollständige Wahl ist erlaubt und blockiert nichts.
-- **Umgesetzt:** `"typ": "liste"` für Magische Handlungen (4.3). Später bei Bedarf auch für Pakete (4.6), `"typ": "text"` für
+- **Umgesetzt:** `"typ": "liste"` für Magische Handlungen (4.3). `"typ": "text"` für
   Lieblingswaffe, Erzfeind oder Gelehrter. Heute steht dort nirgends, *welche* Waffe gemeint ist.
 
 ## 4. Talente zusammenfassen
@@ -113,11 +113,11 @@ Ein Talent kann jetzt eine Auswahl speichern:
 | 4.3 | Zusätzlicher, Großer und Grandioser Hex, Hexenflüche, Geodenrituale, Elfenlieder | **Magische Handlung** (umgesetzt) | 5 |
 | 4.4 | Arkane Verbindung | gestrichen (umgesetzt), kein Talent Traditionsartefakt | 1 |
 | 4.5 | 16 Ringzauber, Machtvolle Ringzauber, Bindung des Rings | **Ausprägungen** und Traditionsartefakt (umgesetzt) | 18 |
-| 4.6 | Mystische Kräfte, Mystische Mächte (Schurke, Waldläufer, Inquisitor), Kampfsegen | **Mystische Kräfte** mit Paketwahl (umgesetzt) | 4 |
-| 4.7 | Entdeckung, Fortgeschrittene und Große Entdeckung; Alchemist + AH (Alchemist) | **Entdeckung** (Optionen mit Rang, umgesetzt). Klasse Alchemist und AH (Alchemist) bleiben getrennt, die Klasse bringt den AH mit | 2 |
+| 4.6 | Mystische Kräfte, Mystische Mächte (Schurke, Waldläufer, Inquisitor), Kampfsegen | gestrichen (umgesetzt), siehe unten | 5 |
+| 4.7 | Entdeckung, Fortgeschrittene und Große Entdeckung; Alchemist + AH (Alchemist) | nur **AH (Alchemist)** (umgesetzt); auch Meisteralchemist I–III entfällt | 7 |
 | 4.8 | Dubletten, siehe unten | jeweils ein Talent (umgesetzt) | 8 |
 | 4.9 | Zauberer, Volles Rohr! | gestrichen (umgesetzt) | 2 |
-| | | **Summe** | **52** |
+| | | **Summe** | **58** |
 
 **4.3 Magische Handlung (umgesetzt, alle 50 Handlungen in `LISTE-Magische-Handlungen.md`)** (Anfänger, AH einer passenden Tradition, mehrfach wählbar). Der Kodex nutzt genau diesen
 Oberbegriff. Je Wahl erhältst du zwei Handlungen deiner Tradition; das Dropdown zeigt nur die eigenen:
@@ -158,11 +158,12 @@ Das sind 12 neue Ausprägungen statt 18 Talenten. Die Sonderregel „automatisch
 **Bestandscharaktere:** Bezahlte Ringzauber werden beim Laden erstattet; beherrscht der Charakter die Macht schon, ist
 die Ausprägung gleich angehakt. In lokaler Datenbank, Archetypen und Exporten betrifft das niemanden mehr.
 
-**4.6 Pakete:** Barbar (STÄ W8), Kämpfer (Kämpfen W8), Schurke (Diebeskunst W8) und Waldläufer (Überleben W8) nach FK, dazu
-Inquisitor und Kampfsegen (streitbare Kirchen). Alle ab Fortgeschritten, ein Paket pro Figur.
+**4.6 Mystische Kräfte:** *AH (Begabt)* leistet fast dasselbe: 15 MP und eine Macht wie Eigenschaft erhöhen, weitere über
+Neue Mächte. Wirken ohne Probe passt nicht zu Aventurien. Geweihte lernen die Mächte des Kampfsegens als Liturgien.
 
-**4.7 Entdeckungen:** Die alten Texte nannten nur Namen. Die zwölf Kurzregeln sind eigene Vorschläge und sollten im Spiel
-geprüft werden.
+**4.7 Alchemist:** Bomben, Mutagene und Entdeckungen stammen aus Pathfinder. Zauberalchimisten brauen Elixiere, das ist
+*AH (Alchemist)* mit *Chemiker* und *Meisterlicher Alchemist*. Das +2 auf das Erkennen alchemistischer Gegenstände und VER W6
+sind dorthin gewandert.
 
 **4.8 Dubletten** (links entfallen):
 
@@ -185,12 +186,12 @@ Spezialisten verwässert. Das gilt für DSA-Zauber erst recht. *Volles Rohr!* se
 |---|---|
 | **Magier** | Schule entfällt ohne Ersatz. Arkane Verbindung ebenfalls (umgesetzt). Sein Vorteil sind 7 Mächte und die Zauberbücher |
 | **Alle Traditionen und Kirchen** | Einheitlich 15 MP zum Start (umgesetzt) |
-| **Geweihte** | Die Paladin-Talente Niederstrecken des Unheiligen, Geweihte Aura, Gesegnetes Streitross und Kampfsegen gibt es nur noch für streitbare Kirchen: Praios, Rondra, Boron, Kor, Swafnir. Eine Tsa-Geweihte mit Schlachtross passt nicht. **Umgesetzt** |
+| **Geweihte** | Die Paladin-Talente Niederstrecken des Unheiligen, Geweihte Aura und Gesegnetes Streitross gibt es nur noch für streitbare Kirchen: Praios, Rondra, Boron, Kor, Swafnir. Eine Tsa-Geweihte mit Schlachtross passt nicht. **Umgesetzt** |
 | **Geweihte** | Die Sonderfertigkeiten der Kirchen bleiben; mit korrekter AH-Prüfung sieht jeder nur noch seine eigenen |
 | **Offenbarung, Große Offenbarung** | Offenbarung einmal pro Begegnung, Große Offenbarung gestrichen (umgesetzt) |
 | **Hexe** | Pathfinder-„Hex“ wird zum Hexenfluch (4.3); Vertrauter automatisch (umgesetzt) |
 | **Schwertmagier** | Verlangt `AH (Magier)`, Zaubererinnerung einmal pro Tag (umgesetzt) |
-| **Inquisitor** | Passt gut als Praios-Laie; Mystische Mächte sind ein Paket (umgesetzt) |
+| **Inquisitor** | Passt gut als Praios-Laie; Mystische Mächte gestrichen (umgesetzt) |
 | **Kavalier** | Beispiele der Ordensfähigkeit durch aventurische Orden ersetzen und als Talentwahl führen |
 | **Nekromant, Kristallomant** | Haben keine eigenen Talente. Bevorzugte Mächte, ihr Artefakt und (Kristallomant) der Zauberspeicher genügen fürs Erste |
 | **Meisterschaften (43)** | Vorerst unverändert. Das sind Laufbahnen für lange Kampagnen; bei Bedarf eigener Durchgang |
@@ -229,7 +230,7 @@ Beide Tabellen, Holberker und Angrosch sind **umgesetzt**. Der Zwerg bleibt bewu
 | **Geweihter Fetisch** (A): Wiederholung jeder misslungenen Probe, bei W8 also 96 statt 81 % Erfolg | Einmal pro Begegnung |
 | **Elfenlieder** (A): +1 für alle, solange das Lied dauert, ohne Machtpunkte | 1 MP pro Lied, höchstens 5 Runden im Kampf; Probe auf Darbietung statt Verstand |
 | **Hexenflüche** (A): Eigenschaft senken und Verstricken beliebig oft ohne Machtpunkte | Kostenlos nur einmal pro Begegnung, danach normale Kosten |
-| **Mystische Kräfte** und verwandte Talente: die 10 gebundenen MP landen im allgemeinen Vorrat, ein Magier steigt so von 15 auf 25 | Getrennt ausgewiesen. Mit AH weiter wählbar, denn laut FK sind die Vorräte ohnehin getrennt |
+| **Mystische Kräfte** und verwandte Talente: die 10 gebundenen MP landen im allgemeinen Vorrat, ein Magier steigt so von 15 auf 25 | Getrennt ausgewiesen; Mystische Kräfte inzwischen gestrichen (4.6), die Regel gilt noch für Schattentänzer III |
 | **Alchemist**: 6 Mächte und 30 MP, weil Klasse und AH doppelt zählen | Werte nur im AH |
 | **Zaubererinnerung** (V): alle Machtpunkte zurück, ohne Begrenzung | Einmal pro Tag |
 | **Flugsalbe** (A): beliebig oft eine Stunde Flug | Einmal pro Tag |
@@ -273,7 +274,7 @@ Goblin und Achaz etwa 1, Holberker 0. Holberker haben jetzt zusätzlich Stärke 
 **Bestandscharaktere:** Beim Laden werden alte Namen auf neue umgeschrieben. Fallen zwei bezahlte Talente zusammen, kommt der Aufstieg zurück.
 Automatisch erhaltene wie Schule verschwinden ersatzlos. Strengere Voraussetzungen gelten nur für neue Käufe.
 In den vorhandenen Exporten und Archetypen betrifft das wenig: sechsmal Schule, einmal Bevorzugte Macht, einmal
-Kampfsegen, niemals Zauberspeicher. Die Datenbank auf dem Pi ist dabei nicht geprüft.
+Kampfsegen, niemals Zauberspeicher. Auf dem Pi hat eine Figur Kampfsegen und bekommt den Aufstieg zurück.
 
 ## 8. Entscheidungen
 
@@ -291,4 +292,5 @@ Entschieden:
 8. **Flugsalbe, Exorzist und Predigt** als eigene Talente. *Umgesetzt.*
 9. **Startwerte:** alle Arkanen Hintergründe mit 15 MP, die Hexe mit kostenlosem Vertrauten. *Umgesetzt.*
 10. **Magische Handlung:** zwei Handlungen je Wahl, die erste kostenlos für Schelm, Goblinzauberin und Runenschöpfer. *Umgesetzt.*
-11. **Zusammenlegungen** 4.2 und 4.6 bis 4.9. *Umgesetzt.*
+11. **Zusammenlegungen** 4.2, 4.8 und 4.9. *Umgesetzt.*
+12. **Mystische Kräfte, Entdeckung, Klasse Alchemist und Meisteralchemist** passen nicht zu Aventurien und entfallen. *Umgesetzt.*

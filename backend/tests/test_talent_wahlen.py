@@ -219,34 +219,39 @@ def test_alle_traditionen_starten_mit_15_machtpunkten():
 
 def test_gebundene_machtpunkte_sind_ein_eigener_vorrat():
     d = initialisiere_charakter_daten("M", "Savage Aventurien")
-    d["selected_talente"] = ["AH (Magier)", "Mystische Kräfte"]
+    d["selected_talente"] = ["AH (Magier)", "Schattentänzer III"]
     r = client.post("/api/spiellogik/berechne", json={"charakter_daten": d}).json()
     assert r["machtpunkte"] == 15
-    assert r["gebundene_machtpunkte"] == {"Mystische Kräfte": 10}
+    assert r["gebundene_machtpunkte"] == {"Schattentänzer III": 10}
     d["selected_maechte"] = ["Licht/Dunkelheit"]
     assert "15 + 10 gebunden Machtpunkte" in generiere_statblock(d, load_setting("Savage Aventurien"), r)
 
 
-def test_alchemist_zaehlt_nur_einmal():
+@pytest.mark.parametrize("ah_bezahlt", [False, True])
+def test_klasse_alchemist_wird_zum_ah(ah_bezahlt):
     from app.services.talent_voraussetzungen import macht_kapazitaet
     from app.services.talent_wahlen import migriere_traditionen
 
     setting = load_setting("Savage Aventurien")
-    d = initialisiere_charakter_daten("A", "Savage Aventurien")
-    d["verbleibende_talente"] = 1
-    d = aktion("talent/waehlen", d, "Alchemist", ignoriere_pruefungen=True)["charakter_daten"]
+    d = {
+        "selected_talente": ["Alchemist", "AH (Alchemist)", "Entdeckung", "Meisteralchemist"],
+        "selected_handicaps": ["Behindernde_Rüstung_leicht"],
+        "talent_zahlungen": {"Alchemist": ["handicap_punkte"], "Entdeckung": ["slot"], "Meisteralchemist": ["slot"]},
+        "talent_effekte": {"Alchemist": [{"talente": ["AH (Alchemist)"], "handicaps": ["Behindernde_Rüstung_leicht"]}]},
+        "talent_wahlen": {"Entdeckung": [["Giftkunst"]]},
+    }
+    if ah_bezahlt:
+        d["talent_zahlungen"]["AH (Alchemist)"] = ["slot"]
+        d["talent_effekte"] = {"AH (Alchemist)": [{"handicaps": ["Materialkomponenten"]}]}
+        d["selected_handicaps"] = ["Materialkomponenten"]
+    assert migriere_traditionen(d, setting)
+    assert d["selected_talente"] == ["AH (Alchemist)"] and "talent_wahlen" not in d
+    assert d["selected_handicaps"] == ["Materialkomponenten"]
+    assert d["verbleibende_talente"] == 2
+    assert d.get("verbleibende_handicap_punkte", 0) == (2 if ah_bezahlt else 0)
+    assert d["talent_zahlungen"] == {"AH (Alchemist)": ["slot" if ah_bezahlt else "handicap_punkte"]}
     assert macht_kapazitaet(d, setting["talente"]) == (3, 15)
     assert not migriere_traditionen(d, setting)
-    # Altbestand ohne den AH bekommt ihn, ein bezahlter wird erstattet
-    alt = {"selected_talente": ["Alchemist"]}
-    assert migriere_traditionen(alt, setting)
-    assert macht_kapazitaet(alt, setting["talente"]) == (3, 15)
-    alt = {"selected_talente": ["AH (Alchemist)", "Alchemist"], "talent_zahlungen": {"AH (Alchemist)": ["slot"]},
-           "talent_effekte": {"AH (Alchemist)": [{"handicaps": ["Materialkomponenten"]}]}}
-    assert migriere_traditionen(alt, setting)
-    assert alt["selected_talente"] == ["Alchemist", "AH (Alchemist)"] and alt["verbleibende_talente"] == 1
-    assert "AH (Alchemist)" in alt["talent_effekte"]
-    assert not migriere_traditionen(alt, setting)
 
 
 def test_offenbarung_nur_einmal_und_grosse_gestrichen():

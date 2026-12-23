@@ -107,7 +107,7 @@ def test_mindestens_zwei_zaehlt_nur_dazugekaufte():
     auto = ["AH (Magier)", "Zauberbücher"]
     effekte = {"AH (Magier)": [{"talente": auto[1:]}]}
     assert fehlend("Gut vorbereitet", auto, talent_effekte=effekte)
-    assert not fehlend("Gut vorbereitet", [*auto, "Kraftfokus", "Kugelzauber"], talent_effekte=effekte)
+    assert not fehlend("Gut vorbereitet", [*auto, "Zauberspeicher", "Kraftlinienmagie"], talent_effekte=effekte)
 
 
 def test_verpflichtung_nur_schwer():

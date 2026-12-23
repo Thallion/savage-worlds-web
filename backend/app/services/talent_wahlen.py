@@ -356,6 +356,9 @@ GESTRICHEN = (
     # Bomben und Mutagene; übrig bleibt AH (Alchemist)
     "Entdeckung", "Fortgeschrittene Entdeckung", "Große Entdeckung",
     "Meisteralchemist", "Meisteralchemist II", "Meisteralchemist III",
+    # Artefaktkräfte sind Ausprägungen vorhandener Mächte
+    "Bindung des Stabes", "Fokus des Stabes", "Flammenschwert", "Kraftfokus",
+    "Kugelzauber", "Dolch des Druiden",
 )
 # Talente, die inzwischen kostenlos zu einem anderen gehören
 KOSTENLOS_DAZU = {

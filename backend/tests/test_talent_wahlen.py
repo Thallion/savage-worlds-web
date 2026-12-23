@@ -315,3 +315,41 @@ def test_migration_hexe_und_magier():
 
     pathfinder = {"selected_talente": ["AH (Magier)", "Arkane Verbindung"]}
     assert not migriere_traditionen(pathfinder, load_setting("Savage Pathfinder"))
+
+
+# --- Traditionsartefakte: Kräfte sind Ausprägungen, keine Talente ---
+
+ARTEFAKT_TALENTE = [
+    "Bindung des Stabes", "Fokus des Stabes", "Flammenschwert", "Kraftfokus",
+    "Kugelzauber", "Dolch des Druiden",
+]
+
+
+def test_artefaktkraefte_verweisen_auf_vorhandene_auspraegungen():
+    setting = load_setting("Savage Aventurien")
+    artefakte = {
+        n: a["beschreibung"] for n, a in setting["ausruestung"].items()
+        if a["kategorie"] == "Traditionsartefakt" and " -> " in a["beschreibung"] and n != "Lebensring"
+    }
+    assert len(artefakte) == 57
+    for name, text in artefakte.items():
+        for eintrag in text.split("beherrschen: ")[1].split(" · "):
+            kraft, macht = eintrag.split(" -> ")
+            namen = [a["name"] for a in setting["maechte"][macht]["auspraegungen"]]
+            assert any(n == kraft or n.startswith(f"{kraft} (") for n in namen), (name, eintrag)
+
+
+def test_migration_erstattet_artefakt_talente():
+    from app.services.talent_wahlen import migriere_traditionen
+
+    setting = load_setting("Savage Aventurien")
+    assert not set(ARTEFAKT_TALENTE) & set(setting["talente"])
+    d = {
+        "char_gen_completed": True,
+        "verbleibende_aufstiege": 1,
+        "selected_talente": ["AH (Magier)", *ARTEFAKT_TALENTE, "Zauberspeicher"],
+    }
+    assert migriere_traditionen(d, setting)
+    assert d["selected_talente"] == ["AH (Magier)", "Zauberspeicher"]
+    assert d["verbleibende_aufstiege"] == 1 + len(ARTEFAKT_TALENTE)
+    assert not migriere_traditionen(d, setting)

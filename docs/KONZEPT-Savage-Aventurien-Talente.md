@@ -1,6 +1,6 @@
 # Konzept: Talente in Savage Aventurien entschlacken
 
-Stand: 2026-12-23 · Status: **umgesetzt**, 477 → 423 Talente. Keine offenen Fehler
+Stand: 2026-12-23 · Status: **umgesetzt**, 477 → 417 Talente. Keine offenen Fehler
 
 Grundlage: Kodex der Magie, Kodex des Götterwirkens, Fantasy-Kompendium (FK), Savage Pathfinder (SWPF)
 und die ursprünglich 477 Talente in `backend/gamelogic/settings/Savage Aventurien.json`.
@@ -10,10 +10,11 @@ und die ursprünglich 477 Talente in `backend/gamelogic/settings/Savage Aventuri
 - **Umgesetzt:** Schule entfällt. Alle Klassenfassungen von „Bevorzugte Mächte“ sind **ein** Talent: drei eigene
   Mächte, gewählt per Dropdown. Mit den vier neuen Talenten und ohne die 18 Lebensring-Talente
   und Arkane Verbindung mit der Kirche Angrosch statt Großer Offenbarung, mit der Magischen Handlung und nach den Zusammenlegungen und Streichungen hat
-  die Liste jetzt 423 statt 477 Einträge.
+  die Liste jetzt 417 statt 477 Einträge.
 - **Umgesetzt:** Zauberspeicher ist ein Vorrat von 5 Machtpunkten (verbessert 10) für vorab gewirkte Zauber.
 - **Umgesetzt:** Ringzauber sind keine Talente mehr, sondern Ausprägungen vorhandener Mächte. Der Lebensring ist ein
   Traditionsartefakt wie jedes andere.
+- **Umgesetzt:** Auch die Kräfte aller anderen Traditionsartefakte sind Ausprägungen (Abschnitt 4.10).
 - Unabhängig davon gibt es **Fehler im Bestand** (Abschnitt 2). Die Voraussetzungen und die Ausrüstung sind behoben.
 
 **Leitprinzip: Bestehende Lösungen zuerst.** Für jede DSA-Idee gilt diese Reihenfolge:
@@ -117,7 +118,8 @@ Ein Talent kann jetzt eine Auswahl speichern:
 | 4.7 | Entdeckung, Fortgeschrittene und Große Entdeckung; Alchemist + AH (Alchemist) | nur **AH (Alchemist)** (umgesetzt); auch Meisteralchemist I–III entfällt | 7 |
 | 4.8 | Dubletten, siehe unten | jeweils ein Talent (umgesetzt) | 8 |
 | 4.9 | Zauberer, Volles Rohr! | gestrichen (umgesetzt) | 2 |
-| | | **Summe** | **58** |
+| 4.10 | Bindung des Stabes, Fokus des Stabes, Flammenschwert, Kraftfokus, Kugelzauber, Dolch des Druiden | **Ausprägungen** (umgesetzt) | 6 |
+| | | **Summe** | **64** |
 
 **4.3 Magische Handlung (umgesetzt, alle 50 Handlungen in `LISTE-Magische-Handlungen.md`)** (Anfänger, AH einer passenden Tradition, mehrfach wählbar). Der Kodex nutzt genau diesen
 Oberbegriff. Je Wahl erhältst du zwei Handlungen deiner Tradition; das Dropdown zeigt nur die eigenen:
@@ -135,7 +137,7 @@ Schelm, Zaubertänzer, Zibilja, Goblinzauberin und Runenschöpfer erstmals eigen
 
 **4.4 Kein Talent „Traditionsartefakt“ (verworfen).** Geplant war +1 auf die Arkane Fertigkeit, solange man das Artefakt
 hält. Als Dauerbonus ist das zu stark: Bei W8 mit Wildcard-Würfel steigen Erfolge von 81 auf 92 %, Steigerungen von 25 auf
-38 %. Es wäre ein Pflichttalent für alle. Aus demselben Grund entfällt *Arkane Verbindung* des Magiers (umgesetzt). Artefakte bleiben kostenlose Ausrüstung, an der einzelne Talente wie Zauberspeicher oder Flammenschwert hängen.
+38 %. Es wäre ein Pflichttalent für alle. Aus demselben Grund entfällt *Arkane Verbindung* des Magiers (umgesetzt). Artefakte bleiben kostenlose Ausrüstung, an der einzelne Talente wie der Zauberspeicher hängen.
 
 **4.5 Ringzauber sind Ausprägungen (umgesetzt).** Jeder Ringzauber nennt schon heute seine Macht. Der Geode lernt also die Macht
 und hakt die Ausprägung an, wie jeder andere Zauberer. Der Lebensring ist sein Traditionsartefakt; unzerbrechlich
@@ -179,6 +181,19 @@ sind dorthin gewandert.
 
 **4.9 Streichen:** Das FK nimmt das Talent *Zauberer* ausdrücklich heraus, weil freies Wechseln der Ausprägung
 Spezialisten verwässert. Das gilt für DSA-Zauber erst recht. *Volles Rohr!* setzt Waffen mit hoher Feuerrate voraus.
+
+**4.10 Traditionsartefakte sind Fluff (umgesetzt).** Wie beim Lebensring gibt ein Artefakt keine Mächte, es zeigt nur, wie der
+Zauber aussieht: Wer *Strahl* beherrscht, wirkt ihn als *Energiestrahl* aus dem Magierstab, mit normalen Kosten und normaler
+Probe. 337 Fähigkeiten wurden so zu 257 neuen Ausprägungen mit dem Artefakt im Namen.
+
+- Die Bindung ist keine Ausprägung mehr: Jedes Artefakt ist an seinen Träger gebunden und im normalen Gebrauch unzerbrechlich.
+- Gleiche Kräfte stehen nur einmal da, stärkere Stufen derselben Kraft sind zusammengelegt. Tägliche Gratiseffekte und
+  Dauerboni entfallen.
+- Zuordnungen, die nicht zum Text der Macht passten, sind berichtigt (z. B. Keulenwurf: Geschoss statt Telekinese;
+  *Segen* wirkt ein Jahr lang auf Gemeinschaften und passt deshalb nicht zu persönlichem Glück).
+- Kraftfokus gab einen W8 als Wild Die auf jede Zaubernprobe und entfällt aus demselben Grund wie die Arkane Verbindung (4.4).
+- Talente bleiben Zauberspeicher, Geweihter Fetisch und Knochenkeule. Die Astralspeicher-Haube der Kristallomanten entfällt,
+  weil sie den Zauberspeicher gedoppelt hätte.
 
 ## 5. Klassentalente aus Pathfinder und FK anpassen
 
@@ -245,7 +260,7 @@ Beide Tabellen, Holberker und Angrosch sind **umgesetzt**. Der Zwerg bleibt bewu
 | **Mirakel**: der genannte Bonus fehlt | +2 auf eine Probe, die zur Gottheit passt |
 | **Prophezeien**: nennt die Macht Weissagung | Macht Vision, einmal pro Tag |
 | **Große Offenbarung, Hex-Talente**: keine konkrete Regel | **Erledigt:** Große Offenbarung gestrichen, Hex-Talente in Magische Handlung (4.3) |
-| **Flammenschwert** (V): Schaden „VE+W8“, dazu laufende Kosten | Stä+W8, geführt oder schwebend, 2 MP für 5 Runden |
+| **Flammenschwert** (V): Schaden „VE+W8“, dazu laufende Kosten | **Erledigt:** gestrichen, jetzt Ausprägung von *Waffe verbessern* (4.10) |
 | **Aves, Ifirn**: nur eine Nischen-Sonderfertigkeit; Praios, Phex, Rondra und Kor erhalten vollwertige Talente | Aves zusätzlich Flink, Ifirn zusätzlich Tierempathie |
 
 **Völker** (Punkte nach Savage Worlds, Soll 2; grob gerechnet): Zwerg 4, Halbork 3, Mensch und Halbelf 2, Elf, Ork,
@@ -294,3 +309,4 @@ Entschieden:
 10. **Magische Handlung:** zwei Handlungen je Wahl, die erste kostenlos für Schelm, Goblinzauberin und Runenschöpfer. *Umgesetzt.*
 11. **Zusammenlegungen** 4.2, 4.8 und 4.9. *Umgesetzt.*
 12. **Mystische Kräfte, Entdeckung, Klasse Alchemist und Meisteralchemist** passen nicht zu Aventurien und entfallen. *Umgesetzt.*
+13. **Traditionsartefakte:** Kräfte sind Ausprägungen, sechs Talente entfallen (4.10). *Umgesetzt.*

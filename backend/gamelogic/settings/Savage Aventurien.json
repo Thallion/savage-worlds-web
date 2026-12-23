@@ -5692,21 +5692,6 @@
       "aktiv": true,
       "auswirkung": ""
     },
-    "Kugelzauber": {
-      "name": "Kugelzauber",
-      "kategorie": "Magier",
-      "rang": "A",
-      "voraussetzungen": [
-        "AH (Magier)",
-        "Zaubern (VER) W6"
-      ],
-      "beschreibung": "Der Magier kann eine Kristallkugel verzaubern: als Brennglas nutzen, Bilder der Umgebung aufnehmen und wiedergeben oder im Umkreis von VER × 10 m vor Untoten warnen (rotes Aufleuchten – je intensiver, desto näher die Untoten).",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
     "Mirakel": {
       "name": "Mirakel",
       "kategorie": "Geweihter",
@@ -6218,66 +6203,6 @@
       "aktiv": true,
       "auswirkung": ""
     },
-    "Dolch des Druiden": {
-      "name": "Dolch des Druiden",
-      "kategorie": "Druide",
-      "rang": "A",
-      "voraussetzungen": [
-        "AH (Druide, Geode)",
-        "Zaubern (WIL) W8"
-      ],
-      "beschreibung": "Der Vulkanglasdolch wird kalt bei dämonischer Präsenz, weist den Weg zu seinem Weiheort und zu günstigen Orten der Wildnis (+1 auf Überleben) und zeigt Kraftlinien an. Einmal pro Tag kann der Druide eine Erschöpfungsstufe heilen, wenn er den Dolch in die Erde steckt und ein kurzes Ritual ausführt.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Bindung des Stabes": {
-      "name": "Bindung des Stabes",
-      "kategorie": "Magier",
-      "rang": "A",
-      "voraussetzungen": [
-        "AH (Magier)",
-        "Magie & Sphärenkunde W4"
-      ],
-      "beschreibung": "Der Magier bindet sich rituell an seinen Magierstab. Der Stab wird so stabil wie eine gleich große Eisenstange. Mit einer Aktion Konzentration und einer Zaubernprobe kann er den Stab in ein 20 m langes Seil oder eine Fackel verwandeln (kostet 1 MP); die Rückverwandlung ist kostenlos.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Fokus des Stabes": {
-      "name": "Fokus des Stabes",
-      "kategorie": "Magier",
-      "rang": "F",
-      "voraussetzungen": [
-        "Bindung des Stabes",
-        "Magie & Sphärenkunde W8"
-      ],
-      "beschreibung": "Mit einer Aktion und einer Zaubernprobe halbiert oder verdoppelt der Magier die Länge seines Stabes. Der Stab zählt in jeder Form als Erweiterung der Reichweite Berührung. Zudem kann er ihn aus bis zu 100 m zu sich rufen – außer er wird mit mindestens der Kraft einer erwachsenen Hand festgehalten.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Flammenschwert": {
-      "name": "Flammenschwert",
-      "kategorie": "Magier",
-      "rang": "V",
-      "voraussetzungen": [
-        "Fokus des Stabes",
-        "Magie & Sphärenkunde W10"
-      ],
-      "beschreibung": "Mit einer Aktion, 2 Machtpunkten und einer Zaubernprobe verwandelt der Magier seinen Stab für 5 Runden in ein Flammenschwert: magische Waffe, Schaden Stä+W8, Feuer. Er führt es selbst oder lässt es schweben; dann bewegt es sich mit seiner Bewegungsweite und greift mit seinem Kämpfen-Wert an, statt dass er selbst angreift.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
     "Zauberspeicher": {
       "name": "Zauberspeicher",
       "kategorie": "Magier",
@@ -6301,21 +6226,6 @@
         "Zauberspeicher"
       ],
       "beschreibung": "Dein Zauberspeicher fasst Zauber im Wert von 10 statt 5 Machtpunkten.",
-      "neue_maechte": 0,
-      "machtpunkte": 0,
-      "ausgewaehlt": false,
-      "aktiv": true,
-      "auswirkung": ""
-    },
-    "Kraftfokus": {
-      "name": "Kraftfokus",
-      "kategorie": "Magier",
-      "rang": "V",
-      "voraussetzungen": [
-        "AH (Magier)",
-        "Zaubern (VER) W8"
-      ],
-      "beschreibung": "Solange der Magier seinen Zauberstab in der Hand hält, würfelt er einen W8 statt einen W6 als Wild Die auf seine Zaubernproben.",
       "neue_maechte": 0,
       "machtpunkte": 0,
       "ausgewaehlt": false,
@@ -8661,6 +8571,30 @@
         {
           "name": "Schimmernder Schild",
           "beschreibung": "Am Arm des Magiers entsteht ein schimmernder Schild, der sich nicht ablegen lässt und Angriffe erschwert."
+        },
+        {
+          "name": "Schutz der Löwin (Rondrakamm)",
+          "beschreibung": "Verleiht im Kampf eine bessere Parade."
+        },
+        {
+          "name": "Beistand der Unbesiegten (Rondrakamm)",
+          "beschreibung": "Rondras Beistand führt die Waffe auch dann noch in die Parade, wenn sie schon verfehlt schien."
+        },
+        {
+          "name": "Aura der Friedfertigkeit (Prisma, Eidechsenkleidung)",
+          "beschreibung": "Angriffe gegen den Träger werden erschwert."
+        },
+        {
+          "name": "Gegenwehr des Stabträgers (Avesstab)",
+          "beschreibung": "Verleiht im Kampf mit dem Stab eine bessere Parade."
+        },
+        {
+          "name": "Wall der Schilde (Walschild)",
+          "beschreibung": "Der Schild schützt den Geweihten und seine Verbündeten vor Beschuss."
+        },
+        {
+          "name": "Geschossschutz (Magierkugel)",
+          "beschreibung": "Schützt den Magier vor Fernkampfgeschossen."
         }
       ]
     },
@@ -8728,6 +8662,42 @@
         {
           "name": "Liturgieschild",
           "beschreibung": "Eine flimmernde Kuppel von 3 Schritt Radius fängt karmale Angriffe von außen ab."
+        },
+        {
+          "name": "Schutz wider Schadensmagie (Sonnenzepter)",
+          "beschreibung": "Verleiht zusätzlichen Schutz gegen magischen Schaden."
+        },
+        {
+          "name": "Bollwerk wider Zauberei (Sonnenzepter)",
+          "beschreibung": "Schwächt Zauber, die gegen den Geweihten gewirkt werden."
+        },
+        {
+          "name": "Wall gegen Schadensmagie (Buch der Schlange, Schlangenstab)",
+          "beschreibung": "Schwächt schadensverursachende Zauber gegen den Träger."
+        },
+        {
+          "name": "Beistand gegen Einflusszauberei (Buch der Schlange, Schlangenstab)",
+          "beschreibung": "Verbessert den Widerstand gegen beeinflussende Zauber."
+        },
+        {
+          "name": "Bollwerk gegen Magie (Buch der Schlange, Schlangenstab)",
+          "beschreibung": "Schwächt alle Zauber, die gegen den Träger gewirkt werden."
+        },
+        {
+          "name": "Bannzeichen wider Zauberei (Krallenkette)",
+          "beschreibung": "Verbessert den Widerstand gegen Magie."
+        },
+        {
+          "name": "Kugel des Zauberschutzes (Kristallkugel)",
+          "beschreibung": "Verbessert den Widerstand gegen Magie."
+        },
+        {
+          "name": "Schutz des Geistes (Echsenhaube)",
+          "beschreibung": "Schützt vor geistiger Beeinflussung."
+        },
+        {
+          "name": "Lied des Zauberschutzes (Seeleninstrument)",
+          "beschreibung": "Umgibt den Elfen mit magischem Schutz."
         }
       ]
     },
@@ -8807,6 +8777,22 @@
         {
           "name": "Oculus Astralis",
           "beschreibung": "Die normale Sicht des Zauberers wird um eine astrale Wahrnehmung ergänzt."
+        },
+        {
+          "name": "Fokus der Schattenwelt (Rabenschnabel)",
+          "beschreibung": "Lässt unsichtbare Wesen und Gegenstände sehen."
+        },
+        {
+          "name": "Allegorische Analyse (Zauberschale, Alchimistenschale)",
+          "beschreibung": "Deckt verborgene Zusammenhänge und Bedeutungen auf."
+        },
+        {
+          "name": "Unauffindbarer Inhalt (Schuppenbeutel)",
+          "beschreibung": "Verbirgt den Inhalt vor fremdem Zugriff."
+        },
+        {
+          "name": "Kraftlinien spüren (Druidendolch)",
+          "beschreibung": "Der Dolch zeigt Kraftlinien an."
         }
       ]
     },
@@ -9008,6 +8994,54 @@
         {
           "name": "Exposami",
           "beschreibung": "Der Zauberer nimmt Lebewesen ab Rattengröße als grünlich leuchtende Auren wahr, auch wenn sie verborgen sind."
+        },
+        {
+          "name": "Gespür für Geld (Mondamulett)",
+          "beschreibung": "Ermittelt, wie viel Geld eine Person bei sich trägt."
+        },
+        {
+          "name": "Sinn für den Wert (Mondamulett)",
+          "beschreibung": "Erspürt Falschgeld und gefälschte Scheine."
+        },
+        {
+          "name": "Pflanzensuche (Grüne Handschuhe, Eidechsenkleidung)",
+          "beschreibung": "Findet mehr Heilpflanzen als üblich."
+        },
+        {
+          "name": "Pflanzenerkennung (Grüne Handschuhe, Eidechsenkleidung)",
+          "beschreibung": "Erkennt durch Berührung das Anwendungsgebiet einer Pflanze."
+        },
+        {
+          "name": "Weg des Stabträgers (Avesstab)",
+          "beschreibung": "Zeigt an einer Weggabelung den kürzeren Weg zum Ziel an."
+        },
+        {
+          "name": "Gespür des Dolches (Druidendolch)",
+          "beschreibung": "Der Dolch spürt Wesen im Umkreis auf und wird bei dämonischer Präsenz kalt."
+        },
+        {
+          "name": "Wegweiser (Druidendolch)",
+          "beschreibung": "Der Dolch weist die Richtung zu seinem Weiheort oder einem anderen Ort."
+        },
+        {
+          "name": "Kräuterernte (Druidensichel)",
+          "beschreibung": "Findet beim Sammeln mehr Heilkräuter."
+        },
+        {
+          "name": "Übernatürlicher Wegweiser (Bannschwert)",
+          "beschreibung": "Spürt übernatürliche Wesen in der Nähe auf."
+        },
+        {
+          "name": "Aufmerksamer Wächter (Zauberschale)",
+          "beschreibung": "Lässt die Schale die Umgebung überwachen."
+        },
+        {
+          "name": "Trüffelsinn (Hauerkette)",
+          "beschreibung": "Erspürt verborgene Dinge in der Erde."
+        },
+        {
+          "name": "Warnendes Leuchten (Magierkugel)",
+          "beschreibung": "Die Kugel leuchtet rot, sobald Untote nahen; je näher sie sind, desto heller."
         }
       ]
     },
@@ -9026,6 +9060,14 @@
         {
           "name": "Blick durch fremde Augen",
           "beschreibung": "Der Zauberer ersetzt seine eigene Sicht durch jene des Ziels und sieht dadurch alles, was sich in dessen Blickfeld befindet."
+        },
+        {
+          "name": "Wachendes Auge (Kristallkugel)",
+          "beschreibung": "Überwacht selbstständig die Umgebung."
+        },
+        {
+          "name": "Spionierendes Spielzeug (Schelmenspielzeug)",
+          "beschreibung": "Schickt das Spielzeug aus, um die Umgebung auszukundschaften."
         }
       ]
     },
@@ -9085,6 +9127,18 @@
         {
           "name": "Hexenknoten",
           "beschreibung": "Eine eingebildete Barriere, die jedes Opfer anders sieht, etwa als Abgrund oder Feuerwand. Wirkt nur auf Kulturschaffende."
+        },
+        {
+          "name": "Eisberg (Knochenkeule)",
+          "beschreibung": "Errichtet eine schützende Eisbarriere."
+        },
+        {
+          "name": "Kugelbarriere (Magierkugel)",
+          "beschreibung": "Errichtet eine schützende magische Barriere."
+        },
+        {
+          "name": "Magischer Schutzwall (Zauberkugel)",
+          "beschreibung": "Errichtet eine schützende Barriere."
         }
       ]
     },
@@ -9156,6 +9210,34 @@
         {
           "name": "Bärenruhe",
           "beschreibung": "Versetzt ein freiwilliges Ziel für Tage in tiefen Schlaf; Gifte, Krankheiten und Zustände ruhen so lange."
+        },
+        {
+          "name": "Messer der Kälte (Firunsmesser)",
+          "beschreibung": "Fügt dem Getroffenen eine lähmende Unterkühlung zu."
+        },
+        {
+          "name": "Schmerzhafter Hieb (Korspieß)",
+          "beschreibung": "Verzichtet auf Schaden und fügt dem Opfer stattdessen Schmerz zu."
+        },
+        {
+          "name": "Rausch der Lustbarkeiten (Widderkeule)",
+          "beschreibung": "Lässt ein Rauschmittel stärker benommen machen."
+        },
+        {
+          "name": "Paralysierendes Schwert (Bannschwert)",
+          "beschreibung": "Lähmt ein getroffenes Ziel."
+        },
+        {
+          "name": "Zunge lähmen (Hauerkette)",
+          "beschreibung": "Lähmt einem Ziel die Zunge, sodass es nicht sprechen kann."
+        },
+        {
+          "name": "Beleidigungen (Schelmenspielzeug)",
+          "beschreibung": "Verspottet ein Ziel, sodass es benommen wird."
+        },
+        {
+          "name": "Ohrenbetäubender Klang (Zauberinstrument)",
+          "beschreibung": "Ein lauter Klang betäubt die Zuhörer."
         }
       ]
     },
@@ -9277,7 +9359,7 @@
         },
         {
           "name": "Mondsicht",
-          "beschreibung": "Beleuchtungsabzüge durch Dunkelheit werden deutlich verringert."
+          "beschreibung": "Beleuchtungsabzüge durch Dunkelheit werden deutlich verringert. (Auch als Artefaktkraft: Knochenkeule.)"
         },
         {
           "name": "Sicht in der Dunkelheit",
@@ -9290,6 +9372,10 @@
         {
           "name": "Golgaris Zwielicht",
           "beschreibung": "Wenn der Geweihte die Augen wieder öffnet, ist die Welt für ihn in graues Zwielicht getaucht."
+        },
+        {
+          "name": "Sicht im Dunkeln (Druidendolch)",
+          "beschreibung": "Verleiht Sicht in der Dunkelheit."
         }
       ]
     },
@@ -9607,6 +9693,106 @@
         {
           "name": "Stärkungssegen",
           "beschreibung": "Vertreibt Mattigkeit und hilft dem Gesegneten einmal, sich zu beherrschen und durchzuhalten."
+        },
+        {
+          "name": "Expertenwissen (Buch der Schlange)",
+          "beschreibung": "Das Buch hilft bei Aufgaben im Wissensgebiet, dem sich der Geweihte verschrieben hat."
+        },
+        {
+          "name": "Klinge des Pirschers (Firunsmesser)",
+          "beschreibung": "Verleiht bei der Jagd ein besonderes Geschick im Umgang mit Tieren."
+        },
+        {
+          "name": "Freiheitsdrang (Prisma)",
+          "beschreibung": "Verleiht besondere Überzeugungskraft bei öffentlichen Reden."
+        },
+        {
+          "name": "Glück des Fuchses (Mondamulett)",
+          "beschreibung": "Phexens Glück hilft dem Träger bei seinem Vorhaben."
+        },
+        {
+          "name": "Schleier der Verführung (Roter Schleier)",
+          "beschreibung": "Der Schleier lässt den Träger begehrenswert wirken und hilft im gesellschaftlichen Umgang."
+        },
+        {
+          "name": "Glückskind (Avesstab)",
+          "beschreibung": "Das Glück des Wanderers begleitet das Ziel bei seinem Vorhaben."
+        },
+        {
+          "name": "Verteidigungslücke (Korspieß)",
+          "beschreibung": "Verzichtet auf Schaden und senkt stattdessen die Verteidigung des Ziels."
+        },
+        {
+          "name": "Wissensdurst (Einhornstirnband)",
+          "beschreibung": "Das Stirnband schärft das Verständnis für ein Wissensgebiet und hilft beim Nachforschen."
+        },
+        {
+          "name": "Zweiter Anlauf (Einhornstirnband)",
+          "beschreibung": "Nach einem Fehlschlag gelingt die Wissensaufgabe im nächsten Versuch leichter."
+        },
+        {
+          "name": "Weisheit des Lehrers (Einhornstirnband)",
+          "beschreibung": "Ein zuhörender Schüler begreift den Lehrstoff leichter und löst geistige Aufgaben besser."
+        },
+        {
+          "name": "Verführung des Widders (Widderkeule)",
+          "beschreibung": "Die Keule erleichtert das Verführen und Überreden."
+        },
+        {
+          "name": "Stich der Stärkung (Marbodolch)",
+          "beschreibung": "Selbstverletzung verleiht einen Bonus auf eine körperliche Aufgabe."
+        },
+        {
+          "name": "Tierische Kraft (Knochenkeule)",
+          "beschreibung": "Verleiht tierische Stärke und vertreibt Benommenheit."
+        },
+        {
+          "name": "Jaguarkraft (Knochenkeule)",
+          "beschreibung": "Verleiht die Kraft und Schnelligkeit eines Jaguars."
+        },
+        {
+          "name": "Stärkung der Sonne (Knochenkeule)",
+          "beschreibung": "Stärkt den Schamanen mit der Kraft der Sonne."
+        },
+        {
+          "name": "Wolfskraft (Knochenkeule)",
+          "beschreibung": "Verleiht die Kraft und Sinne eines Wolfes."
+        },
+        {
+          "name": "Wasser der Vorbereitung (Muschelhorn)",
+          "beschreibung": "Das Wasser aus dem Horn hilft bei der nächsten Aufgabe."
+        },
+        {
+          "name": "Kraft aus der Erde (Druidendolch)",
+          "beschreibung": "Verleiht dem Druiden zusätzliche körperliche Kraft."
+        },
+        {
+          "name": "Schweinekraft (Goblinkeule)",
+          "beschreibung": "Verleiht der Zauberin tierische Kraft."
+        },
+        {
+          "name": "Krafttrank (Hexenkessel)",
+          "beschreibung": "Ein Gebräu steigert die Kräfte des Trinkenden."
+        },
+        {
+          "name": "Merkmalsverstärkung (Echsenhaube)",
+          "beschreibung": "Die Haube schärft den Geist des Trägers für seine Zauberei."
+        },
+        {
+          "name": "Publikumsliebling (Narrenkappe)",
+          "beschreibung": "Macht den Träger bei anderen beliebt."
+        },
+        {
+          "name": "Verführerische Gewandung (Zauberkleidung)",
+          "beschreibung": "Macht die Trägerin besonders verführerisch."
+        },
+        {
+          "name": "Weisheit der Schrift (Sippenchronik)",
+          "beschreibung": "Verleiht Zugriff auf das gesammelte Wissen der Sippe."
+        },
+        {
+          "name": "Melodie der Kunstfertigkeit (Seeleninstrument)",
+          "beschreibung": "Verbessert das handwerkliche Geschick."
         }
       ]
     },
@@ -9794,6 +9980,34 @@
         {
           "name": "Regenkontrolle",
           "beschreibung": "Ruft Regenwolken herbei; der Geweihte kann den trinkbaren Regen jederzeit unterbrechen. (SW-Modifikator: Wetter.)"
+        },
+        {
+          "name": "Kontrolle des Wassers (Efferdbart)",
+          "beschreibung": "Formt eine kleine Wassermenge frei nach Wunsch."
+        },
+        {
+          "name": "Kontrolle der Welle (Efferdbart)",
+          "beschreibung": "Ruft eine Welle, die Wesen umreißt und Gegenstände beschädigt."
+        },
+        {
+          "name": "Messer des Eises (Firunsmesser)",
+          "beschreibung": "Schneidet mühelos durch Eis."
+        },
+        {
+          "name": "Erdbeben-Schlag (Ingerimmshammer)",
+          "beschreibung": "Erzeugt ein kleines Erdbeben, das ein Wesen zu Boden wirft."
+        },
+        {
+          "name": "Bebende Erde (Angroschanhänger)",
+          "beschreibung": "Erzeugt ein kleines Erdbeben, das ein Wesen zu Boden wirft."
+        },
+        {
+          "name": "Schnitt durch Stein (Druidensichel)",
+          "beschreibung": "Schneidet mühelos durch Fels und Stein."
+        },
+        {
+          "name": "Feuer und Eis (Zauberschale, Alchimistenschale)",
+          "beschreibung": "Entfesselt elementare Kräfte von Feuer und Eis."
         }
       ]
     },
@@ -9885,6 +10099,18 @@
         {
           "name": "Gleichklang des Geistes",
           "beschreibung": "Durch diese Liturgie ist es möglich, die Gefühle eines anderen Menschen zu lesen und zu ergründen."
+        },
+        {
+          "name": "Wille zur Wahrheit (Sonnenzepter)",
+          "beschreibung": "Dem Geweihten kann man kaum etwas vormachen; Lügen verraten sich. (SW-Modifikator: Wahrheit.)"
+        },
+        {
+          "name": "Ehrliche Geschäfte (Mondamulett)",
+          "beschreibung": "Erschwert in einem Umkreis unehrliche Geschäfte."
+        },
+        {
+          "name": "Emotionsübernahme (Zauberinstrument)",
+          "beschreibung": "Beeinflusst die Gefühle der Zuhörer."
         }
       ]
     },
@@ -9916,6 +10142,14 @@
         {
           "name": "Gebet des kristallklaren Blicks",
           "beschreibung": "Nach dem Sprung kann der Geweihte bis zu Schritt weit selbst durch trübstes Wasser klar sehen."
+        },
+        {
+          "name": "Fernbild (Kristallkugel)",
+          "beschreibung": "Zeigt Bilder von einem weit entfernten Ort."
+        },
+        {
+          "name": "Kugel des Hellsehers (Zauberkugel)",
+          "beschreibung": "Zeigt Bilder ferner Orte."
         }
       ]
     },
@@ -10012,6 +10246,26 @@
         {
           "name": "Windhose",
           "beschreibung": "Eine Windhose von 3 Schritt Radius reißt alle in ihr zu Boden, schleift sie mit und verletzt sie."
+        },
+        {
+          "name": "Fliegende Steine (Angroschanhänger, Knochenkeule)",
+          "beschreibung": "Wirbelt lose Steine umher, die Umstehende verletzen."
+        },
+        {
+          "name": "Sturmhorn (Muschelhorn)",
+          "beschreibung": "Ein Hornstoß wirft ein Ziel zurück und macht es taub und liegend."
+        },
+        {
+          "name": "Druckwelle (Magierstab)",
+          "beschreibung": "Stößt eine Druckwelle aus, die Umstehende trifft."
+        },
+        {
+          "name": "Wirbelsteine (Goblinkeule)",
+          "beschreibung": "Wirbelt Steine umher, die Umstehende verletzen."
+        },
+        {
+          "name": "Hagelschlag (Hauerkette)",
+          "beschreibung": "Lässt Hagel auf einen Bereich niedergehen."
         }
       ]
     },
@@ -10046,11 +10300,15 @@
         },
         {
           "name": "Hexenflug",
-          "beschreibung": "Das verzauberte Fluggerät, meist ein Besen, trägt die Hexe durch die Luft."
+          "beschreibung": "Das verzauberte Fluggerät, meist ein Besen, trägt die Hexe durch die Luft. (Auch als Artefaktkraft: Fluggerät.)"
         },
         {
           "name": "Launen des Windes",
           "beschreibung": "Der Geode wird schwerelos und lässt sich vom Wind tragen."
+        },
+        {
+          "name": "Sprung mit dem Dreizack (Efferdbart)",
+          "beschreibung": "Nutzt den Dreizack als Sprunghilfe für größere Distanzen."
         }
       ]
     },
@@ -10121,6 +10379,22 @@
         {
           "name": "Exkommunikation",
           "beschreibung": "Durch diese Liturgie wird eine Person aus der Zwölfgöttlichen Gemeinschaft ausgeschlossen."
+        },
+        {
+          "name": "Fluch der Pestilenz (Krallenkette)",
+          "beschreibung": "Belegt ein Opfer mit einem Krankheitsfluch."
+        },
+        {
+          "name": "Todesfluch (Hauerkette)",
+          "beschreibung": "Belegt ein Opfer mit einem tödlichen Fluch."
+        },
+        {
+          "name": "Giftgebräu (Hexenkessel)",
+          "beschreibung": "Braut ein wirksames Gift."
+        },
+        {
+          "name": "Unheilvoller Inhalt (Schuppenbeutel)",
+          "beschreibung": "Belegt einen unbefugten Greifer mit einem Fluch."
         }
       ]
     },
@@ -10180,6 +10454,26 @@
         {
           "name": "Bishdariels Warnung",
           "beschreibung": "Schreckliche Träume warnen einen Frevler und mahnen ihn zur Umkehr."
+        },
+        {
+          "name": "Zepter der Furcht (Sonnenzepter)",
+          "beschreibung": "Lässt einen Dämon oder Daimoniden aus der Ferne von Furcht ergreifen."
+        },
+        {
+          "name": "Hammer der Furcht (Rabenschnabel)",
+          "beschreibung": "Lässt einen Geist oder Untoten aus der Ferne von Furcht ergreifen."
+        },
+        {
+          "name": "Wall der Angst (Walschild)",
+          "beschreibung": "Jagt Dämonen und Meeresungeheuern Furcht ein."
+        },
+        {
+          "name": "Angsteinflößendes Tier (Widderkeule)",
+          "beschreibung": "Lässt ein Ziel aus der Nähe von Furcht ergreifen."
+        },
+        {
+          "name": "Stich der Furcht (Marbodolch)",
+          "beschreibung": "Verzichtet auf einen Teil des Schadens und jagt dem Opfer stattdessen Furcht ein."
         }
       ]
     },
@@ -10239,6 +10533,10 @@
         {
           "name": "Borons süsse Gnade",
           "beschreibung": "Mittels dieser Liturgie kann der Priester einer Person die Erinnerung an bestimmte Ereignisse, erlernte Fähigkeiten und ganze Wissensbereiche nehmen."
+        },
+        {
+          "name": "Nebel der Erinnerung (Trinkhorn)",
+          "beschreibung": "Lässt ein Ziel Erinnerungen vergessen."
         }
       ]
     },
@@ -10325,6 +10623,14 @@
         {
           "name": "Elfenstimme",
           "beschreibung": "Das Ziel vernimmt in seinem Geist vom Zauberer gewählte akustische Signale, beispielsweise gesprochene Worte oder eine Melodie."
+        },
+        {
+          "name": "Band des Umsorgens (Gänsebeutel)",
+          "beschreibung": "Zwei Beschenkte spüren über weite Entfernung, ob der andere verletzt ist."
+        },
+        {
+          "name": "Kommunikation (Zauberkugel)",
+          "beschreibung": "Ermöglicht Verständigung über die Ferne."
         }
       ]
     },
@@ -10419,6 +10725,18 @@
         {
           "name": "Applicatus",
           "beschreibung": "Bindet einen Zauberspruch an einen Gegenstand; ein festgelegtes Wort löst ihn einmalig aus."
+        },
+        {
+          "name": "Sättigende Mahlzeit (Gänsebeutel)",
+          "beschreibung": "Im Beutel erscheint eine Mahlzeit, mit Steigerung eine vollwertige Tagesration."
+        },
+        {
+          "name": "Ewige Wegzehrung (Schuppenbeutel)",
+          "beschreibung": "Im Beutel findet sich Nahrung."
+        },
+        {
+          "name": "Geräumige Kappe (Narrenkappe)",
+          "beschreibung": "Verstaut weit mehr, als ihre Größe vermuten lässt."
         }
       ]
     },
@@ -10462,6 +10780,18 @@
         {
           "name": "Zunge betäuben",
           "beschreibung": "Lähmt Zunge und Lippen des Opfers, sodass es nicht verständlich sprechen kann."
+        },
+        {
+          "name": "Lautlos wie ein Schatten (Mondamulett)",
+          "beschreibung": "Vermeidet auffällige Geräusche beim Schleichen."
+        },
+        {
+          "name": "Donnerndes Horn (Muschelhorn)",
+          "beschreibung": "Ein Hornstoß ist weithin als Warnung oder Hilferuf zu hören."
+        },
+        {
+          "name": "Hilferuf (Zauberinstrument)",
+          "beschreibung": "Ein Klang ist weithin als Ruf zu hören."
         }
       ]
     },
@@ -10565,6 +10895,34 @@
         {
           "name": "Windhose",
           "beschreibung": "Weht Steine und Äste mit großer Wucht auf einen Feind und bremst ihn. (SW-Modifikatoren: Schaden, Bremsen.)"
+        },
+        {
+          "name": "Keulenwurf (Knochenkeule, Goblinkeule)",
+          "beschreibung": "Die Keule trifft ein Ziel aus der Ferne und kehrt zurück."
+        },
+        {
+          "name": "Erfrierung verursachen (Knochenkeule)",
+          "beschreibung": "Fügt einem Ziel Kälteschaden und Erfrierungen zu."
+        },
+        {
+          "name": "Giftbiss (Schlangenstab)",
+          "beschreibung": "Vergiftet ein Ziel aus kurzer Distanz."
+        },
+        {
+          "name": "Flug des Dolches (Druidendolch)",
+          "beschreibung": "Der Dolch fliegt selbstständig auf einen Gegner zu."
+        },
+        {
+          "name": "Brennglas (Magierkugel, Kristallkugel)",
+          "beschreibung": "Bündelt Licht zu einem brennenden Strahl gegen ein Ziel."
+        },
+        {
+          "name": "Funkenregen (Zauberkugel)",
+          "beschreibung": "Versprüht verletzende Funken auf ein Ziel."
+        },
+        {
+          "name": "Giftiges Metall (Alchimistenschale)",
+          "beschreibung": "Schleudert ätzendes oder giftiges Metall auf ein Ziel."
         }
       ]
     },
@@ -10780,6 +11138,10 @@
         {
           "name": "Reinheit der Lohe",
           "beschreibung": "Der Elf wird für Wochen zu reinem Feuer. Er altert nicht, kann nichts tun und erinnert sich an nichts."
+        },
+        {
+          "name": "Tierwandlung (Magierstab)",
+          "beschreibung": "Der Magier verwandelt sich in ein Tier; sein Stab geht in der neuen Gestalt auf."
         }
       ]
     },
@@ -11045,6 +11407,62 @@
         {
           "name": "Marbidenmacht",
           "beschreibung": "Die Marbopriesterin trinkt freiwillig gespendetes Blut und heilt damit ihre eigenen Wunden."
+        },
+        {
+          "name": "Kräftigende Mahlzeit (Gänsebeutel)",
+          "beschreibung": "Die Speise verbessert die Genesung des Essenden."
+        },
+        {
+          "name": "Bund der Heilung (Gänsebeutel)",
+          "beschreibung": "Überträgt im Schlaf geheilte Lebenskraft auf den Partner."
+        },
+        {
+          "name": "Seuchenhandschuh (Grüne Handschuhe)",
+          "beschreibung": "Senkt das Ansteckungsrisiko bei der Pflege Kranker."
+        },
+        {
+          "name": "Genesungshandschuh (Grüne Handschuhe)",
+          "beschreibung": "Lässt eine Krankheit einen milderen Verlauf nehmen."
+        },
+        {
+          "name": "Heilerhandschuh (Grüne Handschuhe)",
+          "beschreibung": "Verhindert Wundfieber und fördert die Genesung."
+        },
+        {
+          "name": "Schleier der Träume (Roter Schleier)",
+          "beschreibung": "Beeinflusst die Träume eines Schlafenden und verbessert seine Genesung."
+        },
+        {
+          "name": "Stich der Vampirin (Marbodolch)",
+          "beschreibung": "Der verursachte Schaden heilt den Geweihten."
+        },
+        {
+          "name": "Heilung der Gefährten (Knochenkeule)",
+          "beschreibung": "Heilt einen Gefährten durch Berührung."
+        },
+        {
+          "name": "Rottenheilung (Goblinkeule)",
+          "beschreibung": "Heilt mehrere Verbündete zugleich. (SW-Modifikator: Massenheilung.)"
+        },
+        {
+          "name": "Heilsüppchen (Hexenkessel)",
+          "beschreibung": "Ein gebrauter Sud heilt Verletzungen."
+        },
+        {
+          "name": "Machtvolle Tränke (Alchimistenschale)",
+          "beschreibung": "Braut wirksame heilende Tränke."
+        },
+        {
+          "name": "Ögnirs Gelage (Trinkhorn)",
+          "beschreibung": "Ein zauberhaftes Gelage stärkt und heilt die Gäste."
+        },
+        {
+          "name": "Gewand der Heilung (Zauberkleidung)",
+          "beschreibung": "Heilt die Trägerin oder einen Berührten."
+        },
+        {
+          "name": "Heilungswissen (Sippenchronik)",
+          "beschreibung": "Heilt Verletzte mit überliefertem Wissen."
         }
       ]
     },
@@ -11136,6 +11554,26 @@
         {
           "name": "Aureolus",
           "beschreibung": "Überzieht einen Gegenstand mit Glanz, sodass er wertvoller wirkt. Käufer können den Betrug später bemerken."
+        },
+        {
+          "name": "Licht des Prismas (Prisma)",
+          "beschreibung": "Faszinierendes Licht- und Farbenspiel, das die Zuversicht stärkt."
+        },
+        {
+          "name": "Bilderspiel (Kristallkugel, Magierkugel)",
+          "beschreibung": "Erzeugt täuschende Bilder und Trugbilder."
+        },
+        {
+          "name": "Kugel des Illusionisten (Zauberkugel)",
+          "beschreibung": "Erschafft täuschend echte Illusionen."
+        },
+        {
+          "name": "Klangillusion (Zauberinstrument)",
+          "beschreibung": "Erzeugt täuschende Klänge und Trugbilder."
+        },
+        {
+          "name": "Faszinierende Kleidung (Zauberkleidung)",
+          "beschreibung": "Zieht die Blicke auf sich und fasziniert die Zuschauer."
         }
       ]
     },
@@ -11267,6 +11705,30 @@
         {
           "name": "Geist des Strategen",
           "beschreibung": "Gefährten der Priesterin handeln schneller und kommen leichter in eine günstige Position."
+        },
+        {
+          "name": "Blitz-Schlag (Rondrakamm)",
+          "beschreibung": "Nach einer Kraftprobe führt der Geweihte seinen Angriff schnell wie ein Blitz."
+        },
+        {
+          "name": "Kraftvoller Vorstoß (Walschild)",
+          "beschreibung": "Der Schild führt die Verbündeten in einen kraftvollen Vorstoß."
+        },
+        {
+          "name": "Treibendes Horn (Muschelhorn)",
+          "beschreibung": "Der Klang des Horns treibt Verbündete zum Angriff."
+        },
+        {
+          "name": "Mutiges Grunzen (Schweinetrommel)",
+          "beschreibung": "Verleiht Verbündeten Mut und Kampfkraft."
+        },
+        {
+          "name": "Stärkung der Kampfgefährten (Zauberinstrument)",
+          "beschreibung": "Verleiht Verbündeten Mut und Kampfkraft."
+        },
+        {
+          "name": "Heldenrausch (Trinkhorn)",
+          "beschreibung": "Versetzt Verbündete in einen kämpferischen Rausch."
         }
       ]
     },
@@ -11334,6 +11796,30 @@
         {
           "name": "Nebelschwaden",
           "beschreibung": "Weitläufiger Nebel, den kein Licht durchdringt. Die Geweihte selbst sieht ungehindert."
+        },
+        {
+          "name": "Licht des Götterfürsten (Sonnenzepter)",
+          "beschreibung": "Leuchtet wie eine Fackel, gilt als Sonnenlicht und mindert Dunkelheit."
+        },
+        {
+          "name": "Licht des Madamals (Mondamulett)",
+          "beschreibung": "Leuchtet wie eine Kerze, sichtbar nur für den Geweihten und Benannte."
+        },
+        {
+          "name": "Ewige Flamme (Magierstab)",
+          "beschreibung": "Die Spitze des Stabes brennt als Fackel, ohne den Stab zu verzehren."
+        },
+        {
+          "name": "Lichtstrahl (Magierkugel)",
+          "beschreibung": "Wirft einen gebündelten Lichtstrahl."
+        },
+        {
+          "name": "Leuchtfeuer (Zauberstecken)",
+          "beschreibung": "Lässt den Stecken hell leuchten."
+        },
+        {
+          "name": "Leuchtende Schale (Alchimistenschale)",
+          "beschreibung": "Lässt die Schale als Lichtquelle leuchten."
         }
       ]
     },
@@ -11413,6 +11899,50 @@
         {
           "name": "Ängste Lindern",
           "beschreibung": "Mit diesem Zauberspruch wird Furcht (auch Angeschlagen durch Furcht) sofort genommen, unabhängig von der Ursache."
+        },
+        {
+          "name": "Brot der Erfrischung (Gänsebeutel)",
+          "beschreibung": "Geteiltes Brot lindert bei beiden Erschöpfung."
+        },
+        {
+          "name": "Fokus der Seelenstärke (Rabenschnabel)",
+          "beschreibung": "Verringert die Wirkung erlittener Furcht."
+        },
+        {
+          "name": "Freiheit des Lichts (Prisma)",
+          "beschreibung": "Befreit einen Getroffenen von Furcht, Lähmung oder Verwirrung."
+        },
+        {
+          "name": "Erholsamer Schlaf (Ifirnsmantel, Eidechsenkleidung)",
+          "beschreibung": "Verhindert Genesungsabzüge durch eine schlechte Umgebung."
+        },
+        {
+          "name": "Kampfesmut (Korspieß)",
+          "beschreibung": "Unterdrückt bei Verbündeten im Umkreis Furcht oder Schmerz."
+        },
+        {
+          "name": "Rausch der Keule (Widderkeule)",
+          "beschreibung": "Tauscht bei einer Berührung Benommenheit gegen Schmerz oder umgekehrt."
+        },
+        {
+          "name": "Langanhaltender Rausch (Widderkeule)",
+          "beschreibung": "Nimmt einem anderen Benommenheit ab und überträgt sie auf sich."
+        },
+        {
+          "name": "Wasser der Klarheit (Muschelhorn)",
+          "beschreibung": "Trinken befreit von Verwirrung und Furcht."
+        },
+        {
+          "name": "Trösten (Schelmenspielzeug)",
+          "beschreibung": "Spendet einem anderen Trost und lindert Leid."
+        },
+        {
+          "name": "Sorgenlied (Seeleninstrument)",
+          "beschreibung": "Lindert Kummer und Leid eines Zuhörers."
+        },
+        {
+          "name": "Erholung aus der Erde (Druidendolch)",
+          "beschreibung": "Der Druide steckt den Dolch in die Erde und schöpft daraus neue Kraft."
         }
       ]
     },
@@ -11443,6 +11973,10 @@
         {
           "name": "Purgation",
           "beschreibung": "Die Liturgie dient zum Ausbrennen von magischen Kräften."
+        },
+        {
+          "name": "Magieentzug (Knochenkeule)",
+          "beschreibung": "Entzieht dem Ziel bei Berührung oder Treffer Magiepunkte."
         }
       ]
     },
@@ -11518,6 +12052,18 @@
         {
           "name": "Zwingtanz",
           "beschreibung": "Durch den Zauberspruch ist das Opfer dazu gezwungen, unkontrolliert zu tanzen."
+        },
+        {
+          "name": "Hammer des Schutzes (Rabenschnabel)",
+          "beschreibung": "Fordert einen Untoten heraus, sodass er nur noch den Geweihten angreift."
+        },
+        {
+          "name": "Schweinetanz (Schweinetrommel)",
+          "beschreibung": "Zwingt ein Ziel zu unfreiwilligen Bewegungen."
+        },
+        {
+          "name": "Mir nach! (Narrenkappe)",
+          "beschreibung": "Zwingt ein Ziel, dem Schelm zu folgen."
         }
       ]
     },
@@ -11553,6 +12099,14 @@
         {
           "name": "Gifthaut",
           "beschreibung": "Eine ölige Giftschicht auf der Haut der Hexe schadet allen, die sie im Handgemenge berührt."
+        },
+        {
+          "name": "Blütenregen (Prisma)",
+          "beschreibung": "Blüten verletzen Chimären, Daimoniden und Dämonen im Umkreis."
+        },
+        {
+          "name": "Hitzewall (Angroschanhänger)",
+          "beschreibung": "Umgibt sich mit einem Hitzebereich, der Angreifer abwehrt."
         }
       ]
     },
@@ -11584,6 +12138,10 @@
         {
           "name": "Schlaf",
           "beschreibung": "Der Borongeweihte lässt das Ziel einschlafen; nur Lärm oder kräftiges Rütteln weckt es."
+        },
+        {
+          "name": "Stich des Scheintods (Marbodolch)",
+          "beschreibung": "Versetzt ein Ziel in einen mehrstündigen, komatösen Schlaf."
         }
       ]
     },
@@ -11638,7 +12196,7 @@
         },
         {
           "name": "Eidechsenhaut",
-          "beschreibung": "Die Haut der Zielperson verdickt sich und ähnelt immer mehr der Schuppenhaut einer Eidechse."
+          "beschreibung": "Die Haut der Zielperson verdickt sich und ähnelt immer mehr der Schuppenhaut einer Eidechse. (Auch als Artefaktkraft: Prisma, Eidechsenkleidung.)"
         },
         {
           "name": "Goldene Rüstung",
@@ -11679,6 +12237,50 @@
         {
           "name": "Steinhaut",
           "beschreibung": "Eine Schicht aus Stein überzieht die Haut des Geweihten und wirkt zusätzlich zur Rüstung."
+        },
+        {
+          "name": "Schutz wider Unheiliges (Rondrakamm)",
+          "beschreibung": "Verleiht besseren Schutz gegen Dämonen und Daimoniden."
+        },
+        {
+          "name": "Schleier der Unempfindlichkeit (Roter Schleier)",
+          "beschreibung": "Der Schleier fängt einen Teil der Wucht erlittener Treffer ab."
+        },
+        {
+          "name": "Jägermantel (Ifirnsmantel)",
+          "beschreibung": "Verleiht besseren Schutz gegen Wildtiere."
+        },
+        {
+          "name": "Eishaut (Knochenkeule)",
+          "beschreibung": "Umgibt den Schamanen mit schützendem Eis."
+        },
+        {
+          "name": "Schlangenhaut (Schlangenstab)",
+          "beschreibung": "Verleiht spürbaren Rüstungsschutz, mit anderer Rüstung kombinierbar."
+        },
+        {
+          "name": "Schutz des Rudels (Krallenkette)",
+          "beschreibung": "Verleiht Verbündeten besseren Schutz."
+        },
+        {
+          "name": "Borkenhaut (Druidendolch)",
+          "beschreibung": "Umgibt den Druiden mit rindenartiger Schutzhaut."
+        },
+        {
+          "name": "Schutz der Muttersau (Hauerkette)",
+          "beschreibung": "Verleiht besseren Schutz."
+        },
+        {
+          "name": "Schutzsalbe (Hexenkessel)",
+          "beschreibung": "Eine Salbe verleiht besseren Schutz."
+        },
+        {
+          "name": "Schutzgewand (Zauberkleidung)",
+          "beschreibung": "Verleiht der Trägerin besseren Schutz."
+        },
+        {
+          "name": "Wind des Schutzes (Sippenchronik)",
+          "beschreibung": "Umgibt einen Schützling mit schützendem Wind."
         }
       ]
     },
@@ -11778,6 +12380,38 @@
         {
           "name": "Unterwasseratmung",
           "beschreibung": "Die Geweihte atmet Luft und Wasser gleichermaßen."
+        },
+        {
+          "name": "Messer des Frosts (Firunsmesser)",
+          "beschreibung": "Schützt den Geweihten vor dem Fortschreiten von Unterkühlung."
+        },
+        {
+          "name": "Brandschutz (Ingerimmshammer)",
+          "beschreibung": "Verringert bei einer gewählten Person den Schaden durch Flammen."
+        },
+        {
+          "name": "Schleier der Reinheit (Roter Schleier)",
+          "beschreibung": "Regen, Sonnenbrand und Schmutz haften nicht an der Geweihten."
+        },
+        {
+          "name": "Warmer Mantel (Ifirnsmantel)",
+          "beschreibung": "Der Mantel schützt den Träger vor Kälte, Eis und Unterkühlung."
+        },
+        {
+          "name": "Lederne Haut (Angroschanhänger)",
+          "beschreibung": "Verringert bei einer gewählten Person den Schaden durch Flammen."
+        },
+        {
+          "name": "Eins mit der Flamme (Angroschanhänger)",
+          "beschreibung": "Macht den Geweihten kurzzeitig vollkommen feuerimmun."
+        },
+        {
+          "name": "Bannzeichen wider Stürme (Krallenkette)",
+          "beschreibung": "Schützt vor Unwettern und Stürmen."
+        },
+        {
+          "name": "Trank des ungehinderten Weges (Seeleninstrument)",
+          "beschreibung": "Schützt unterwegs vor den Widrigkeiten der Natur."
         }
       ]
     },
@@ -11880,6 +12514,14 @@
         {
           "name": "Kleiner Bannstrahl",
           "beschreibung": "Ein Lichtstrahl, der nur Dämonen und Paktierern schadet und sein Ziel sicher trifft."
+        },
+        {
+          "name": "Kältestrahl (Knochenkeule)",
+          "beschreibung": "Schießt einen gebündelten Kältestrahl auf große Distanz."
+        },
+        {
+          "name": "Energiestrahl (Magierstab)",
+          "beschreibung": "Schießt einen gebündelten Energiestrahl auf ein Ziel."
         }
       ]
     },
@@ -11931,6 +12573,42 @@
         {
           "name": "Hexenholz",
           "beschreibung": "Bewegt Gegenstände, die zumindest teilweise aus Holz bestehen."
+        },
+        {
+          "name": "Krallenketten-Apport (Krallenkette)",
+          "beschreibung": "Ruft die Kette aus der Ferne in die Hand zurück."
+        },
+        {
+          "name": "Sichel-Apport (Druidensichel)",
+          "beschreibung": "Ruft die Sichel aus der Ferne in die Hand zurück."
+        },
+        {
+          "name": "Telekineseschlag (Magierstab)",
+          "beschreibung": "Schleudert ein Ziel oder einen Gegenstand mit Gedankenkraft."
+        },
+        {
+          "name": "Schweinetrommel-Apport (Schweinetrommel)",
+          "beschreibung": "Ruft die Trommel aus der Ferne zurück."
+        },
+        {
+          "name": "Suchende Finger (Schuppenbeutel)",
+          "beschreibung": "Holt einen gewünschten Gegenstand von selbst aus dem Beutel."
+        },
+        {
+          "name": "Hauben-Apport (Echsenhaube)",
+          "beschreibung": "Ruft die Haube aus der Ferne zurück."
+        },
+        {
+          "name": "Beweg dich! (Schelmenspielzeug)",
+          "beschreibung": "Lässt das Spielzeug sich von selbst bewegen."
+        },
+        {
+          "name": "Telekinetische Schale (Alchimistenschale)",
+          "beschreibung": "Bewegt die Schale und Gegenstände mit Gedankenkraft."
+        },
+        {
+          "name": "Stab-Apport (Magierstab)",
+          "beschreibung": "Der Magier ruft seinen Stab aus der Ferne in die Hand zurück."
         }
       ]
     },
@@ -12025,6 +12703,18 @@
         {
           "name": "Schlangenzunge",
           "beschreibung": "Die Liturgie gestattet es dem Geweihten, mit einer Schlange (Tier) zu sprechen."
+        },
+        {
+          "name": "Tierfreundschaft (Ifirnsmantel, Goblinkeule)",
+          "beschreibung": "Beruhigt ein Wildtier, sodass es nicht angreift."
+        },
+        {
+          "name": "Freundschaft des Tieres (Knochenkeule)",
+          "beschreibung": "Die Keule beruhigt oder befreundet ein Tier in der Nähe."
+        },
+        {
+          "name": "Echsenfreundschaft (Eidechsenkleidung)",
+          "beschreibung": "Beruhigt eine Echse, sodass sie nicht angreift."
         }
       ]
     },
@@ -12131,6 +12821,26 @@
         {
           "name": "Verborgen wie der Neumond",
           "beschreibung": "Die Liturgie verbirgt den Geweihten vor jeglicher Entdeckung."
+        },
+        {
+          "name": "Wandelstab (Schlangenstab)",
+          "beschreibung": "Legt eine Tarnung über den Priester und eine berührte Person."
+        },
+        {
+          "name": "Tarnsalbe (Hexenkessel)",
+          "beschreibung": "Eine Salbe macht den Träger nahezu unsichtbar."
+        },
+        {
+          "name": "Verschwindibus (Zauberstecken)",
+          "beschreibung": "Lässt den Stecken oder den Träger verschwinden."
+        },
+        {
+          "name": "Ungesehen (Narrenkappe)",
+          "beschreibung": "Lässt den Träger unbemerkt bleiben."
+        },
+        {
+          "name": "Gestalt aus Rauch (Seeleninstrument)",
+          "beschreibung": "Hüllt den Elfen in Rauch und entzieht ihn den Blicken."
         }
       ]
     },
@@ -12214,6 +12924,14 @@
         {
           "name": "Kleiner Bann wider Untote",
           "beschreibung": "Fügt einem untoten Wesen sicher treffenden Schaden zu."
+        },
+        {
+          "name": "Fokus der Austreibung (Bannschwert)",
+          "beschreibung": "Treibt beschworene Wesen aus und verbannt sie."
+        },
+        {
+          "name": "Bann des Übernatürlichen (Zauberinstrument)",
+          "beschreibung": "Vertreibt beschworene Wesen."
         }
       ]
     },
@@ -12269,6 +12987,14 @@
         {
           "name": "Rat der Ahnen",
           "beschreibung": "Der Schamane ruft einen niederen Geist, der ihm zu Diensten ist."
+        },
+        {
+          "name": "Elementarer Verbündeter (Zauberschale)",
+          "beschreibung": "Beschwört einen elementaren Helfer."
+        },
+        {
+          "name": "Kämpfendes Spielzeug (Schelmenspielzeug)",
+          "beschreibung": "Erweckt das Spielzeug als kämpfenden Helfer."
         }
       ]
     },
@@ -12312,6 +13038,10 @@
         {
           "name": "Sinesigil",
           "beschreibung": "Verbirgt Tätowierungen und Bemalungen an einem Körperteil, auch Gildensiegel."
+        },
+        {
+          "name": "Gewand der Täuschung (Zauberkleidung)",
+          "beschreibung": "Verändert das Aussehen der Trägerin."
         }
       ]
     },
@@ -12359,6 +13089,30 @@
         {
           "name": "Sumpfstrudel",
           "beschreibung": "Der Boden wird zum Sumpf und hält alle darin bis zur Brust fest. (SW-Modifikator: Flächeneffekt.)"
+        },
+        {
+          "name": "Macht des Dreizacks (Efferdbart)",
+          "beschreibung": "Erzeugt eine Windhose, die Wesen im Umkreis festhält."
+        },
+        {
+          "name": "Kontrolle des Strudels (Efferdbart)",
+          "beschreibung": "Erzeugt einen Strudel, der Wesen im Umkreis festhält."
+        },
+        {
+          "name": "Schleier der Fesselung (Roter Schleier)",
+          "beschreibung": "Macht Fesselungen deutlich schwerer zu lösen."
+        },
+        {
+          "name": "Seilschlange (Magierstab)",
+          "beschreibung": "Der Stab verwandelt sich in ein langes Seil, das Ziele fesselt."
+        },
+        {
+          "name": "Seil des Adepten (Zauberstecken)",
+          "beschreibung": "Verwandelt den Stecken in ein Seil, das Ziele fesselt."
+        },
+        {
+          "name": "Fesselnde Gewandung (Zauberkleidung)",
+          "beschreibung": "Umschlingt und fesselt ein Ziel."
         }
       ]
     },
@@ -12402,6 +13156,26 @@
         {
           "name": "Namenloser Zweifel, Namenlose Erleuchtung",
           "beschreibung": "Die betroffene Person stellt innerhalb des Wirkungszeitraums ihre eigenen moralischen Vorstellungen in Frage und verliert den Glauben an ihre Götter oder ihre Prinzipien."
+        },
+        {
+          "name": "Fokus der Verwirrung (Rabenschnabel, Knochenkeule)",
+          "beschreibung": "Lässt ein Lebewesen aus der Ferne verwirrt zurück."
+        },
+        {
+          "name": "Stich der Visionen (Marbodolch)",
+          "beschreibung": "Wesen im Umkreis erleiden verwirrende Tagträume."
+        },
+        {
+          "name": "Goblins, die auf Schweine starren (Schweinetrommel)",
+          "beschreibung": "Lenkt ein Ziel ab und verwirrt es."
+        },
+        {
+          "name": "Massenverwirrung (Narrenkappe)",
+          "beschreibung": "Die Kappe verwirrt mehrere Ziele zugleich. (SW-Modifikator: Flächeneffekt.)"
+        },
+        {
+          "name": "Zwistbringer (Trinkhorn)",
+          "beschreibung": "Sät Zwietracht und Verwirrung."
         }
       ]
     },
@@ -12429,6 +13203,14 @@
         {
           "name": "Macht des Levthan",
           "beschreibung": "Der Levthangeweihte wird riesig und widderartig, stärker und schneller."
+        },
+        {
+          "name": "Riesiger Beutel (Schuppenbeutel)",
+          "beschreibung": "Fasst weit mehr, als seine Größe vermuten lässt."
+        },
+        {
+          "name": "Aufgeblasen (Zauberstecken)",
+          "beschreibung": "Lässt den Stecken anschwellen und größer werden."
         }
       ]
     },
@@ -12472,6 +13254,82 @@
         {
           "name": "Waffenfluch",
           "beschreibung": "Der Waffenfluch bewirkt, dass die gesegnete Waffe schreckliche Wunden verursacht."
+        },
+        {
+          "name": "Heftiger Angriff (Rondrakamm)",
+          "beschreibung": "Erhöht die Chance auf einen besonders schweren Treffer."
+        },
+        {
+          "name": "Donner-Schlag (Rondrakamm)",
+          "beschreibung": "Nach einer Kraftprobe trifft die Waffe mit der Wucht des Donners."
+        },
+        {
+          "name": "Flug des Dreizacks (Efferdbart)",
+          "beschreibung": "Der geworfene Dreizack fliegt kraftvoller und trifft härter."
+        },
+        {
+          "name": "Hammer wider Verstorbene (Rabenschnabel)",
+          "beschreibung": "Die geweihte Waffe schlägt besonders schwere Wunden bei Geistern und Untoten. (Einschränkung: nur gegen solche Wesen wirksam.)"
+        },
+        {
+          "name": "Klinge des Jägers (Firunsmesser)",
+          "beschreibung": "Richtet zusätzlichen Schaden gegen Tiere an."
+        },
+        {
+          "name": "Glut des Hammers (Ingerimmshammer)",
+          "beschreibung": "Richtet zusätzlichen Schaden gegen Dämonen, Pflanzen, Holz und Hitzeempfindliche an."
+        },
+        {
+          "name": "Scharfe Krallen (Korspieß)",
+          "beschreibung": "Richtet zusätzlichen Schaden gegen gut gepanzerte Wesen an."
+        },
+        {
+          "name": "Blutende Wunde (Korspieß)",
+          "beschreibung": "Fügt dem Opfer nachträglich Blutungsschaden zu."
+        },
+        {
+          "name": "Flukenschlag (Walschild)",
+          "beschreibung": "Ein wuchtiger Schlag mit dem Schild, der das Ziel wie eine Walfluke trifft."
+        },
+        {
+          "name": "Macht der Namenlosen Klinge (Opferdolch)",
+          "beschreibung": "Die Klinge schlägt tiefere Wunden, begleitet von Furcht und Schmerz."
+        },
+        {
+          "name": "Stich des langsamen Todes (Marbodolch)",
+          "beschreibung": "Fügt dem Opfer über mehrere Runden weiteren Schaden zu."
+        },
+        {
+          "name": "Blutende Keule (Knochenkeule)",
+          "beschreibung": "Ein Treffer lässt das Opfer bluten."
+        },
+        {
+          "name": "Knochenbrechende Keule (Knochenkeule)",
+          "beschreibung": "Richtet durch besonders heftige Schläge zusätzlichen Schaden an."
+        },
+        {
+          "name": "Härte der Keule (Knochenkeule)",
+          "beschreibung": "Die Keule wird kurzzeitig zu einer gefürchteten, stärkeren Waffe."
+        },
+        {
+          "name": "Kraft der Sichel (Druidensichel)",
+          "beschreibung": "Die Sichel schlägt besonders schwere Wunden bei Dämonen, Geistern und anderen übernatürlichen Wesen. (Einschränkung: nur gegen solche Wesen wirksam.)"
+        },
+        {
+          "name": "Flammenschwert (Magierstab)",
+          "beschreibung": "Flammen umhüllen den Stab, der wie ein brennendes Schwert trifft."
+        },
+        {
+          "name": "Bannstab des Adepten (Magierstab)",
+          "beschreibung": "Richtet zusätzlichen Schaden gegen beschwörbare Wesen an."
+        },
+        {
+          "name": "Bannschwert des Adepten (Bannschwert)",
+          "beschreibung": "Richtet zusätzlichen Schaden gegen beschwörbare Wesen an."
+        },
+        {
+          "name": "Klinge wider Wesenheit (Bannschwert)",
+          "beschreibung": "Richtet zusätzlichen Schaden gegen eine bestimmte Wesensart an."
         }
       ]
     },
@@ -12491,6 +13349,10 @@
         {
           "name": "Spinnenlauf",
           "beschreibung": "Hände und Füße des Verzauberten erhalten die Eigenschaft, sich auch an den glattesten Oberflächen festsaugen zu können."
+        },
+        {
+          "name": "Sicherer Schritt des Stabträgers (Avesstab)",
+          "beschreibung": "Verleiht sicheren Stand auf unwegsamem Gelände."
         }
       ]
     },
@@ -13159,6 +14021,10 @@
         {
           "name": "Entfesselung",
           "beschreibung": "Löst Fesseln, öffnet Fallen und befreit das Ziel sogar aus Treibsand."
+        },
+        {
+          "name": "Schlossöffner (Magierstab)",
+          "beschreibung": "Öffnet oder verriegelt Schlösser und Türen."
         }
       ]
     },
@@ -13226,6 +14092,26 @@
         {
           "name": "Staub und Schimmel",
           "beschreibung": "Ein Gegenstand wird porös und schimmlig oder zerfällt zu Staub, vom Stuhl bis zum Burgtor. (Nur schaden.)"
+        },
+        {
+          "name": "Werkzeug der Beständigkeit (Ingerimmshammer)",
+          "beschreibung": "Ein damit erschaffener Gegenstand ist besonders widerstandsfähig."
+        },
+        {
+          "name": "Schlag der Zerstörung (Ingerimmshammer)",
+          "beschreibung": "Zerstört berührte Gegenstände."
+        },
+        {
+          "name": "Hammer der Schwere (Ingerimmshammer)",
+          "beschreibung": "Kaum jemand außer dem Geweihten kann den Hammer tragen."
+        },
+        {
+          "name": "Beständige Werksarbeit (Angroschanhänger)",
+          "beschreibung": "Ein erschaffener Gegenstand ist besonders widerstandsfähig."
+        },
+        {
+          "name": "Zersetzende Schale (Alchimistenschale)",
+          "beschreibung": "Zersetzt und beschädigt Gegenstände."
         }
       ]
     },
@@ -13709,6 +14595,34 @@
         {
           "name": "Wundersame Blütenpracht",
           "beschreibung": "Mit Beginn des Liedes wachsen bunte Frühlingsblumen innerhalb eines Radius von Schritt, genau dort, wohin das regenbogenfarbene Licht des Prismas fällt."
+        },
+        {
+          "name": "Wissenssammlung (Buch der Schlange)",
+          "beschreibung": "Das Buch schlägt sich an der Stelle auf, an der das Gesuchte niedergeschrieben ist."
+        },
+        {
+          "name": "Klinge des Waidmanns (Firunsmesser)",
+          "beschreibung": "Jagdtrophäen bleiben deutlich länger haltbar."
+        },
+        {
+          "name": "Pflanzenkonservierung (Grüne Handschuhe)",
+          "beschreibung": "Verarbeitete Pflanzen bleiben länger haltbar."
+        },
+        {
+          "name": "Haltbare Trophäen (Ifirnsmantel)",
+          "beschreibung": "Jagdtrophäen bleiben länger haltbar."
+        },
+        {
+          "name": "Haltbare Ernte (Druidensichel)",
+          "beschreibung": "Geschnittene Kräuter bleiben länger haltbar."
+        },
+        {
+          "name": "Konservierungsgefäß (Magierkugel)",
+          "beschreibung": "Bewahrt Gegenstände unverändert auf."
+        },
+        {
+          "name": "Kleine Chymische Hochzeit (Zauberschale)",
+          "beschreibung": "Verbindet alchemistische Substanzen zu neuen Wirkungen."
         }
       ]
     },
@@ -13744,6 +14658,18 @@
         {
           "name": "Levthans Fesseln",
           "beschreibung": "Die Rahjageweihte lenkt Interesse und Leidenschaft der Zielperson auf ein einziges Ziel."
+        },
+        {
+          "name": "Bewahrung des Eids (Sonnenzepter)",
+          "beschreibung": "Ein auf das Zepter geschworener Eid bindet den Schwörenden."
+        },
+        {
+          "name": "Friedensstifter (Trinkhorn)",
+          "beschreibung": "Beruhigt aufgebrachte Gemüter."
+        },
+        {
+          "name": "Eindämmung des Kampfeswillens (Sippenchronik)",
+          "beschreibung": "Besänftigt einen Angreifer und nimmt ihm den Kampfeswillen."
         }
       ]
     },
@@ -13783,6 +14709,18 @@
         {
           "name": "Blick in die Vergangenheit",
           "beschreibung": "Die Sicht des Zauberers wird in die Vergangenheit seines derzeitigen Aufenthaltsorts versetzt."
+        },
+        {
+          "name": "Wasser der Hellsicht (Muschelhorn)",
+          "beschreibung": "Im Wasser des Muschelhorns zeigen sich Bilder der Zukunft."
+        },
+        {
+          "name": "Kleines Orbitarium (Magierkugel)",
+          "beschreibung": "Zeigt Sternbilder und gibt Hinweise auf Verborgenes."
+        },
+        {
+          "name": "Sicht auf Heshinjas Werk (Sippenchronik)",
+          "beschreibung": "Gewährt Einblicke in Verborgenes und Zukünftiges."
         }
       ]
     }
@@ -18960,7 +19898,7 @@
       "gewicht": 1.5,
       "kosten": 250,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Praioskirche. Zepter der Furcht: lässt einen Dämon oder Daimoniden aus der Ferne von Furcht ergreifen -> Furcht Licht des Götterfürsten: leuchtet wie eine Fackel, gilt als Sonnenlicht und mindert Dunkelheit -> Licht/Dunkelheit Schutz wider Schadensmagie: verleiht zusätzlichen Schutz gegen magischen Schaden -> Arkaner Schutz Bollwerk wider Zauberei: schwächt Zauber, die gegen den Geweihten gewirkt werden -> Arkaner Schutz Wille zur Wahrheit: macht es schwerer, den Geweihten zu täuschen oder zu belügen -> Gedankenlesen Bewahrung des Eids: ein geschworener Eid hält länger und ist schwerer zu brechen -> Segen",
+      "beschreibung": "Zeremonialgegenstand der Praioskirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Zepter der Furcht -> Furcht · Licht des Götterfürsten -> Licht/Dunkelheit · Schutz wider Schadensmagie -> Arkaner Schutz · Bollwerk wider Zauberei -> Arkaner Schutz · Wille zur Wahrheit -> Empathie · Bewahrung des Eids -> Einfluss",
       "aktiv": true
     },
     "Rondrakamm": {
@@ -18969,7 +19907,7 @@
       "gewicht": 2.0,
       "kosten": 340,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Rondrakirche. Blitz-Schlag: verleiht nach einer Kraftprobe kurzzeitig einen Bonus auf den Angriff -> Kriegersegen Schutz der Löwin: verleiht im Kampf eine bessere Parade -> Abwehren Heftiger Angriff: erhöht die Chance auf einen besonders schweren Treffer -> Waffe verbessern Donner-Schlag: verleiht nach einer Kraftprobe kurzzeitig einen Bonus auf den Schaden -> Waffe verbessern Beistand der Unbesiegten: erlaubt es, eine misslungene Parade zu wiederholen -> Abwehren Schutz wider Unheiliges: verleiht besseren Schutz gegen Dämonen und Daimoniden -> Schutz",
+      "beschreibung": "Zeremonialgegenstand der Rondrakirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Blitz-Schlag -> Kriegersegen · Schutz der Löwin -> Abwehren · Heftiger Angriff -> Waffe verbessern · Donner-Schlag -> Waffe verbessern · Beistand der Unbesiegten -> Abwehren · Schutz wider Unheiliges -> Schutz",
       "aktiv": true
     },
     "Efferdbart": {
@@ -18978,7 +19916,7 @@
       "gewicht": 2.5,
       "kosten": 100,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Efferdkirche. Flug des Dreizacks: erhöht die Wurfreichweite des Dreizacks deutlich -> Waffe verbessern Sprung mit dem Dreizack: nutzt den Dreizack als Sprunghilfe für größere Distanzen -> Fliegen Macht des Dreizacks: erzeugt eine Windhose, die Wesen im Umkreis festhält -> Verstricken Kontrolle des Wassers: formt eine kleine Wassermenge frei nach Wunsch -> Elementarmanipulation Kontrolle der Welle: ruft eine Welle, die Wesen umreißt und Gegenstände beschädigt -> Elementarmanipulation Kontrolle des Strudels: erzeugt einen Strudel, der Wesen im Umkreis festhält -> Verstricken",
+      "beschreibung": "Zeremonialgegenstand der Efferdkirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Flug des Dreizacks -> Waffe verbessern · Sprung mit dem Dreizack -> Fliegen · Macht des Dreizacks -> Verstricken · Kontrolle des Wassers -> Elementarmanipulation · Kontrolle der Welle -> Elementarmanipulation · Kontrolle des Strudels -> Verstricken",
       "aktiv": true
     },
     "Gänsebeutel": {
@@ -18987,7 +19925,7 @@
       "gewicht": 0.25,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Traviakirche. Kleine Mahlzeit: im Beutel erscheint täglich eine kleine Mahlzeit für einen anderen -> Gegenstand beschwören Sättigende Mahlzeit: im Beutel erscheint täglich eine vollwertige Tagesration -> Gegenstand beschwören Kräftigende Mahlzeit: die Speise verbessert die Genesung des Essenden -> Heilung Band des Umsorgens: zwei Beschenkte spüren über weite Entfernung, ob der andere verletzt ist -> Gedankenverbindung Brot der Erfrischung: geteiltes Brot lindert bei beiden Erschöpfung -> Linderung Bund der Heilung: überträgt im Schlaf geheilte Lebenskraft auf den Partner -> Heilung",
+      "beschreibung": "Zeremonialgegenstand der Traviakirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Sättigende Mahlzeit -> Gegenstand beschwören · Kräftigende Mahlzeit -> Heilung · Band des Umsorgens -> Gedankenverbindung · Brot der Erfrischung -> Linderung · Bund der Heilung -> Heilung",
       "aktiv": true
     },
     "Rabenschnabel": {
@@ -18996,7 +19934,7 @@
       "gewicht": 1.5,
       "kosten": 105,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Boronkirche. Hammer der Furcht: lässt einen Geist oder Untoten aus der Ferne von Furcht ergreifen -> Furcht Fokus der Schattenwelt: lässt unsichtbare Wesen und Gegenstände sehen -> Aufspüren Hammer wider Verstorbene: geweihte Waffen richten doppelten Schaden gegen Geister an -> Waffe verbessern Fokus der Verwirrung: lässt ein Lebewesen aus der Ferne verwirrt zurück -> Verwirrung Hammer des Schutzes: fordert einen Untoten heraus, sodass er nur noch den Geweihten angreift -> Marionette Fokus der Seelenstärke: verringert die Wirkung erlittener Furcht -> Arkaner Schutz",
+      "beschreibung": "Zeremonialgegenstand der Boronkirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Hammer der Furcht -> Furcht · Fokus der Schattenwelt -> Arkanes entdecken/verbergen · Hammer wider Verstorbene -> Waffe verbessern · Fokus der Verwirrung -> Verwirrung · Hammer des Schutzes -> Marionette · Fokus der Seelenstärke -> Linderung",
       "aktiv": true
     },
     "Buch der Schlange": {
@@ -19005,7 +19943,7 @@
       "gewicht": 1.5,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Hesindekirche. Wissenssammlung: erinnert sich stets an alles im Buch Niedergeschriebene -> Zaubertricks Wall gegen Schadensmagie: schwächt schadensverursachende Zauber gegen die Geweihte -> Arkaner Schutz Forschungsgebiet: ein gewähltes Wissensgebiet erhält dauerhaft einen Bonus -> Eigenschaft erhöhen/senken Expertenwissen: erleichtert Aufgaben im gewählten Forschungsgebiet -> Eigenschaft erhöhen/senken Beistand gegen Einflusszauberei: verbessert den Widerstand gegen beeinflussende Zauber -> Arkaner Schutz Bollwerk gegen Magie: schwächt alle Zauber, die gegen die Geweihte gewirkt werden -> Arkaner Schutz",
+      "beschreibung": "Zeremonialgegenstand der Hesindekirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Wissenssammlung -> Zaubertricks · Wall gegen Schadensmagie -> Arkaner Schutz · Expertenwissen -> Eigenschaft erhöhen/senken · Beistand gegen Einflusszauberei -> Arkaner Schutz · Bollwerk gegen Magie -> Arkaner Schutz",
       "aktiv": true
     },
     "Firunsmesser": {
@@ -19014,7 +19952,7 @@
       "gewicht": 0.5,
       "kosten": 60,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Firunkirche. Messer des Frosts: schützt den Geweihten vor dem Fortschreiten von Unterkühlung -> Schutz vor Naturgewalten Klinge des Waidmanns: Jagdtrophäen bleiben deutlich länger haltbar -> Zaubertricks Messer der Kälte: fügt dem Getroffenen eine lähmende Unterkühlung zu -> Betäuben Klinge des Jägers: richtet zusätzlichen Schaden gegen Tiere an -> Waffe verbessern Klinge des Pirschers: verleiht bei der Jagd ein besonderes Geschick im Umgang mit Tieren -> Eigenschaft erhöhen/senken Messer des Eises: schneidet mühelos durch Eis -> Elementarmanipulation",
+      "beschreibung": "Zeremonialgegenstand der Firunkirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Messer des Frosts -> Schutz vor Naturgewalten · Klinge des Waidmanns -> Zaubertricks · Messer der Kälte -> Betäuben · Klinge des Jägers -> Waffe verbessern · Klinge des Pirschers -> Eigenschaft erhöhen/senken · Messer des Eises -> Elementarmanipulation",
       "aktiv": true
     },
     "Prisma": {
@@ -19023,7 +19961,7 @@
       "gewicht": 0.1,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Tsakirche. Aura der Friedfertigkeit: Angriffe gegen die Geweihte werden erschwert -> Abwehren Licht des Prismas: faszinierendes Licht- und Farbenspiel, das die Zuversicht stärkt -> Illusion Eidechsenhaut: verleiht spürbaren Rüstungsschutz, mit anderer Rüstung kombinierbar -> Schutz Blütenregen: Blüten verletzen Chimären, Daimoniden und Dämonen im Umkreis -> Schadensfeld Freiheit des Lichts: befreit einen Getroffenen von Furcht, Lähmung oder Verwirrung -> Linderung Freiheitsdrang: verleiht besondere Überzeugungskraft bei öffentlichen Reden -> Eigenschaft erhöhen/senken",
+      "beschreibung": "Zeremonialgegenstand der Tsakirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Aura der Friedfertigkeit -> Abwehren · Licht des Prismas -> Illusion · Eidechsenhaut -> Schutz · Blütenregen -> Schadensfeld · Freiheit des Lichts -> Linderung · Freiheitsdrang -> Eigenschaft erhöhen/senken",
       "aktiv": true
     },
     "Mondamulett": {
@@ -19032,7 +19970,7 @@
       "gewicht": 0.1,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Phexkirche. \nLicht des Madamals: leuchtet wie eine Kerze, sichtbar nur für den Geweihten und Benannte -> Licht/Dunkelheit\nLautlos wie ein Schatten: vermeidet auffällige Geräusche beim Schleichen -> Geräusch/Stille\nGlück des Fuchses: verleiht dem Träger Glück -> Segen\nGespür für Geld: ermittelt, wie viel Geld eine Person bei sich trägt -> Aufspüren\nEhrliche Geschäfte: erschwert in einem Umkreis unehrliche Geschäfte -> Empathie\nSinn für den Wert: erspürt Falschgeld und gefälschte Scheine -> Aufspüren",
+      "beschreibung": "Zeremonialgegenstand der Phexkirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Licht des Madamals -> Licht/Dunkelheit · Lautlos wie ein Schatten -> Geräusch/Stille · Glück des Fuchses -> Eigenschaft erhöhen/senken · Gespür für Geld -> Aufspüren · Ehrliche Geschäfte -> Empathie · Sinn für den Wert -> Aufspüren",
       "aktiv": true
     },
     "Grüne Handschuhe": {
@@ -19041,7 +19979,7 @@
       "gewicht": 1.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Perainekirche. Seuchenhandschuh: senkt das Ansteckungsrisiko bei der Pflege Kranker -> Linderung Pflanzenkonservierung: verarbeitete Pflanzen bleiben länger haltbar -> Zaubertricks Genesungshandschuh: lässt eine Krankheit einen milderen Verlauf nehmen -> Linderung Heilerhandschuh: verhindert Wundfieber und fördert die Genesung -> Heilung Pflanzensuche: findet mehr Heilpflanzen als üblich -> Aufspüren Pflanzenerkennung: erkennt durch Berührung das Anwendungsgebiet einer Pflanze -> Aufspüren",
+      "beschreibung": "Zeremonialgegenstand der Perainekirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Seuchenhandschuh -> Heilung · Pflanzenkonservierung -> Zaubertricks · Genesungshandschuh -> Heilung · Heilerhandschuh -> Heilung · Pflanzensuche -> Aufspüren · Pflanzenerkennung -> Aufspüren",
       "aktiv": true
     },
     "Ingerimmshammer": {
@@ -19050,7 +19988,7 @@
       "gewicht": 1.25,
       "kosten": 125,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Ingerimmkirche. Werkzeug der Beständigkeit: ein damit erschaffener Gegenstand ist besonders widerstandsfähig -> Gegenstand verbessern/schaden Brandschutz: verringert bei einer gewählten Person den Schaden durch Flammen -> Schutz vor Naturgewalten Schlag der Zerstörung: zerstört berührte Gegenstände -> Gegenstand verbessern/schaden Hammer der Schwere: kaum jemand außer dem Geweihten kann den Hammer tragen -> Gegenstand verbessern/schaden Erdbeben-Schlag: erzeugt ein kleines Erdbeben, das ein Wesen zu Boden wirft -> Elementarmanipulation Glut des Hammers: richtet zusätzlichen Schaden gegen Dämonen, Pflanzen, Holz und Hitzeempfindliche an -> Waffe verbessern",
+      "beschreibung": "Zeremonialgegenstand der Ingerimmkirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Werkzeug der Beständigkeit -> Gegenstand verbessern/schaden · Brandschutz -> Schutz vor Naturgewalten · Schlag der Zerstörung -> Gegenstand verbessern/schaden · Hammer der Schwere -> Gegenstand verbessern/schaden · Erdbeben-Schlag -> Elementarmanipulation · Glut des Hammers -> Waffe verbessern",
       "aktiv": true
     },
     "Roter Schleier": {
@@ -19059,7 +19997,7 @@
       "gewicht": 0.05,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Rahjakirche. Schleier der Fesselung: macht Fesselungen deutlich schwerer zu lösen -> Verstricken Schleier der Reinheit: Regen, Sonnenbrand und Schmutz haften nicht an der Geweihten -> Schutz vor Naturgewalten Schleier der Unempfindlichkeit: fängt einen Teil des erlittenen Schadens ab -> Arkaner Schutz Schleier der Träume: beeinflusst die Träume eines Schlafenden und verbessert seine Genesung -> Heilung Schleier der Verführung: verleiht einen deutlichen Bonus auf gesellschaftliche Fertigkeiten -> Eigenschaft erhöhen/senken Schleier des Begehrens: lässt den Träger besonders begehrenswert wirken -> Eigenschaft erhöhen/senken",
+      "beschreibung": "Zeremonialgegenstand der Rahjakirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Schleier der Fesselung -> Verstricken · Schleier der Reinheit -> Schutz vor Naturgewalten · Schleier der Unempfindlichkeit -> Schutz · Schleier der Träume -> Heilung · Schleier der Verführung -> Eigenschaft erhöhen/senken",
       "aktiv": true
     },
     "Avesstab": {
@@ -19068,7 +20006,7 @@
       "gewicht": 1.5,
       "kosten": 25,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Aveskirche. \nWeg des Stabträgers: zeigt an einer Weggabelung den kürzeren Weg zum Ziel an -> Zwiesprache\nGlückskind: segnet ein Ziel für einige Zeit mit Glück -> Segen\nGegenwehr des Stabträgers: verleiht im Kampf mit dem Stab eine bessere Parade -> Abwehren\nSicherer Schritt des Stabträgers: verleiht sicheren Stand auf unwegsamem Gelände -> Wandkrabbler\nMacht des Schicksals: erlaubt es, mehrere Bennies für dieselbe Probe einzusetzen -> Segen\nZeichen der Vorsehung: ein Gesegneter kann einen wirkungslos verbrauchten Bennie zurückerhalten -> Segen",
+      "beschreibung": "Zeremonialgegenstand der Aveskirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Weg des Stabträgers -> Aufspüren · Glückskind -> Eigenschaft erhöhen/senken · Gegenwehr des Stabträgers -> Abwehren · Sicherer Schritt des Stabträgers -> Wandkrabbler",
       "aktiv": true
     },
     "Ifirnsmantel": {
@@ -19077,7 +20015,7 @@
       "gewicht": 2.0,
       "kosten": 150,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Ifirnkirche. \nWarmer Mantel: schützt den Träger vor Kälte und Unterkühlung -> Schutz vor Naturgewalten\nHaltbare Trophäen: Jagdtrophäen bleiben länger haltbar -> Zaubertricks\nSchutz gegen Kälte: der Träger erleidet keine Folgen mehr durch Kälte und Eis -> Schutz vor Naturgewalten\nErholsamer Schlaf: verhindert Genesungsabzüge durch eine schlechte Umgebung -> Linderung\nJägermantel: verleiht besseren Schutz gegen Wildtiere -> Schutz\nTierfreundschaft: beruhigt ein Wildtier, sodass es nicht angreift -> Tierfreund",
+      "beschreibung": "Zeremonialgegenstand der Ifirnkirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Warmer Mantel -> Schutz vor Naturgewalten · Haltbare Trophäen -> Zaubertricks · Erholsamer Schlaf -> Linderung · Jägermantel -> Schutz · Tierfreundschaft -> Tierfreund",
       "aktiv": true,
       "torso": 1,
       "arme": 1,
@@ -19091,7 +20029,7 @@
       "gewicht": 2.5,
       "kosten": 400,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Korkirche. Scharfe Krallen: richtet zusätzlichen Schaden gegen gut gepanzerte Wesen an -> Waffe verbessern Verteidigungslücke: verzichtet auf Schaden und senkt stattdessen die Verteidigung des Ziels -> Eigenschaft erhöhen/senken Mantikorstich: richtet zusätzlichen Schaden gegen gut gepanzerte Wesen an (kombinierbar) -> Waffe verbessern Blutende Wunde: fügt dem Opfer nachträglich Blutungsschaden zu -> Waffe verbessern Schmerzhafter Hieb: verzichtet auf Schaden und fügt dem Opfer stattdessen Schmerz zu -> Betäuben Kampfesmut: unterdrückt bei Verbündeten im Umkreis Furcht oder Schmerz -> Linderung",
+      "beschreibung": "Zeremonialgegenstand der Korkirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Scharfe Krallen -> Waffe verbessern · Verteidigungslücke -> Eigenschaft erhöhen/senken · Blutende Wunde -> Waffe verbessern · Schmerzhafter Hieb -> Betäuben · Kampfesmut -> Linderung",
       "aktiv": true
     },
     "Einhornstirnband": {
@@ -19100,7 +20038,7 @@
       "gewicht": 0.3,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Nanduskirche. Wissensdurst: ein gewähltes Wissensgebiet erhält dauerhaft einen Bonus -> Eigenschaft erhöhen/senken Meisterhafter Lehrmeister: verkürzt die Lernzeit der Schüler des Geweihten -> Zaubertricks Zweiter Anlauf: erlaubt es, gescheiterte Wissensproben ohne Erschwernis zu wiederholen -> Segen Recherchegespür: verleiht zusätzliche Boni auf Wissensgebiete -> Eigenschaft erhöhen/senken Inspirierender Unterricht: ein zuhörender Schüler erhält Erleichterungen auf das Wissensgebiet -> Eigenschaft erhöhen/senken Weisheit des Lehrers: ein zuhörender Schüler löst geistige Aufgaben leichter -> Eigenschaft erhöhen/senken",
+      "beschreibung": "Zeremonialgegenstand der Nanduskirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Wissensdurst -> Eigenschaft erhöhen/senken · Zweiter Anlauf -> Eigenschaft erhöhen/senken · Weisheit des Lehrers -> Eigenschaft erhöhen/senken",
       "aktiv": true
     },
     "Walschild": {
@@ -19109,7 +20047,7 @@
       "gewicht": 5.0,
       "kosten": 85,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Swafnirkirche. Wall der Schilde: mehrere Verbündete erhalten besseren Schutz gegen Fernkampf -> Abwehren Flukenschlag: Schildangriff ohne Erschwernis, der das Ziel zu Boden wirft -> Waffe verbessern Schildmeer: wie Wall der Schilde, mit stärkerem Schutz -> Abwehren Wall der Angst: jagt Dämonen und Meeresungeheuern Furcht ein -> Furcht Hass des Grünwals: stärkerer Schildangriff, der das Ziel zu Boden wirft -> Waffe verbessern Kraftvoller Vorstoß: verleiht mehreren Zielen einen Bonus auf den Angriff -> Kriegersegen",
+      "beschreibung": "Zeremonialgegenstand der Swafnirkirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Wall der Schilde -> Abwehren · Flukenschlag -> Waffe verbessern · Wall der Angst -> Furcht · Kraftvoller Vorstoß -> Kriegersegen",
       "aktiv": true
     },
     "Opferdolch des Namenlosen": {
@@ -19118,7 +20056,7 @@
       "gewicht": 0.5,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand des Namenlosen Kults. Macht der Namenlosen Klinge I-XIII: steigerbare Stufen verleihen mehr Schaden, bessere Angriffe sowie Furcht oder Schmerz bei Treffern -> Waffe verbessern",
+      "beschreibung": "Zeremonialgegenstand des Namenlosen Kults. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Macht der Namenlosen Klinge -> Waffe verbessern",
       "aktiv": true
     },
     "Angroschanhänger": {
@@ -19127,7 +20065,7 @@
       "gewicht": 0.2,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Angroschkirche. Beständige Werksarbeit: ein erschaffener Gegenstand ist besonders widerstandsfähig -> Gegenstand verbessern/schaden Fliegende Steine: wirbelt lose Steine umher, die Umstehende verletzen -> Flächenschlag Bebende Erde: erzeugt ein kleines Erdbeben, das ein Wesen zu Boden wirft -> Elementarmanipulation Lederne Haut: verringert bei einer gewählten Person den Schaden durch Flammen -> Schutz vor Naturgewalten Hitzewall: umgibt sich mit einem Hitzebereich, der Angreifer abwehrt -> Schadensfeld Eins mit der Flamme: macht den Geweihten kurzzeitig vollkommen feuerimmun -> Schutz vor Naturgewalten",
+      "beschreibung": "Zeremonialgegenstand der Angroschkirche. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Beständige Werksarbeit -> Gegenstand verbessern/schaden · Fliegende Steine -> Flächenschlag · Bebende Erde -> Elementarmanipulation · Lederne Haut -> Schutz vor Naturgewalten · Hitzewall -> Schadensfeld · Eins mit der Flamme -> Schutz vor Naturgewalten",
       "aktiv": true
     },
     "Widderkeule": {
@@ -19136,7 +20074,7 @@
       "gewicht": 1.0,
       "kosten": 70,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand des Levthankults. Verführung des Widders: erleichtert das Verführen anderer -> Eigenschaft erhöhen/senken Rausch der Keule: tauscht bei einer Berührung Benommenheit gegen Schmerz oder umgekehrt -> Linderung Angsteinflößendes Tier: lässt ein Ziel aus der Nähe von Furcht ergreifen -> Furcht Lustvoller Bock: verleiht einen Bonus auf das nächste Verführen oder Überreden -> Eigenschaft erhöhen/senken Langanhaltender Rausch: nimmt einem anderen Benommenheit ab und überträgt sie auf sich -> Linderung Rausch der Lustbarkeiten: lässt ein Rauschmittel stärker benommen machen -> Betäuben",
+      "beschreibung": "Zeremonialgegenstand des Levthankults. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Verführung des Widders -> Eigenschaft erhöhen/senken · Rausch der Keule -> Linderung · Angsteinflößendes Tier -> Furcht · Langanhaltender Rausch -> Linderung · Rausch der Lustbarkeiten -> Betäuben",
       "aktiv": true
     },
     "Marbodolch": {
@@ -19145,7 +20083,7 @@
       "gewicht": 0.75,
       "kosten": 60,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand des Marbokults. Stich der Stärkung: Selbstverletzung verleiht einen Bonus auf eine körperliche Aufgabe -> Eigenschaft erhöhen/senken Stich der Furcht: verzichtet auf einen Teil des Schadens und jagt dem Opfer stattdessen Furcht ein -> Furcht Stich des langsamen Todes: fügt dem Opfer über mehrere Runden weiteren Schaden zu -> Waffe verbessern Stich der Vampirin: der verursachte Schaden heilt den Geweihten -> Heilung Stich des Scheintods: versetzt ein Ziel in einen mehrstündigen, komatösen Schlaf -> Schlummer Stich der Visionen: Wesen im Umkreis erleiden verwirrende Tagträume -> Verwirrung",
+      "beschreibung": "Zeremonialgegenstand des Marbokults. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Stich der Stärkung -> Eigenschaft erhöhen/senken · Stich der Furcht -> Furcht · Stich des langsamen Todes -> Waffe verbessern · Stich der Vampirin -> Heilung · Stich des Scheintods -> Schlummer · Stich der Visionen -> Verwirrung",
       "aktiv": true
     },
     "Ferkinaknochenkeule": {
@@ -19154,7 +20092,7 @@
       "gewicht": 2.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Ferkinaschamanen. Keulenweihe: weiht die Knochenkeule, macht sie unzerbrechlich und zu einer geweihten Waffe -> Gegenstand verbessern/schaden Blutende Keule: ein Treffer lässt das Opfer bluten -> Waffe verbessern Knochenbrechende Keule: richtet durch besonders heftige Schläge zusätzlichen Schaden an -> Waffe verbessern Freundschaft des Tieres: beruhigt oder befreundet ein Tier in der Nähe -> Tierfreund Tierische Kraft: verleiht tierische Stärke und vertreibt Benommenheit -> Eigenschaft erhöhen/senken Keulenwurf: die Keule trifft ein Ziel aus der Ferne und kehrt zurück -> Telekinese",
+      "beschreibung": "Zeremonialgegenstand der Ferkinaschamanen. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Blutende Keule -> Waffe verbessern · Knochenbrechende Keule -> Waffe verbessern · Freundschaft des Tieres -> Tierfreund · Tierische Kraft -> Eigenschaft erhöhen/senken · Keulenwurf -> Geschoss",
       "aktiv": true
     },
     "Fjarningerknochenkeule": {
@@ -19163,7 +20101,7 @@
       "gewicht": 2.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Fjarningerschamanen. Keulenweihe: weiht die Knochenkeule, macht sie unzerbrechlich und zu einer geweihten Waffe -> Gegenstand verbessern/schaden Knochenbrechende Keule: richtet durch besonders heftige Schläge zusätzlichen Schaden an -> Waffe verbessern Eisberg: errichtet eine schützende Eisbarriere -> Barriere Eishaut: umgibt den Schamanen mit schützendem Eis -> Schutz Erfrierung verursachen: fügt einem Ziel Kälteschaden und Erfrierungen zu -> Geschoss Keulenwurf: die Keule trifft ein Ziel aus der Ferne und kehrt zurück -> Telekinese",
+      "beschreibung": "Zeremonialgegenstand der Fjarningerschamanen. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Knochenbrechende Keule -> Waffe verbessern · Keulenwurf -> Geschoss · Eisberg -> Barriere · Eishaut -> Schutz · Erfrierung verursachen -> Geschoss",
       "aktiv": true
     },
     "Gjalskerknochenkeule": {
@@ -19172,7 +20110,7 @@
       "gewicht": 2.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Gjalskerschamanen. Keulenweihe: weiht die Knochenkeule, macht sie unzerbrechlich und zu einer geweihten Waffe -> Gegenstand verbessern/schaden Freundschaft des Tieres: beruhigt oder befreundet ein Tier in der Nähe -> Tierfreund Heilung der Gefährten: heilt einen Gefährten durch Berührung -> Heilung Tierische Kraft: verleiht tierische Stärke und vertreibt Benommenheit -> Eigenschaft erhöhen/senken Knochenbrechende Keule: richtet durch besonders heftige Schläge zusätzlichen Schaden an -> Waffe verbessern Keulenwurf: die Keule trifft ein Ziel aus der Ferne und kehrt zurück -> Telekinese",
+      "beschreibung": "Zeremonialgegenstand der Gjalskerschamanen. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Knochenbrechende Keule -> Waffe verbessern · Freundschaft des Tieres -> Tierfreund · Tierische Kraft -> Eigenschaft erhöhen/senken · Keulenwurf -> Geschoss · Heilung der Gefährten -> Heilung",
       "aktiv": true
     },
     "Tahayaknochenkeule": {
@@ -19181,7 +20119,7 @@
       "gewicht": 2.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Tahayaschamanen. Keulenweihe: weiht die Knochenkeule, macht sie unzerbrechlich und zu einer geweihten Waffe -> Gegenstand verbessern/schaden Freundschaft des Tieres: beruhigt oder befreundet ein Tier in der Nähe -> Tierfreund Jaguarkraft: verleiht die Kraft und Schnelligkeit eines Jaguars -> Eigenschaft erhöhen/senken Magieentzug: entzieht dem Ziel bei Berührung oder Treffer Magiepunkte -> Machtpunkte entziehen Stärkung der Sonne: stärkt den Schamanen mit der Kraft der Sonne -> Eigenschaft erhöhen/senken Keulenwurf: die Keule trifft ein Ziel aus der Ferne und kehrt zurück -> Telekinese",
+      "beschreibung": "Zeremonialgegenstand der Tahayaschamanen. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Freundschaft des Tieres -> Tierfreund · Keulenwurf -> Geschoss · Jaguarkraft -> Eigenschaft erhöhen/senken · Magieentzug -> Machtpunkte entziehen · Stärkung der Sonne -> Eigenschaft erhöhen/senken",
       "aktiv": true
     },
     "Nivesenknochenkeule": {
@@ -19190,7 +20128,7 @@
       "gewicht": 2.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Nivesenschamanen. Keulenweihe: weiht die Knochenkeule, macht sie unzerbrechlich und zu einer geweihten Waffe -> Gegenstand verbessern/schaden Freundschaft des Tieres: beruhigt oder befreundet ein Tier in der Nähe -> Tierfreund Wolfskraft: verleiht die Kraft und Sinne eines Wolfes -> Eigenschaft erhöhen/senken Mondsicht: verleiht im Dunkeln verbesserte Sicht -> Dunkelsicht Magieentzug: entzieht dem Ziel bei Berührung oder Treffer Magiepunkte -> Machtpunkte entziehen Keulenwurf: die Keule trifft ein Ziel aus der Ferne und kehrt zurück -> Telekinese",
+      "beschreibung": "Zeremonialgegenstand der Nivesenschamanen. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Freundschaft des Tieres -> Tierfreund · Keulenwurf -> Geschoss · Magieentzug -> Machtpunkte entziehen · Wolfskraft -> Eigenschaft erhöhen/senken · Mondsicht -> Dunkelsicht",
       "aktiv": true
     },
     "Trollzackerknochenkeule": {
@@ -19199,7 +20137,7 @@
       "gewicht": 2.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Trollzackerschamanen. Keulenweihe: weiht die Knochenkeule, macht sie unzerbrechlich und zu einer geweihten Waffe -> Gegenstand verbessern/schaden Härte der Keule: die Keule wird kurzzeitig zu einer gefürchteten, stärkeren Waffe -> Waffe verbessern Knochenbrechende Keule: richtet durch besonders heftige Schläge zusätzlichen Schaden an -> Waffe verbessern Tierische Kraft: verleiht tierische Stärke und vertreibt Benommenheit -> Eigenschaft erhöhen/senken Fliegende Steine: wirbelt lose Steine umher, die Umstehende verletzen -> Flächenschlag Keulenwurf: die Keule trifft ein Ziel aus der Ferne und kehrt zurück -> Telekinese",
+      "beschreibung": "Zeremonialgegenstand der Trollzackerschamanen. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Fliegende Steine -> Flächenschlag · Knochenbrechende Keule -> Waffe verbessern · Tierische Kraft -> Eigenschaft erhöhen/senken · Keulenwurf -> Geschoss · Härte der Keule -> Waffe verbessern",
       "aktiv": true
     },
     "Achazkeule": {
@@ -19208,7 +20146,7 @@
       "gewicht": 2.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Achazschamanen. Keulenweihe: weiht die Knochenkeule, macht sie unzerbrechlich und zu einer geweihten Waffe -> Gegenstand verbessern/schaden Freundschaft des Tieres: beruhigt oder befreundet ein Tier in der Nähe -> Tierfreund Tierische Kraft: verleiht tierische Stärke und vertreibt Benommenheit -> Eigenschaft erhöhen/senken Erfrierung verursachen: fügt einem Ziel Kälteschaden und Erfrierungen zu -> Geschoss Kältestrahl: schießt einen gebündelten Kältestrahl auf große Distanz -> Strahl Keulenwurf: die Keule trifft ein Ziel aus der Ferne und kehrt zurück -> Telekinese",
+      "beschreibung": "Zeremonialgegenstand der Achazschamanen. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Freundschaft des Tieres -> Tierfreund · Tierische Kraft -> Eigenschaft erhöhen/senken · Keulenwurf -> Geschoss · Erfrierung verursachen -> Geschoss · Kältestrahl -> Strahl",
       "aktiv": true
     },
     "Knochenkeule der Schamanen": {
@@ -19217,7 +20155,7 @@
       "gewicht": 2.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand der Tairachschamanen. Keulenweihe: weiht die Knochenkeule, macht sie unzerbrechlich und zu einer geweihten Waffe -> Gegenstand verbessern/schaden Blutende Keule: ein Treffer lässt das Opfer bluten -> Waffe verbessern Knochenbrechende Keule: richtet durch besonders heftige Schläge zusätzlichen Schaden an -> Waffe verbessern Magieentzug: entzieht dem Ziel bei Berührung oder Treffer Magiepunkte -> Machtpunkte entziehen Fokus der Verwirrung: lässt ein Lebewesen aus der Ferne verwirrt zurück -> Verwirrung Keulenwurf: die Keule trifft ein Ziel aus der Ferne und kehrt zurück -> Telekinese",
+      "beschreibung": "Zeremonialgegenstand der Tairachschamanen. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Fokus der Verwirrung -> Verwirrung · Blutende Keule -> Waffe verbessern · Knochenbrechende Keule -> Waffe verbessern · Keulenwurf -> Geschoss · Magieentzug -> Machtpunkte entziehen",
       "aktiv": true
     },
     "Schlangenstab": {
@@ -19226,7 +20164,7 @@
       "gewicht": 1.5,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand des H’Szint-Kults. Wall gegen Schadensmagie: schwächt schadensverursachende Zauber gegen den Priester -> Arkaner Schutz Wandelstab: legt eine Tarnung über den Priester und eine berührte Person -> Unsichtbarkeit Beistand gegen Einflusszauberei: verbessert den Widerstand gegen beeinflussende Zauber -> Arkaner Schutz Bollwerk gegen Magie: schwächt alle Zauber, die gegen den Priester gewirkt werden -> Arkaner Schutz Schlangenhaut: verleiht spürbaren Rüstungsschutz, mit anderer Rüstung kombinierbar -> Schutz Giftbiss: vergiftet ein Ziel aus kurzer Distanz -> Geschoss",
+      "beschreibung": "Zeremonialgegenstand des H’Szint-Kults. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Wall gegen Schadensmagie -> Arkaner Schutz · Beistand gegen Einflusszauberei -> Arkaner Schutz · Bollwerk gegen Magie -> Arkaner Schutz · Wandelstab -> Unsichtbarkeit · Schlangenhaut -> Schutz · Giftbiss -> Geschoss",
       "aktiv": true
     },
     "Eidechsenkleidung": {
@@ -19235,7 +20173,7 @@
       "gewicht": 2.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand des Zsahh-Kults. Aura der Friedfertigkeit: Angriffe gegen die Priesterin werden erschwert -> Abwehren Pflanzensuche: findet mehr Heilpflanzen als üblich -> Aufspüren Eidechsenhaut: verleiht spürbaren Rüstungsschutz, mit anderer Rüstung kombinierbar -> Schutz Echsenfreundschaft: beruhigt eine Echse, sodass sie nicht angreift -> Tierfreund Pflanzenerkennung: erkennt durch Berührung das Anwendungsgebiet einer Pflanze -> Aufspüren Erholsamer Schlaf: verhindert Genesungsabzüge durch eine schlechte Umgebung -> Linderung",
+      "beschreibung": "Zeremonialgegenstand des Zsahh-Kults. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Aura der Friedfertigkeit -> Abwehren · Eidechsenhaut -> Schutz · Pflanzensuche -> Aufspüren · Pflanzenerkennung -> Aufspüren · Erholsamer Schlaf -> Linderung · Echsenfreundschaft -> Tierfreund",
       "aktiv": true
     },
     "Muschelhorn": {
@@ -19244,7 +20182,7 @@
       "gewicht": 0.5,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Zeremonialgegenstand des Numinorukults. Wasser der Vorbereitung: erleichtert die nächste Aufgabe -> Segen Wasser der Hellsicht: liest die Zukunft und gibt einem anderen einen Bennie zurück -> Zwiesprache Wasser der Klarheit: Trinken befreit von Verwirrung und Furcht -> Linderung Donnerndes Horn: ein Hornstoß ist weithin als Warnung oder Hilferuf zu hören -> Geräusch/Stille Sturmhorn: ein Hornstoß wirft ein Ziel zurück und macht es taub und liegend -> Flächenschlag Treibendes Horn: verleiht mehreren Verbündeten einen Bonus auf Angriffe -> Kriegersegen",
+      "beschreibung": "Zeremonialgegenstand des Numinorukults. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Wasser der Vorbereitung -> Eigenschaft erhöhen/senken · Wasser der Hellsicht -> Vision · Wasser der Klarheit -> Linderung · Donnerndes Horn -> Geräusch/Stille · Sturmhorn -> Flächenschlag · Treibendes Horn -> Kriegersegen",
       "aktiv": true
     },
     "Animistenwaffe": {
@@ -19262,7 +20200,7 @@
       "gewicht": 0.5,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Animisten. Bindung der Krallenkette: weiht die Kette, macht sie unzerbrechlich und magisch -> Gegenstand verbessern/schaden Bannzeichen wider Zauberei: verbessert den Widerstand gegen Magie -> Arkaner Schutz Bannzeichen wider Stürme: schützt vor Unwettern und Stürmen -> Schutz vor Naturgewalten Schutz des Rudels: verleiht Verbündeten besseren Schutz -> Schutz Fluch der Pestilenz: belegt ein Opfer mit einem Krankheitsfluch -> Fluch Krallenketten-Apport: ruft die Kette aus der Ferne in die Hand zurück -> Telekinese",
+      "beschreibung": "Traditionsartefakt der Animisten. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Bannzeichen wider Zauberei -> Arkaner Schutz · Bannzeichen wider Stürme -> Schutz vor Naturgewalten · Schutz des Rudels -> Schutz · Fluch der Pestilenz -> Fluch · Krallenketten-Apport -> Telekinese",
       "aktiv": true
     },
     "Druidendolch": {
@@ -19271,7 +20209,7 @@
       "gewicht": 0.75,
       "kosten": 60,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Druiden. Bindung des Dolches: weiht den Dolch, macht ihn unzerbrechlich und zu einer magischen Waffe -> Gegenstand verbessern/schaden Borkenhaut: umgibt den Druiden mit rindenartiger Schutzhaut -> Schutz Flug des Dolches: der Dolch fliegt selbstständig auf einen Gegner zu -> Telekinese Gespür des Dolches: spürt Wesen im Umkreis auf -> Aufspüren Sicht im Dunkeln: verleiht Sicht in der Dunkelheit -> Dunkelsicht Wegweiser: der Dolch weist die Richtung zu einem Ort -> Zwiesprache Kraft aus der Erde: verleiht dem Druiden zusätzliche körperliche Kraft -> Eigenschaft erhöhen/senken",
+      "beschreibung": "Traditionsartefakt der Druiden. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Borkenhaut -> Schutz · Flug des Dolches -> Geschoss · Gespür des Dolches -> Aufspüren · Sicht im Dunkeln -> Dunkelsicht · Wegweiser -> Aufspüren · Kraft aus der Erde -> Eigenschaft erhöhen/senken · Kraftlinien spüren -> Arkanes entdecken/verbergen · Erholung aus der Erde -> Linderung",
       "aktiv": true
     },
     "Druidensichel": {
@@ -19280,7 +20218,7 @@
       "gewicht": 0.5,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Druiden. Bindung der Sichel: weiht die Sichel, macht sie unzerbrechlich und magisch -> Gegenstand verbessern/schaden Kraft der Sichel: richtet zusätzlichen Schaden gegen Dämonen und Geister an -> Waffe verbessern Bannsichel: richtet zusätzlichen Schaden gegen übernatürliche Wesen an -> Waffe verbessern Kräuterernte: findet beim Sammeln mehr Heilkräuter -> Aufspüren Haltbare Ernte: geschnittene Kräuter bleiben länger haltbar -> Zaubertricks Schnitt durch Stein: schneidet mühelos durch Fels und Stein -> Elementarmanipulation Sichel-Apport: ruft die Sichel aus der Ferne in die Hand zurück -> Telekinese",
+      "beschreibung": "Traditionsartefakt der Druiden. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Kraft der Sichel -> Waffe verbessern · Kräuterernte -> Aufspüren · Haltbare Ernte -> Zaubertricks · Schnitt durch Stein -> Elementarmanipulation · Sichel-Apport -> Telekinese",
       "aktiv": true
     },
     "Lebensring": {
@@ -19298,7 +20236,7 @@
       "gewicht": 1.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Gildenmagier. Bindung des Stabes: weiht den Stab, macht ihn unzerbrechlich und zu einer magischen Waffe -> Gegenstand verbessern/schaden Ewige Flamme: entzündet den Stab als dauerhafte Lichtquelle -> Licht/Dunkelheit Flammenschwert: umhüllt den Stab mit Flammen und steigert seinen Schaden -> Waffe verbessern Energiestrahl: schießt einen gebündelten Energiestrahl auf ein Ziel -> Strahl Druckwelle: stößt eine Druckwelle aus, die Umstehende trifft -> Flächenschlag Telekineseschlag: schleudert ein Ziel oder einen Gegenstand mit Gedankenkraft -> Telekinese Seilschlange: verwandelt den Stab in ein Seil, das Ziele fesselt -> Verstricken Bannstab des Adepten: richtet zusätzlichen Schaden gegen beschwörbare Wesen an -> Waffe verbessern Schlossöffner: öffnet oder verriegelt Schlösser und Türen -> Verriegeln/Entriegeln Tierwandlung: verwandelt den Magier kurzzeitig in ein Tier -> Gestaltwandeln",
+      "beschreibung": "Traditionsartefakt der Gildenmagier. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Ewige Flamme -> Licht/Dunkelheit · Flammenschwert -> Waffe verbessern · Energiestrahl -> Strahl · Druckwelle -> Flächenschlag · Telekineseschlag -> Telekinese · Seilschlange -> Verstricken · Bannstab des Adepten -> Waffe verbessern · Schlossöffner -> Verriegeln/Entriegeln · Tierwandlung -> Gestaltwandeln · Stab-Apport -> Telekinese",
       "aktiv": true
     },
     "Bannschwert": {
@@ -19307,7 +20245,7 @@
       "gewicht": 1.5,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Gildenmagier. Bindung des Bannschwerts: weiht das Schwert, macht es unzerbrechlich und zu einer magischen Waffe -> Gegenstand verbessern/schaden Bannschwert des Adepten: richtet zusätzlichen Schaden gegen beschwörbare Wesen an -> Waffe verbessern Klinge wider Wesenheit: richtet zusätzlichen Schaden gegen eine bestimmte Wesensart an -> Waffe verbessern Paralysierendes Schwert: lähmt ein getroffenes Ziel -> Betäuben Fokus der Austreibung: treibt beschworene Wesen aus und verbannt sie -> Verbannen Übernatürlicher Wegweiser: spürt übernatürliche Wesen in der Nähe auf -> Aufspüren",
+      "beschreibung": "Traditionsartefakt der Gildenmagier. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Bannschwert des Adepten -> Waffe verbessern · Klinge wider Wesenheit -> Waffe verbessern · Paralysierendes Schwert -> Betäuben · Fokus der Austreibung -> Verbannen · Übernatürlicher Wegweiser -> Aufspüren",
       "aktiv": true
     },
     "Gildenmagische Magierkugel": {
@@ -19316,7 +20254,7 @@
       "gewicht": 0.5,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Gildenmagier. Bindung der Magierkugel: weiht die Kugel und bindet sie dauerhaft an den Magier -> Gegenstand verbessern/schaden Lichtstrahl: wirft einen gebündelten Lichtstrahl -> Licht/Dunkelheit Brennglas: bündelt Licht zu einem brennenden Strahl gegen ein Ziel -> Geschoss Geschossschutz: schützt den Magier vor Fernkampfgeschossen -> Schutz Kugelbarriere: errichtet eine schützende magische Barriere -> Barriere Konservierungsgefäß: bewahrt Gegenstände unverändert auf -> Zaubertricks Kleines Orbitarium: zeigt Sternbilder und gibt Hinweise auf Verborgenes -> Zwiesprache",
+      "beschreibung": "Traditionsartefakt der Gildenmagier. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Lichtstrahl -> Licht/Dunkelheit · Brennglas -> Geschoss · Geschossschutz -> Abwehren · Kugelbarriere -> Barriere · Konservierungsgefäß -> Zaubertricks · Kleines Orbitarium -> Vision · Bilderspiel -> Illusion · Warnendes Leuchten -> Aufspüren",
       "aktiv": true
     },
     "Zauberschale": {
@@ -19325,7 +20263,7 @@
       "gewicht": 0.25,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Minderes Traditionsartefakt der Gildenmagier. Allegorische Analyse: deckt verborgene Zusammenhänge und Bedeutungen auf -> Arkanes entdecken/verbergen Aufmerksamer Wächter: lässt die Schale die Umgebung überwachen -> Aufspüren Elementarer Verbündeter: beschwört einen elementaren Helfer -> Verbündeten beschwören Feuer & Eis: entfesselt elementare Kräfte von Feuer und Eis -> Elementarmanipulation Kleine Chymische Hochzeit: verbindet alchemistische Substanzen zu neuen Wirkungen -> Zaubertricks",
+      "beschreibung": "Minderes Traditionsartefakt der Gildenmagier. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Allegorische Analyse -> Arkanes entdecken/verbergen · Aufmerksamer Wächter -> Aufspüren · Elementarer Verbündeter -> Verbündeten beschwören · Feuer und Eis -> Elementarmanipulation · Kleine Chymische Hochzeit -> Zaubertricks",
       "aktiv": true
     },
     "Goblinkeule": {
@@ -19334,7 +20272,7 @@
       "gewicht": 1.5,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Goblinzauberinnen. Bindung der Goblinkeule: weiht die Keule, macht sie unzerbrechlich und zu einer magischen Waffe -> Gegenstand verbessern/schaden Keulenwurf: die Keule trifft aus der Ferne und kehrt zurück -> Telekinese Schweinekraft: verleiht der Zauberin tierische Kraft -> Eigenschaft erhöhen/senken Tierfreundschaft: beruhigt oder befreundet ein Tier -> Tierfreund Rottenheilung: heilt mehrere Verbündete zugleich -> Heilung Wirbelsteine: wirbelt Steine umher, die Umstehende verletzen -> Flächenschlag",
+      "beschreibung": "Traditionsartefakt der Goblinzauberinnen. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Tierfreundschaft -> Tierfreund · Keulenwurf -> Geschoss · Schweinekraft -> Eigenschaft erhöhen/senken · Rottenheilung -> Heilung · Wirbelsteine -> Flächenschlag",
       "aktiv": true
     },
     "Schweinetrommel": {
@@ -19343,7 +20281,7 @@
       "gewicht": 1.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Goblinzauberinnen. Bindung der Schweinetrommel: weiht die Trommel und bindet sie an die Zauberin -> Gegenstand verbessern/schaden Mutiges Grunzen: verleiht Verbündeten Mut und Kampfkraft -> Kriegersegen Schweinetanz: zwingt ein Ziel zu unfreiwilligen Bewegungen -> Marionette Goblins, die auf Schweine starren: lenkt ein Ziel ab und verwirrt es -> Verwirrung Schweinetrommel-Apport: ruft die Trommel aus der Ferne zurück -> Telekinese",
+      "beschreibung": "Traditionsartefakt der Goblinzauberinnen. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Mutiges Grunzen -> Kriegersegen · Schweinetanz -> Marionette · Goblins, die auf Schweine starren -> Verwirrung · Schweinetrommel-Apport -> Telekinese",
       "aktiv": true
     },
     "Hauerkette": {
@@ -19352,7 +20290,7 @@
       "gewicht": 0.5,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Goblinzauberinnen. Bindung der Hauerkette: weiht die Kette und bindet sie an die Zauberin -> Gegenstand verbessern/schaden Hagelschlag: lässt Hagel auf einen Bereich niedergehen -> Flächenschlag Todesfluch: belegt ein Opfer mit einem tödlichen Fluch -> Fluch Schutz der Muttersau: verleiht besseren Schutz -> Schutz Trüffelsinn: erspürt verborgene Dinge in der Erde -> Aufspüren Zunge lähmen: lähmt einem Ziel die Zunge, sodass es nicht sprechen kann -> Betäuben",
+      "beschreibung": "Traditionsartefakt der Goblinzauberinnen. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Hagelschlag -> Flächenschlag · Todesfluch -> Fluch · Schutz der Muttersau -> Schutz · Trüffelsinn -> Aufspüren · Zunge lähmen -> Betäuben",
       "aktiv": true
     },
     "Hexenkessel": {
@@ -19361,7 +20299,7 @@
       "gewicht": 5.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Hexen. Bindung des Hexenkessels: weiht den Kessel und bindet ihn an die Hexe -> Gegenstand verbessern/schaden Heilsüppchen: ein gebrauter Sud heilt Verletzungen -> Heilung Krafttrank: ein Gebräu steigert die Kräfte des Trinkenden -> Eigenschaft erhöhen/senken Tarnsalbe: eine Salbe macht den Träger nahezu unsichtbar -> Unsichtbarkeit Schutzsalbe: eine Salbe verleiht besseren Schutz -> Schutz Giftgebräu: braut ein wirksames Gift -> Fluch",
+      "beschreibung": "Traditionsartefakt der Hexen. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Heilsüppchen -> Heilung · Krafttrank -> Eigenschaft erhöhen/senken · Tarnsalbe -> Unsichtbarkeit · Schutzsalbe -> Schutz · Giftgebräu -> Fluch",
       "aktiv": true
     },
     "Fluggerät": {
@@ -19370,7 +20308,7 @@
       "gewicht": 2.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Minderes Traditionsartefakt der Hexen. Hexenflug: das verzauberte Fluggerät trägt die Hexe durch die Luft -> Fliegen",
+      "beschreibung": "Minderes Traditionsartefakt der Hexen. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Hexenflug -> Fliegen",
       "aktiv": true
     },
     "Schuppenbeutel": {
@@ -19379,7 +20317,7 @@
       "gewicht": 0.5,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Kristallomanten. Bindung des Schuppenbeutels: weiht den Beutel und bindet ihn an den Kristallomanten -> Gegenstand verbessern/schaden Ewige Wegzehrung: im Beutel findet sich stets Nahrung -> Gegenstand beschwören Riesiger Beutel: fasst weit mehr, als seine Größe vermuten lässt -> Wachsen/Schrumpfen Suchende Finger: holt einen gewünschten Gegenstand von selbst aus dem Beutel -> Telekinese Unauffindbarer Inhalt: verbirgt den Inhalt vor fremdem Zugriff -> Arkanes entdecken/verbergen Unheilvoller Inhalt: belegt einen unbefugten Greifer mit einem Fluch -> Fluch",
+      "beschreibung": "Traditionsartefakt der Kristallomanten. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Ewige Wegzehrung -> Gegenstand beschwören · Riesiger Beutel -> Wachsen/Schrumpfen · Suchende Finger -> Telekinese · Unauffindbarer Inhalt -> Arkanes entdecken/verbergen · Unheilvoller Inhalt -> Fluch",
       "aktiv": true
     },
     "Kristallomantische Kristallkugel": {
@@ -19388,7 +20326,7 @@
       "gewicht": 1.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Kristallomanten. Bindung der Kristallkugel: weiht die Kugel und bindet sie an den Kristallomanten -> Gegenstand verbessern/schaden Fernbild: zeigt Bilder von einem weit entfernten Ort -> Fernsicht Bilderspiel: erzeugt täuschende Bilder und Trugbilder -> Illusion Wachendes Auge: überwacht selbstständig die Umgebung -> Ausspähung Kugel des Zauberschutzes: verbessert den Widerstand gegen Magie -> Arkaner Schutz Brennglas: bündelt Licht zu einem brennenden Strahl gegen ein Ziel -> Geschoss",
+      "beschreibung": "Traditionsartefakt der Kristallomanten. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Brennglas -> Geschoss · Fernbild -> Fernsicht · Bilderspiel -> Illusion · Wachendes Auge -> Ausspähung · Kugel des Zauberschutzes -> Arkaner Schutz",
       "aktiv": true
     },
     "Echsenhaube": {
@@ -19397,7 +20335,7 @@
       "gewicht": 0.3,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Kristallomanten. Bindung der Echsenhaube: weiht die Haube und bindet sie an den Kristallomanten -> Gegenstand verbessern/schaden Schutz des Geistes: schützt vor geistiger Beeinflussung -> Arkaner Schutz Merkmalsverstärkung: verstärkt die magischen Wirkungen des Trägers -> Eigenschaft erhöhen/senken Hauben-Apport: ruft die Haube aus der Ferne zurück -> Telekinese Astralspeicher-Haube: speichert magische Energie zur späteren Nutzung -> Zaubertricks",
+      "beschreibung": "Traditionsartefakt der Kristallomanten. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Schutz des Geistes -> Arkaner Schutz · Merkmalsverstärkung -> Eigenschaft erhöhen/senken · Hauben-Apport -> Telekinese",
       "aktiv": true
     },
     "Scharlatanische Zauberkugel": {
@@ -19406,7 +20344,7 @@
       "gewicht": 1.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Scharlatane. Bindung der Zauberkugel: weiht die Kugel und bindet sie an den Scharlatan -> Gegenstand verbessern/schaden Kugel des Illusionisten: erschafft täuschend echte Illusionen -> Illusion Kugel des Hellsehers: zeigt Bilder ferner Orte -> Fernsicht Funkenregen: versprüht verletzende Funken auf ein Ziel -> Geschoss Magischer Schutzwall: errichtet eine schützende Barriere -> Barriere Kommunikation: ermöglicht Verständigung über die Ferne -> Gedankenverbindung",
+      "beschreibung": "Traditionsartefakt der Scharlatane. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Kugel des Illusionisten -> Illusion · Kugel des Hellsehers -> Fernsicht · Funkenregen -> Geschoss · Magischer Schutzwall -> Barriere · Kommunikation -> Gedankenverbindung",
       "aktiv": true
     },
     "Zauberstecken": {
@@ -19415,7 +20353,7 @@
       "gewicht": 1.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Minderes Traditionsartefakt der Scharlatane. Leuchtfeuer: lässt den Stecken hell leuchten -> Licht/Dunkelheit Seil des Adepten: verwandelt den Stecken in ein Seil, das Ziele fesselt -> Verstricken Aufgeblasen: lässt den Stecken anschwellen und größer werden -> Wachsen/Schrumpfen Verschwindibus: lässt den Stecken oder den Träger verschwinden -> Unsichtbarkeit",
+      "beschreibung": "Minderes Traditionsartefakt der Scharlatane. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Leuchtfeuer -> Licht/Dunkelheit · Seil des Adepten -> Verstricken · Aufgeblasen -> Wachsen/Schrumpfen · Verschwindibus -> Unsichtbarkeit",
       "aktiv": true
     },
     "Narrenkappe": {
@@ -19424,7 +20362,7 @@
       "gewicht": 0.2,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Schelme. Bindung der Narrenkappe: weiht die Kappe und bindet sie an den Schelm -> Gegenstand verbessern/schaden Massenverwirrung: verwirrt mehrere Ziele zugleich -> Verwirrung Ungesehen: lässt den Träger unbemerkt bleiben -> Unsichtbarkeit Publikumsliebling: macht den Träger bei anderen beliebt -> Eigenschaft erhöhen/senken Mir nach!: zwingt ein Ziel, dem Schelm zu folgen -> Marionette Geräumige Kappe: verstaut weit mehr, als ihre Größe vermuten lässt -> Gegenstand beschwören",
+      "beschreibung": "Traditionsartefakt der Schelme. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Massenverwirrung -> Verwirrung · Ungesehen -> Unsichtbarkeit · Publikumsliebling -> Eigenschaft erhöhen/senken · Mir nach! -> Marionette · Geräumige Kappe -> Gegenstand beschwören",
       "aktiv": true
     },
     "Schelmenspielzeug": {
@@ -19433,7 +20371,7 @@
       "gewicht": 0.3,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Schelme. Bindung des Schelmenspielzeugs: weiht das Spielzeug und bindet es an den Schelm -> Gegenstand verbessern/schaden Kämpfendes Spielzeug: erweckt das Spielzeug als kämpfenden Helfer -> Verbündeten beschwören Spionierendes Spielzeug: schickt das Spielzeug aus, um die Umgebung auszukundschaften -> Ausspähung Beweg dich!: lässt das Spielzeug sich von selbst bewegen -> Telekinese Trösten: spendet einem anderen Trost und lindert Leid -> Linderung Beleidigungen: verspottet ein Ziel, sodass es benommen wird -> Betäuben",
+      "beschreibung": "Traditionsartefakt der Schelme. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Kämpfendes Spielzeug -> Verbündeten beschwören · Spionierendes Spielzeug -> Ausspähung · Beweg dich! -> Telekinese · Trösten -> Linderung · Beleidigungen -> Betäuben",
       "aktiv": true
     },
     "Alchimistenschale": {
@@ -19442,7 +20380,7 @@
       "gewicht": 0.5,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Zauberalchimisten. Bindung der Alchimistenschale: weiht die Schale und bindet sie an den Alchimisten -> Gegenstand verbessern/schaden Feuer und Eis: entfesselt elementare Kräfte von Feuer und Eis -> Elementarmanipulation Giftiges Metall: schleudert ätzendes oder giftiges Metall auf ein Ziel -> Geschoss Leuchtende Schale: lässt die Schale als Lichtquelle leuchten -> Licht/Dunkelheit Telekinetische Schale: bewegt die Schale und Gegenstände mit Gedankenkraft -> Telekinese Zersetzende Schale: zersetzt und beschädigt Gegenstände -> Gegenstand verbessern/schaden Allegorische Analyse: deckt verborgene Zusammenhänge und Bedeutungen auf -> Arkanes entdecken/verbergen Machtvolle Tränke: braut wirksame heilende Tränke -> Heilung",
+      "beschreibung": "Traditionsartefakt der Zauberalchimisten. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Allegorische Analyse -> Arkanes entdecken/verbergen · Feuer und Eis -> Elementarmanipulation · Giftiges Metall -> Geschoss · Leuchtende Schale -> Licht/Dunkelheit · Telekinetische Schale -> Telekinese · Zersetzende Schale -> Gegenstand verbessern/schaden · Machtvolle Tränke -> Heilung",
       "aktiv": true
     },
     "Zauberinstrument": {
@@ -19451,7 +20389,7 @@
       "gewicht": 1.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Zauberbarden. Bindung des Zauberinstruments: weiht das Instrument und bindet es an den Barden -> Gegenstand verbessern/schaden Ohrenbetäubender Klang: ein lauter Klang betäubt die Zuhörer -> Betäuben Klangillusion: erzeugt täuschende Klänge und Trugbilder -> Illusion Stärkung der Kampfgefährten: verleiht Verbündeten Mut und Kampfkraft -> Kriegersegen Bann des Übernatürlichen: vertreibt beschworene Wesen -> Verbannen Emotionsübernahme: beeinflusst die Gefühle der Zuhörer -> Empathie Hilferuf: ein Klang ist weithin als Ruf zu hören -> Geräusch/Stille",
+      "beschreibung": "Traditionsartefakt der Zauberbarden. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Ohrenbetäubender Klang -> Betäuben · Klangillusion -> Illusion · Stärkung der Kampfgefährten -> Kriegersegen · Bann des Übernatürlichen -> Verbannen · Emotionsübernahme -> Empathie · Hilferuf -> Geräusch/Stille",
       "aktiv": true
     },
     "Trinkhorn": {
@@ -19460,7 +20398,7 @@
       "gewicht": 0.75,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Sangara-Zauberbarden. Bindung des Trinkhorns: weiht das Horn und bindet es an den Barden -> Gegenstand verbessern/schaden Heldenrausch: versetzt Verbündete in einen kämpferischen Rausch -> Kriegersegen Friedensstifter: beruhigt aufgebrachte Gemüter -> Linderung Nebel der Erinnerung: lässt ein Ziel Erinnerungen vergessen -> Gedankenleere Zwistbringer: sät Zwietracht und Verwirrung -> Verwirrung Ögnirs Gelage: ein zauberhaftes Gelage stärkt und heilt die Gäste -> Heilung",
+      "beschreibung": "Traditionsartefakt der Sangara-Zauberbarden. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Heldenrausch -> Kriegersegen · Friedensstifter -> Einfluss · Nebel der Erinnerung -> Gedankenleere · Zwistbringer -> Verwirrung · Ögnirs Gelage -> Heilung",
       "aktiv": true
     },
     "Zauberkleidung": {
@@ -19469,7 +20407,7 @@
       "gewicht": 1.0,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Zaubertänzer. Bindung der Zauberkleidung: weiht die Kleidung und bindet sie an die Tänzerin -> Gegenstand verbessern/schaden Faszinierende Kleidung: zieht die Blicke auf sich und fasziniert die Zuschauer -> Illusion Fesselnde Gewandung: umschlingt und fesselt ein Ziel -> Verstricken Gewand der Heilung: heilt die Trägerin oder einen Berührten -> Heilung Schutzgewand: verleiht der Trägerin besseren Schutz -> Schutz Gewand der Täuschung: verändert das Aussehen der Trägerin -> Verkleiden Verführerische Gewandung: macht die Trägerin besonders verführerisch -> Eigenschaft erhöhen/senken",
+      "beschreibung": "Traditionsartefakt der Zaubertänzer. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Faszinierende Kleidung -> Illusion · Fesselnde Gewandung -> Verstricken · Gewand der Heilung -> Heilung · Schutzgewand -> Schutz · Gewand der Täuschung -> Verkleiden · Verführerische Gewandung -> Eigenschaft erhöhen/senken",
       "aktiv": true
     },
     "Sippenchronik": {
@@ -19478,7 +20416,7 @@
       "gewicht": 1.5,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Traditionsartefakt der Zibilja. Bindung der Chronik: weiht die Chronik und bindet sie an die Zibilja -> Gegenstand verbessern/schaden Weisheit der Schrift: verleiht Zugriff auf das gesammelte Wissen der Sippe -> Eigenschaft erhöhen/senken Heilungswissen: heilt Verletzte mit überliefertem Wissen -> Heilung Wind des Schutzes: umgibt einen Schützling mit schützendem Wind -> Schutz Eindämmung des Kampfeswillens: besänftigt einen Angreifer und nimmt ihm den Kampfeswillen -> Linderung Sicht auf Heshinjas Werk: gewährt Einblicke in Verborgenes und Zukünftiges -> Zwiesprache",
+      "beschreibung": "Traditionsartefakt der Zibilja. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Weisheit der Schrift -> Eigenschaft erhöhen/senken · Heilungswissen -> Heilung · Wind des Schutzes -> Schutz · Eindämmung des Kampfeswillens -> Einfluss · Sicht auf Heshinjas Werk -> Vision",
       "aktiv": true
     },
     "Seeleninstrument": {
@@ -19487,7 +20425,7 @@
       "gewicht": 0.75,
       "kosten": 0,
       "setting": "fantasy",
-      "beschreibung": "Minderes Traditionsartefakt der Elfen. Lied des Zauberschutzes: umgibt den Elfen mit magischem Schutz -> Arkaner Schutz Sorgenlied: lindert Kummer und Leid eines Zuhörers -> Linderung Melodie der Kunstfertigkeit: verbessert das handwerkliche Geschick -> Eigenschaft erhöhen/senken Gestalt aus Rauch: hüllt den Elfen in Rauch und entzieht ihn den Blicken -> Unsichtbarkeit Trank des ungehinderten Weges: schützt unterwegs vor den Widrigkeiten der Natur -> Schutz vor Naturgewalten",
+      "beschreibung": "Minderes Traditionsartefakt der Elfen. An seinen Träger gebunden und im normalen Gebrauch unzerbrechlich. Seine Kräfte sind Ausprägungen, die Macht muss der Träger selbst beherrschen: Lied des Zauberschutzes -> Arkaner Schutz · Sorgenlied -> Linderung · Melodie der Kunstfertigkeit -> Eigenschaft erhöhen/senken · Gestalt aus Rauch -> Unsichtbarkeit · Trank des ungehinderten Weges -> Schutz vor Naturgewalten",
       "aktiv": true
     },
     "Annalen des Götteralters": {
